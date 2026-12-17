@@ -51,6 +51,7 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | What you will be able to do | O que você vai conseguir fazer |
 | The thread through this module | O fio condutor deste módulo |
 | Self-check | Autoavaliação |
+| Prompts to try (*Start from:*, *What came back:*, *Improved:*, *Check:*, *Before and after*) | Prompts para experimentar (*Ponto de partida:*, *Resultado:*, *Melhorado:*, *Confira:*, *Antes e depois*) |
 
 ## AI and prompting terms
 
@@ -114,6 +115,13 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | outline (PowerPoint) | roteiro | |
 | speaker notes | anotações do orador | |
 | recap (Teams) | recapitulação | |
+| thread (mail, chat, channel) | conversa (*thread*) | *channel thread*: conversa de canal; *reply-all thread*: conversa com responder a todos |
+| inbox / primary mailbox / archive mailbox | caixa de entrada / caixa de correio principal / caixa de correio de arquivo morto | |
+| compose box | caixa de redação | |
+| transcript / live transcription / organiser | transcrição / transcrição ao vivo / organizador | |
+| AI notes / follow-up task | anotações de IA / tarefa de acompanhamento | |
+| publisher (of an agent) | quem publicou; publicador | *publicador* only as the key term |
+| Double Key Encryption | Criptografia de Chave Dupla (*Double Key Encryption*) | |
 
 ## UI labels
 
@@ -129,6 +137,16 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | Insert below / Replace | Inserir abaixo / Substituir | deck (Word) |
 | Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook) |
 | Recap | Recapitulação | deck (Teams) |
+| Summary by Copilot / Summarize / Summarize a file | Resumo do Copilot / Resumir / Resumir um arquivo | `mailask` |
+| Draft / Draft with Copilot / Generate / Keep it / Help me write / Help me reply | Rascunho / Rascunho com o Copilot / Gerar / Manter / Ajude-me a escrever / Ajude-me a responder | `mailmake` |
+| tone / clarity / reader sentiment | tom / clareza / sentimento do leitor | `mailmake` |
+| Settings > Copilot > Prioritize | Configurações > Copilot > Priorizar | `mailtriage` |
+| Open Copilot / Show more / Send / More actions > Summarize thread / Sources | Abrir o Copilot / Mostrar mais / Enviar / Mais ações > Resumir conversa / Fontes | `teamsask` |
+| Rewrite with Copilot / Rewrite / Adjust / Make it / Make it sound / Replace / Edit / Done / Custom Tone | Reescrever com o Copilot / Reescrever / Ajustar / Deixar / Fazer soar / Substituir / Editar / Concluído / Tom personalizado | `teamsmake` |
+| View recap / Recording / Transcript / AI notes / Mentions / Speakers / Chapters | Exibir recapitulação / Gravação / Transcrição / Anotações de IA / Menções / Locutores / Capítulos | `teamsrecap` |
+| Allow Copilot and Facilitator / Online meeting options > Copilot and other AI / During and after the meeting / Only during the meeting / Off | Permitir Copilot e Facilitador / Opções de reunião online > Copilot e outras IAs / Durante e após a reunião / Somente durante a reunião / Desativado | `teamslimits` |
+| Record and transcribe > Start transcription | Gravar e transcrever > Iniciar transcrição | `teamslimits` |
+| Built for your org / Built with Power Platform / Add / Built by your org / About / Start over | Criado para sua organização / Criado com o Power Platform / Adicionar / Criado pela sua organização / Sobre / Recomeçar | `usingagents` |
 
 ## In Company terms
 
@@ -165,3 +183,11 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | customer agreement / non-disclosure agreement | contrato com o cliente / acordo de confidencialidade | |
 | work order | ordem de serviço | the SAP order (`100004521`); not *ordem de produção* |
 | operator | operador | a person on the floor; an SAP *operation* is an *operação* |
+| document controller | controlador de documentos | |
+| technical datasheet (TDS) | folha de dados técnicos (TDS) | feminine: *a TDS*; *a SWI*, *a ECN*, but *o SOP* |
+| withdraw (a document) / make obsolete | retirar / tornar obsoleto | |
+| purchasing | setor de compras | |
+| ultrasonic (UT) check / UT inspector | inspeção por ultrassom (UT) / inspetor de UT | keep the abbreviation *UT* |
+| cladding cell / cladding supervisor / NDT lead | célula de revestimento / supervisor de revestimento / líder de END | |
+| design review | revisão de projeto | |
+| Basic / Intermediate / Advanced (the course's levels) | Basic / Intermediate / Advanced | names, kept: *o nível Basic*; the *roadmap* is the *mapa do curso* |
