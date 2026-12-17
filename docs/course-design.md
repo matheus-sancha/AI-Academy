@@ -269,7 +269,7 @@ target, because globally-unique ids let the build resolve it
 ## Sourcing: doc, tenant, unknown
 
 **No bare assertions** ([#15](https://github.com/matheus-sancha/AI-Academy/issues/15)). Every product
-claim is sourced one of three ways:
+claim is sourced one of three ways (a slide deck traces its claims to lessons instead, below):
 
 | Tier | For | How it is written |
 |---|---|---|
@@ -281,6 +281,11 @@ An open unknown is legitimate content; only a stale one fails `--strict`. **Sile
 — a reader told that skills don't reach a running conversation, and told nothing about tools, will
 assume tools behave the same way, so the marker goes next to the fact the wrong generalisation would
 hang off.
+
+**A slide deck sources through its lessons.** A slide has no room for a citation and no marker syntax, so
+each slide of a deck in `_source/slides/` names the topics or modules it draws on (`<!-- from: … -->`), and
+says only what those lessons say. The build fails a slide that names none, or names one outside the deck's
+level. Whether the slide matches its lessons is a review check, not a build check.
 
 **Where a claim can be marked matters.** All three markers are **lesson syntax**. The roadmap format
 has no marker mechanism, so a topic description cannot carry an unknown — keep an unverified assertion
@@ -354,21 +359,27 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
   lands. There is no external translator.
 - **Scope.** All 37 lessons **and every module overview** (outcomes and self-checks), so a pt-BR reader
   can go end to end through a module. The roadmap page, `scenario.md` and the search index stay
-  English. Overviews need build support: today only lessons accept `<topic>.pt-BR.md`.
+  English. Overviews translate like lessons, as `overview.pt-BR.md`
+  ([#131](https://github.com/matheus-sancha/AI-Academy/issues/131)).
 - **UI labels.** The pt-BR label comes first, with the English in parentheses: `Selecione **Anexar**
   (*Attach*)`. Each label is checked once against the real pt-BR UI in the tenant.
 - **Upkeep.** Any change to an English Basic lesson or overview, a re-verified `volatile` block
   included, updates its pt-BR file **in the same commit**. pt-BR never lags.
 - **Staleness.** Each pt-BR file records a short hash of the English file it translates in its front
-  matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches.
+  matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches or is
+  missing. After updating a translation, `python _build/source_hash.py <file>` records the new hash.
+- **The slide deck.** *How to use Copilot* (`_source/slides/`) is translated whole, as
+  `copilot-intro.pt-BR.md`, and the build fails if its slides, layouts or `from:` lessons drift from the English
+  deck's. It has no `source:` hash yet.
 - **When.** The translation runs as its own effort **after Advanced is written**: build support first
-  (overview translations, the source hash and its `--strict` check), then one module at a time, then
+  (overview translations, the source hash and its `--strict` check: done in
+  [#131](https://github.com/matheus-sancha/AI-Academy/issues/131)), then one module at a time, then
   the pt-BR label check.
 
 ## Delivery & tooling
 
 - **Repository:** source lives in the **public** GitHub repo `matheus-sancha/AI-Academy`: `_source/`,
-  `_build/`, `docs/`. Built HTML and PDFs are **not** committed.
+  `_build/`, `docs/`. Built HTML, PDFs and slide decks are **not** committed.
 - **Public-repo rule:** only the fictional company In Company (identifier formats and document codes
   follow the maintainer's conventions, but every value is invented) and placeholders
   (`<your-account>`). No real organization names, tenant or account identifiers, internal URLs or
@@ -376,8 +387,9 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 - **Working copy:** cloned **outside OneDrive** so OneDrive never syncs `.git`. `build.py` writes to
   `--out DIR`, else `AI_ACADEMY_OUT`, else `dist/`; the maintainer points `AI_ACADEMY_OUT` at the
   OneDrive share.
-- **Distribution:** files only (HTML + PDF, shared over OneDrive). Everything must work from
-  `file://` — no `fetch`, a search index inlined into the JS, relative links only.
+- **Distribution:** files only (HTML + PDF, and the slide decks as `.pptx`, shared over OneDrive).
+  Everything must work from `file://` — no `fetch`, a search index inlined into the JS, relative links
+  only.
   Both former risks here are tested: the inlined search answers in 1–2 ms over `file://` at 296
   entries ([#76](https://github.com/matheus-sancha/AI-Academy/issues/76)), and readers print lesson
   pages to PDF from their own browser
@@ -395,7 +407,10 @@ _source/
     how-copilot-works/
       overview.md                            outcomes, assumed knowledge, self-check
       llm.md  context.md  hallucination.md   lessons (file name = topic id)
-      llm.pt-BR.md                           optional translation
+      overview.pt-BR.md  llm.pt-BR.md        optional translations, each with `source: <hash>`
+  slides/
+    copilot-intro.md                         a slide deck: a heading per slide, notes, from: lessons
+    copilot-intro.pt-BR.md                   its translation, kept to the same slides
 ```
 
 ### What the build enforces
@@ -414,6 +429,9 @@ external links and the pin. Full syntax and flag reference:
 | Malformed markers; `volatile` / `tenant` / `unknown` blocks older than 6 months | |
 | A full lesson that does not open with `## TL;DR` | |
 | `continues: yes` on the last level; two roadmaps declaring different `skills_pin` values | |
+| A deck slide with no speaker notes, or (past the title slide) no `from:` | Whether a deck slide says only what its `from:` lessons say |
+| A deck `from:` naming a topic or module outside the deck's level | |
+| A pt-BR deck whose slides, layouts or `from:` lessons differ from the English deck's | |
 
 **Topics with no lesson are counted, never a failure** — `--strict` included. That is a deliberate
 demotion (2026-09-20): 249 unwritten topics would otherwise make the release gate unreachable for the

@@ -1,14 +1,16 @@
 # Maintaining the roadmaps and course
 
 ```
-pip install -r requirements.txt                 # once: markdown-it-py
+pip install -r requirements.txt                 # once: markdown-it-py, python-pptx
 python check_links.py basic.md intermediate.md advanced.md
                                                 # verify every roadmap link -> link-report-*.tsv (gitignored),
                                                 #   and report whether skills_pin has drifted behind upstream
-python build.py                                 # roadmaps + course pages + search index
+python build.py                                 # roadmaps + course pages + search index + slide decks
 python build.py --pdf                           # ... plus roadmap PDFs
 python build.py --strict                        # release build: any warning fails the build
 python build.py --missing                       # ... and list every topic that has no lesson yet
+python source_hash.py FILE...                   # refresh a translation's `source:` hash (see Translations below)
+python -m unittest                              # the build's own tests
 ```
 
 Built files are not committed. They go to `--out DIR`, else the `AI_ACADEMY_OUT` environment variable, else `dist/`.
@@ -24,8 +26,11 @@ whether upstream `copilot-studio-skills` has released past `skills_pin` — live
 | `_source/<level>.md`: one roadmap per level; these own module and topic ids, titles, flags and links (format at the top of `build.py`) | `<level>.html` |
 | `_source/course/scenario.md`: the In Company reference scenario, shared by every level | `course/scenario/index.html` |
 | `_source/course/<module>/overview.md`: module overview (optional) | `course/<module>/index.html` |
+| `_source/course/<module>/overview.pt-BR.md`: optional translation of the overview | `course/<module>/index.pt-BR.html` |
 | `_source/course/<module>/<topic-id>.md`: lesson body only; the title and "Go deeper" links come from the roadmap | `course/<module>/<topic-id>.html` |
-| `_source/course/<module>/<topic-id>.pt-BR.md`: optional translation (may start with `---` / `title: …` / `---`) | `course/<module>/<topic-id>.pt-BR.html` |
+| `_source/course/<module>/<topic-id>.pt-BR.md`: optional translation of the lesson | `course/<module>/<topic-id>.pt-BR.html` |
+| `_source/slides/<deck>.md`: a slide deck (format below) | `slides/<deck>.pptx` |
+| `_source/slides/<deck>.pt-BR.md`: its optional translation | `slides/<deck>.pt-BR.pptx` |
 
 Levels are ordered by `order:` in each roadmap's front matter, lowest first. Module ids and topic ids are each unique
 across every level; module ids may contain hyphens (`how-copilot-works`), topic ids by convention do not
@@ -39,6 +44,77 @@ Prev/Next stay within a level. A level whose front matter says `continues: yes` 
 level's roadmap, where that level's assumed knowledge is listed.
 
 The course is documentation only: there are no labs, exercises or environments to ship. Worked examples live inside lessons.
+
+## Translations
+
+Only Basic is translated, into pt-BR (`docs/course-design.md`, *Translation*). A translation sits next to the
+English file it translates, with `.pt-BR` before `.md`, and starts with front matter:
+
+```
+---
+title: O que é um LLM
+source: 3f9a1c07
+---
+```
+
+- `source` (required): the first 8 hex digits of the SHA-256 of the English file, newlines normalised to LF.
+- `title` (optional): replaces the roadmap's title, a lesson's topic title or an overview's module title.
+- `intro` (optional, overviews only): replaces the roadmap's one-line module intro.
+
+A translation without its English file is a build error. One with no `source`, or whose `source` no longer
+matches the English file, is a warning that names both files, so `--strict` fails until the translation
+catches up. The hash covers the English file only: a change to a title or intro in the roadmap is not caught,
+so update a translation's `title` or `intro` by hand.
+
+Once the translation is updated, one command records the new hash:
+
+```
+python source_hash.py ../_source/course/prompting/anatomy.pt-BR.md
+                       sets `source:` to anatomy.md's current hash (adds the front matter if there is none);
+                       takes several files, and given an English file prints its hash and changes nothing
+```
+
+A page with a translation shows an EN / pt-BR switch, overview and lesson alike. The pt-BR page uses pt-BR
+labels; its sidebar, lesson list and Prev/Next still link to the English pages. Roadmap pages and the scenario
+stay English.
+
+## Slide decks
+
+Every build writes each deck in `_source/slides/` to `slides/` in the output folder, next to `index.html`, whose
+home page links them. Today there is one, **How to use Copilot**: `slides/copilot-intro.pptx` and
+`slides/copilot-intro.pt-BR.pptx`, an introduction to present before pointing people at Basic.
+
+````
+---
+title: How to use Copilot      the file's title property
+level: basic                   the level every `from:` must name a topic or module of
+---
+# How to use Copilot           the title slide; the lines below it are the subtitle
+
+## What Copilot is             a slide in the Title and Content layout
+<!-- from: llm -->             required: the lessons it draws on. Checked against the roadmaps
+- A bullet                     "  - " is a sub-bullet; any other line is a paragraph with no bullet
+
+## Copilot in Word: …
+<!-- from: wordmake -->
+### Before                     exactly two ### headings make it a Comparison slide, one column each
+…
+### After
+…
+
+Notes:                         required on every slide: everything after it is the speaker notes.
+Lesson: {{topic:wordmake}}.    **bold**, *italic*, `code`; a {{topic:}} or {{module:}} shows the target's title
+````
+
+A deck uses PowerPoint's standard layouts in the plain 16:9 Office theme and fills only their placeholders, with no
+position or font set on a slide, so a presenter can apply their own template under *Design* and the text reflows.
+Text is sized to fit without autofit having to shrink it; check a long slide by rendering it (LibreOffice:
+`soffice --headless --convert-to pdf <deck>.pptx`).
+
+A slide with no notes, a slide other than the title slide with no `from:`, a `from:` naming a topic outside the
+deck's level, and an unknown macro all fail the build. A `.pt-BR.md` must keep the English deck's slides, layouts
+and `from:` topics, or the build fails.
+pt-BR UI labels follow the lessons' rule, pt-BR first with the English in parentheses.
 
 ## Lesson syntax
 

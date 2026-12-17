@@ -96,7 +96,7 @@ the replica cannot answer: *was this revision released today?* A drawing release
 `V_RELEASED_REVISIONS` until tonight, and an agent answering from the replica is confidently a day
 stale.
 
-Teamcenter has a REST API and no prebuilt connector, the stated trigger for building one. A `In Company
+Teamcenter has a REST API and no prebuilt connector, the stated trigger for building one. An `In Company
 Teamcenter Live` connector with one operation — `GetItemRevisionStatus`, taking an 11-character
 Teamcenter number and returning its current release status — gives the Production Assistant a
 same-day answer beside its replica tools, and gives the document revision flow in
