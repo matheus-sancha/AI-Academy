@@ -353,6 +353,8 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
   ([#131](https://github.com/matheus-sancha/AI-Academy/issues/131)).
 - **UI labels.** The pt-BR label comes first, with the English in parentheses: `Selecione **Anexar**
   (*Attach*)`. Each label is checked once against the real pt-BR UI in the tenant.
+- **Terms.** Every translation uses the terms and conventions in
+  [`pt-BR-glossary.md`](pt-BR-glossary.md), and adds any new term there in the same PR.
 - **Upkeep.** Any change to an English Basic lesson or overview, a re-verified `volatile` block
   included, updates its pt-BR file **in the same commit**. pt-BR never lags.
 - **Staleness.** Each pt-BR file records a short hash of the English file it translates in its front

@@ -15,7 +15,7 @@ com citações.
 Um assistente que acerta 95% das vezes e mostra que está em dúvida nos outros 5% é útil. Um que acerta
 95% das vezes e está *igualmente confiante* nos outros 5% é perigoso, porque nada na resposta distingue
 um caso do outro. Fluência não é sinal de exatidão. Na In Company, um critério de aceitação inventado
-faz aprovar uma solda que deveria ter sido rejeitada, e "o Copilot disse" não serve de defesa.
+leva à aprovação de uma solda que deveria ter sido rejeitada, e "o Copilot disse" não serve de defesa.
 
 ## Como funciona
 
