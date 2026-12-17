@@ -127,7 +127,7 @@ network lives in `check_links.py`.
 | `_source/course/<module>/*.pt-BR.md` | A pt-BR translation of the lesson or overview next to it (Basic only), tied to it by a `source:` hash. See [`_build/README.md`](_build/README.md). |
 | `_source/course/scenario.md` | The In Company reference scenario, shared by every level. |
 | `_build/` | Build and link-check scripts, page templates, and the search and progress JS. See [`_build/README.md`](_build/README.md) for the full lesson syntax and every macro. |
-| `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md) and research notes. |
+| `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md), [`pt-BR-glossary.md`](docs/pt-BR-glossary.md) (the terms every pt-BR translation uses) and research notes. |
 
 Built files are never committed.
 

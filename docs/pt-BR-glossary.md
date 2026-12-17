@@ -1,9 +1,9 @@
 # pt-BR glossary
 
-The terms every pt-BR translation uses: the Basic lessons and overviews, and the Basic slide deck. A
-translation follows this list. A term it needs that isn't here is added in the same PR, so the next
-translation finds it. How translation works overall is in [`course-design.md`](course-design.md),
-*Translation*.
+The terms every pt-BR translation uses: the Basic lessons and overviews, and the Basic slide deck, which
+PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A term it needs that
+isn't here is added in the same PR, so the next translation finds it. How translation works overall is in
+[`course-design.md`](course-design.md), *Translation*.
 
 ## Conventions
 
@@ -163,3 +163,5 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | material certificate / purchase specification | certificado de material / especificação de compra | |
 | yield strength | limite de escoamento | |
 | customer agreement / non-disclosure agreement | contrato com o cliente / acordo de confidencialidade | |
+| work order | ordem de serviço | the SAP order (`100004521`); not *ordem de produção* |
+| operator | operador | a person on the floor; an SAP *operation* is an *operação* |
