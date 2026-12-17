@@ -51,6 +51,8 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | What you will be able to do | O que você vai conseguir fazer |
 | The thread through this module | O fio condutor deste módulo |
 | Self-check | Autoavaliação |
+| Prompts to try | Prompts para experimentar |
+| Start from / Weak prompt / What came back / Improved prompt / Check | Ponto de partida / Prompt fraco / O que voltou / Prompt melhorado / Confira |
 
 ## AI and prompting terms
 
@@ -87,6 +89,10 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | iteration / test case / run | iteração / caso de teste / execução | |
 | follow up (in the chat) | continuar a conversa | |
 | agent | agente | |
+| "not recorded" | "não registrado" | the gap value the handover-note prompt asks for |
+| `[TO CONFIRM]` | `[A CONFIRMAR]` | the placeholder a template prompt asks for; later mentions follow the prompt |
+| OK / CHECK | OK / VERIFICAR | the values a check-column prompt asks for |
+| rework (a passage) | reformular / reformulação | not *retrabalho*, which on the floor is repair work |
 
 ## Copilot and Microsoft 365 terms
 
@@ -114,6 +120,20 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | outline (PowerPoint) | roteiro | |
 | speaker notes | anotações do orador | |
 | recap (Teams) | recapitulação | |
+| web grounding / work grounding | fundamentação na web / fundamentação no trabalho | |
+| governing document / governs | documento que prevalece / prevalece | |
+| tracked changes | controle de alterações; alterações controladas | the Word feature / the edits it records |
+| comment thread / embedded object | conversa de comentários / objeto incorporado | |
+| template | modelo | *modelo* in prose; *template* in a key term's parentheses |
+| PivotTable / status bar / formula bar | tabela dinâmica (*PivotTable*) / barra de status / barra de fórmulas | |
+| formula completion / formula by example | preenchimento de fórmulas / fórmula por exemplo | |
+| merged cells / numbers stored as text | células mescladas / números armazenados como texto | |
+| check out / check in (SharePoint) | check-out / check-in | *fazer o check-in* |
+| sample slide / placeholder / theme colours, theme fonts | slide de exemplo / espaço reservado / cores do tema, fontes do tema | |
+| Slide Master | Slide Mestre (*Slide Master*) | |
+| brand kit / on-brand | kit de marca / dentro da identidade visual | |
+| stock image / text box / shape | imagem de banco / caixa de texto / forma | |
+| briefing (deck) | briefing / apresentação de briefing | |
 
 ## UI labels
 
@@ -129,6 +149,21 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | Insert below / Replace | Inserir abaixo / Substituir | deck (Word) |
 | Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook) |
 | Recap | Recapitulação | deck (Teams) |
+| Auto / Quick Response / Think deeper | Automático / Resposta rápida / Pensar mais a fundo | `m365chat` |
+| Chat only (Word) / View more / Summary | Somente chat / Ver mais / Resumo | `wordask` |
+| Generate / Regenerate / Auto Rewrite | Gerar / Gerar novamente / Reescrita automática | `wordmake` |
+| Apps and more / Create / What do you want to create? / Browse all templates / Browse brand templates | Aplicativos e mais / Criar / O que você quer criar? / Procurar todos os modelos / Procurar modelos da marca | `wordtemplate` |
+| Compare (Word review) | Comparar | `wordlimits` |
+| Plan / Chat (Excel) | Planejar / Chat | `excelask`, `excellimits` |
+| Home > Format as Table / My table has headers | Página Inicial > Formatar como Tabela / Minha tabela tem cabeçalhos | `excelmake`, `excellimits` |
+| Select sources / Work | Selecionar fontes / Trabalho | `excelmake` |
+| File > Options > Copilot / Copilot Settings | Arquivo > Opções > Copilot / Configurações do Copilot | `excelformula` |
+| `IF` / `SUM` / `XLOOKUP` (Excel functions) | `SE` / `SOMA` / `PROCX` | `excelformula` |
+| AutoSave / Calculation Options / Automatic / Excel Workbook | Salvamento Automático / Opções de Cálculo / Automático / Pasta de Trabalho do Excel | `excellimits` |
+| "Unsupported file state" | "Estado de arquivo sem suporte" | `excellimits` |
+| Add content | Adicionar conteúdo | `pptmake` |
+| Select brand / "AI-generated" | Selecionar marca / "Gerada por IA" | `pptbrand` |
+| Auto-rewrite / Condense / Make professional | Reescrita automática / Condensar / Tornar profissional | `pptlimits` |
 
 ## In Company terms
 
@@ -165,3 +200,12 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | customer agreement / non-disclosure agreement | contrato com o cliente / acordo de confidencialidade | |
 | work order | ordem de serviço | the SAP order (`100004521`); not *ordem de produção* |
 | operator | operador | a person on the floor; an SAP *operation* is an *operação* |
+| headings inside In Company documents | kept in English | template and SOP sections (*Scope*, *Disposition*) and slide titles of existing decks (*Roles*), like the spreadsheets' column headings |
+| hold point | ponto de espera | |
+| heat / heat number (of bar) | corrida / número da corrida | |
+| grade (of material) | classe | the *Grade* column keeps its English heading |
+| tensile strength / hardness | limite de resistência à tração / dureza | |
+| engineering change (ECN) | alteração de engenharia (ECN) | |
+| handover note | nota de passagem de turno | |
+| nonconforming part | peça não conforme | |
+| toolbox talk | conversa de início de turno | |
