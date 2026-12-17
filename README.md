@@ -46,6 +46,9 @@ Every topic has a lesson and every module has an overview: 313 pages in all. Eve
 and per-topic **progress tracking**. The capstone's code lives in
 [technik-capstone](https://github.com/matheus-sancha/technik-capstone).
 
+The course also ships a **How to use Copilot** slide deck in English and pt-BR (`slides/` in the zip, linked from
+the home page): 15 slides with speaker notes, for a 20–30 minute introduction before people start Basic.
+
 **Next:** a pt-BR translation of Basic.
 
 ## How the course works
@@ -66,10 +69,10 @@ and per-topic **progress tracking**. The capstone's code lives in
 
 ## Build it from source
 
-For anyone editing the content. You need Python 3 and one dependency.
+For anyone editing the content. You need Python 3 and two dependencies.
 
 ```bash
-pip install -r _build/requirements.txt          # once
+pip install -r _build/requirements.txt          # once: markdown-it-py, python-pptx
 python _build/build.py --out dist               # build into dist/ (gitignored)
 ```
 
@@ -121,6 +124,7 @@ network lives in `check_links.py`.
 | `_source/course/<module>/<topic-id>.md` | A lesson body. Its title and "Go deeper" links come from the roadmap. |
 | `_source/course/<module>/overview.md` | A module's own page: outcomes, what it assumes, self-check. |
 | `_source/course/scenario.md` | The In Company reference scenario, shared by every level. |
+| `_source/slides/` | The **How to use Copilot** slide deck, in English and pt-BR. The build writes it to `slides/*.pptx`. |
 | `_build/` | Build and link-check scripts, page templates, and the search and progress JS. See [`_build/README.md`](_build/README.md) for the full lesson syntax and every macro. |
 | `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md) and research notes. |
 

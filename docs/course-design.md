@@ -356,6 +356,9 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
   included, updates its pt-BR file **in the same commit**. pt-BR never lags.
 - **Staleness.** Each pt-BR file records a short hash of the English file it translates in its front
   matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches.
+- **The slide deck.** *How to use Copilot* (`_source/slides/`) is translated whole, as
+  `copilot-intro.pt-BR.md`, and the build fails if its slides, layouts or `from:` lessons drift from the English
+  deck's. It has no `source:` hash yet.
 - **When.** The translation runs as its own effort **after Advanced is written**: build support first
   (overview translations, the source hash and its `--strict` check), then one module at a time, then
   the pt-BR label check.
