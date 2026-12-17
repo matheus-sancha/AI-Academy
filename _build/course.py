@@ -1,9 +1,14 @@
 """Course lessons, overview pages, the scenario page and the search index (called from build.py).
 
 Source layout (see docs/course-design.md):
-    _source/course/<MODULE>/overview.md       optional module overview (outcomes, prerequisites)
-    _source/course/<MODULE>/<topic>.md        lesson body; file name = roadmap topic id, title/links come from the roadmap
-    _source/course/<MODULE>/<topic>.pt-BR.md  optional translation (may start with front matter "title: ...")
+    _source/course/<MODULE>/overview.md        optional module overview (outcomes, prerequisites)
+    _source/course/<MODULE>/overview.pt-BR.md  optional translation (front matter "source: ...", may add "title: ...",
+                                               "intro: ..." in place of the roadmap's module title and intro)
+    _source/course/<MODULE>/<topic>.md         lesson body; file name = roadmap topic id, title/links come from the roadmap
+    _source/course/<MODULE>/<topic>.pt-BR.md   optional translation (front matter "source: ...", may add "title: ...")
+
+Every translation's front matter carries `source: <hash>`, source_hash() of the English file it translates.
+A missing or stale hash is a warning, so --strict fails until the translation is updated (see source_hash.py).
 
 Markdown extras:
     > [!NOTE] / [!TIP] / [!IMPORTANT] / [!WARNING] / [!CAUTION]   callouts (GitHub syntax)
@@ -21,7 +26,7 @@ Maintenance markers. Dated YYYY-MM; each warns once it is older than STALE_MONTH
     <!-- unknown since=YYYY-MM --> ... <!-- /unknown -->        SHOWN as a "Not yet verified" callout and listed in the
                                                                 build report. Each tag on a line of its own; no nesting.
 """
-import datetime, html, json, re, shutil, subprocess
+import datetime, hashlib, html, json, re, shutil, subprocess
 from pathlib import Path
 from markdown_it import MarkdownIt
 
@@ -267,7 +272,10 @@ def discover(levels, root, report):
         sections.setdefault(s["id"], (lvl, s))
         s["level"], s_id = lvl, s["id"]
         sdir = course_dir / s_id
-        s["overview"] = sdir / "overview.md" if (sdir / "overview.md").exists() else None
+        s["overviews"] = {lang: sdir / f"overview{suf}.md" for lang, suf in LANGS.items()
+                          if (sdir / f"overview{suf}.md").exists()}
+        if s["overviews"] and "en" not in s["overviews"]:
+            report.error(f"{s_id}/overview: translation without the English overview")
         for t in s["topics"]:
             t["sources"] = {} if t["assumed"] else {lang: sdir / f"{t['id']}{suf}.md" for lang, suf in LANGS.items()
                                                     if (sdir / f"{t['id']}{suf}.md").exists()}
@@ -280,11 +288,45 @@ def discover(levels, root, report):
         if sdir.name not in sections:
             report.error(f"_source/course/{sdir.name}: no roadmap module with that id"); continue
         s = sections[sdir.name][1]
-        known = {f"{t['id']}{suf}.md" for t in s["topics"] if not t["assumed"] for suf in LANGS.values()}
+        known = {f"{name}{suf}.md" for name in ["overview"] + [t["id"] for t in s["topics"] if not t["assumed"]]
+                 for suf in LANGS.values()}
         for f in sorted(sdir.glob("*.md")):
-            if f.name != "overview.md" and f.name not in known:
+            if f.name not in known:
                 report.error(f"_source/course/{sdir.name}/{f.name}: orphan lesson (no topic with that id in module {sdir.name})")
     link_assumed(levels)
+    check_sources([s["overviews"] for _, s in sections.values()] +
+                  [t["sources"] for _, s in sections.values() for t in s["topics"]], root, report)
+
+
+def source_hash(path):
+    """The short hash a translation records as `source:`: the English file's text, newlines normalised."""
+    return hashlib.sha256(Path(path).read_text(encoding="utf-8").encode("utf-8")).hexdigest()[:8]
+
+
+def english_of(path):
+    """The English file a translation translates (`x.pt-BR.md` -> `x.md`), or None for an English file."""
+    path = Path(path)
+    for suf in LANGS.values():
+        if suf and path.name.endswith(f"{suf}.md"):
+            return path.with_name(path.name[:-len(f"{suf}.md")] + ".md")
+    return None
+
+
+def check_sources(pages, root, report):
+    """Warn for every translation whose `source:` hash is missing or no longer matches its English file.
+
+    pages: one {lang: path} dict per lesson or overview. A translation without its English file is discover()'s error."""
+    rel = lambda p: p.relative_to(root).as_posix()
+    for sources in pages:
+        for lang, path in sources.items():
+            if lang == "en" or "en" not in sources: continue
+            en, have = sources["en"], front_matter(path.read_text(encoding="utf-8"))[0].get("source")
+            fix = f"run `python _build/source_hash.py {rel(path)}`"
+            if not have:
+                report.warn(f"{rel(path)}: no `source:` hash of {rel(en)} in its front matter; {fix}")
+            elif have.strip() != source_hash(en):
+                report.warn(f"{rel(path)}: {rel(en)} changed since it was translated (source {have.strip()}, "
+                            f"now {source_hash(en)}); update the translation, then {fix}")
 
 
 def link_assumed(levels):
@@ -314,13 +356,12 @@ def sequence(sections):
 
 
 def has_course(s):
-    return bool(s["overview"] or any(t["sources"] for t in s["topics"]))
+    return bool(s["overviews"] or any(t["sources"] for t in s["topics"]))
 
 
-def page_href(page):
+def page_href(page, lang="en"):
     kind, s, t = page
-    base = f"course/{s['id']}/"
-    return base + ("index.html" if kind == "overview" else f"{t['id']}.html")
+    return f"course/{s['id']}/index{LANGS[lang]}.html" if kind == "overview" else lesson_href(t, lang)
 
 
 def page_title(page, lang="en"):
@@ -437,15 +478,15 @@ def build(levels, metas, root, out, report):
         for n, page in enumerate(seq):
             kind, s, t = page
             prev_p, next_p = (seq[n - 1] if n else None), (seq[n + 1] if n + 1 < len(seq) else None)
-            langs = t["sources"] if kind == "lesson" else {"en": None}
-            for lang in langs:
+            langs = t["sources"] if kind == "lesson" else s["overviews"] or {"en": None}
+            for lang, src in langs.items():
                 ui = UI[lang]
-                href = page_href(page) if lang == "en" else lesson_href(t, lang)
-                title, pills, deeper, toc_extra, status_id = page_title(page), "", "", "", ""
+                href = page_href(page, lang)
+                pills, deeper, toc_extra, status_id = "", "", "", ""
+                meta, body = front_matter(src.read_text(encoding="utf-8")) if src else ({}, "")
+                where = src.relative_to(root).as_posix() if src else f"{s['id']} intro"
                 if kind == "lesson":
-                    meta, body = front_matter(langs[lang].read_text(encoding="utf-8"))
                     title = meta.get("title", t["title"])
-                    where = langs[lang].relative_to(root).as_posix()
                     if lang == "en" and not t["opt"] and not re.search(r"^## TL;DR", body, re.M):
                         report.warn(f"{where}: full lesson should start with '## TL;DR'")
                     pills = ((f'<span class="pill opt">{ui["opt"]}</span>' if t["opt"] else "") +
@@ -458,10 +499,8 @@ def build(levels, metas, root, out, report):
                         toc_extra = f'<li><a href="#go-deeper">{ui["deeper"]}</a></li>'
                     status_id = t["id"]
                 else:
-                    body = s["overview"].read_text(encoding="utf-8") if s["overview"] else ""
-                    where = s["overview"].relative_to(root).as_posix() if s["overview"] else f"{s['id']} intro"
-                    title = s["title"]
-                    body = f"{s['intro']}\n\n{body}"
+                    title = meta.get("title", s["title"])
+                    body = f"{meta.get('intro', s['intro'])}\n\n{body}"
                 content, headings, mermaid = render(body, where, report, refs)
                 if kind == "overview":
                     content += (f'<h2 id="lessons">{ui["lessons"]}</h2><ol class="module-lessons">' + "".join(
@@ -469,10 +508,10 @@ def build(levels, metas, root, out, report):
                     headings.append(("lessons", ui["lessons"]))
                 toc = "".join(f'<li><a href="#{hid}">{html.escape(h)}</a></li>' for hid, h in headings) + toc_extra
                 switch = ""
-                if kind == "lesson" and len(langs) > 1:
+                if len(langs) > 1:
                     current = ' aria-current="page"'
                     switch = '<nav class="lang">' + "".join(
-                        f'<a href="../../{lesson_href(t, l)}"{current if l == lang else ""}>{"EN" if l == "en" else l}</a>'
+                        f'<a href="../../{page_href(page, l)}"{current if l == lang else ""}>{"EN" if l == "en" else l}</a>'
                         for l in langs) + "</nav>"
                 status = ""
                 if status_id:

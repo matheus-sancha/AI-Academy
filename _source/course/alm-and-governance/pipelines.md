@@ -100,7 +100,7 @@ release workflow in {{topic:stageship}}, and no pipeline here deploys them. A re
 assistant and a release of the server behind it are two events, and someone has to decide which goes first.
 
 In Company's one manual rule: nothing is promoted to production until the evaluation set from
-{{topic:testsets}} has been run in *In Company Agents Test* by hand, because no pipeline stage runs it.
+{{topic:testsets}} has been run in the *In Company Agents Test* environment by hand, because no pipeline stage runs it.
 
 ## Design guidance
 

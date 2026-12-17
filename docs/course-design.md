@@ -354,15 +354,18 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
   lands. There is no external translator.
 - **Scope.** All 37 lessons **and every module overview** (outcomes and self-checks), so a pt-BR reader
   can go end to end through a module. The roadmap page, `scenario.md` and the search index stay
-  English. Overviews need build support: today only lessons accept `<topic>.pt-BR.md`.
+  English. Overviews translate like lessons, as `overview.pt-BR.md`
+  ([#131](https://github.com/matheus-sancha/AI-Academy/issues/131)).
 - **UI labels.** The pt-BR label comes first, with the English in parentheses: `Selecione **Anexar**
   (*Attach*)`. Each label is checked once against the real pt-BR UI in the tenant.
 - **Upkeep.** Any change to an English Basic lesson or overview, a re-verified `volatile` block
   included, updates its pt-BR file **in the same commit**. pt-BR never lags.
 - **Staleness.** Each pt-BR file records a short hash of the English file it translates in its front
-  matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches.
+  matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches or is
+  missing. After updating a translation, `python _build/source_hash.py <file>` records the new hash.
 - **When.** The translation runs as its own effort **after Advanced is written**: build support first
-  (overview translations, the source hash and its `--strict` check), then one module at a time, then
+  (overview translations, the source hash and its `--strict` check: done in
+  [#131](https://github.com/matheus-sancha/AI-Academy/issues/131)), then one module at a time, then
   the pt-BR label check.
 
 ## Delivery & tooling
@@ -395,7 +398,7 @@ _source/
     how-copilot-works/
       overview.md                            outcomes, assumed knowledge, self-check
       llm.md  context.md  hallucination.md   lessons (file name = topic id)
-      llm.pt-BR.md                           optional translation
+      overview.pt-BR.md  llm.pt-BR.md        optional translations, each with `source: <hash>`
 ```
 
 ### What the build enforces
