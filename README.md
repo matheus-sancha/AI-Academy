@@ -90,6 +90,10 @@ python _build/build.py --out dist --strict --pdf   # release build: any warning 
 python _build/check_links.py basic.md intermediate.md advanced.md
 ```
 
+```bash
+python -m unittest discover -s _build             # the build's own tests (run them after changing _build/)
+```
+
 `build.py` never goes online, because the course is read over `file://`. The one check that needs the
 network lives in `check_links.py`.
 
@@ -120,9 +124,10 @@ network lives in `check_links.py`.
 | `_source/<level>.md` | One roadmap per level. These own every module id, topic id, title, flag and curated link. |
 | `_source/course/<module>/<topic-id>.md` | A lesson body. Its title and "Go deeper" links come from the roadmap. |
 | `_source/course/<module>/overview.md` | A module's own page: outcomes, what it assumes, self-check. |
+| `_source/course/<module>/*.pt-BR.md` | A pt-BR translation of the lesson or overview next to it (Basic only), tied to it by a `source:` hash. See [`_build/README.md`](_build/README.md). |
 | `_source/course/scenario.md` | The In Company reference scenario, shared by every level. |
 | `_build/` | Build and link-check scripts, page templates, and the search and progress JS. See [`_build/README.md`](_build/README.md) for the full lesson syntax and every macro. |
-| `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md) and research notes. |
+| `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md), [`pt-BR-glossary.md`](docs/pt-BR-glossary.md) (the terms every pt-BR translation uses) and research notes. |
 
 Built files are never committed.
 
