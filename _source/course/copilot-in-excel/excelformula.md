@@ -1,15 +1,15 @@
 ## TL;DR
 
-Copilot explains a formula you don't understand and proposes one for a result you describe, its most
-useful work in Excel. Both need checking. Read the formula against what you asked
-for, and test it on rows where you already know the answer, including one that sits exactly on a limit.
+Copilot explains a formula you don't understand and proposes one for a result you describe. Both need
+checking. Read the formula against what you asked
+for, and test it on rows whose answer you know, including one exactly on a limit.
 A formula that's wrong the same way on every row looks perfectly right in a chart.
 
 ## Why it matters
 
-A wrong answer in a chat is one wrong answer. A wrong formula is wrong on every row it fills, including
-rows added later, and a column of tidy results looks more trustworthy than prose. Most formula mistakes
-raise no error. They answer a different question: `>` where you needed `>=`, the tensile column instead
+A wrong formula is wrong on every row it fills, including rows added later, and tidy results look more
+trustworthy than prose. Most formula mistakes
+raise no error; they answer a different question: `>` where you needed `>=`, the tensile column instead
 of the yield column, a limit typed into the formula that nobody updates.
 
 ## How it works
@@ -31,9 +31,8 @@ on the web, **File** > **Options** > **Copilot Settings**.
 
 ### Explaining a formula
 
-Select a cell and ask *"Explain the formula in the selected cell"*, or name it: *"Explain the formula
-in D3."* This is the low-risk use: the formula already exists, and the formula bar shows it in full to
-check the explanation against.
+Select a cell and ask Copilot to explain its formula, or name the cell (*"Explain the formula in D3"*).
+It's the low-risk use: the formula bar shows the formula in full to check the explanation against.
 
 ### Reading a formula
 
@@ -44,12 +43,12 @@ Every formula starts with `=` and holds up to four kinds of thing: **functions**
 2. **The operators.** Does *"at least"* appear as `>=`, not `>`?
 3. **The constants.** Is the limit right, and should it be in the formula at all?
 
-Microsoft advises putting a constant in its own cell and referring to it, rather than typing it into
-the formula. Then there's one place to read a limit and one place to change it.
+Microsoft advises putting a constant in its own cell and referring to it, so a limit has one place to
+read and change.
 
 ### Testing a formula
 
-Then test it on rows whose answer you already know:
+Test it on rows whose answer you already know:
 
 - one row clearly passing,
 - one clearly failing,
@@ -63,25 +62,62 @@ Most wrong formulas fail one of those four.
 A table holds ten supplier material certificates, with a *Yield strength (MPa)* column. The purchase
 specification calls for at least 485 MPa. You ask Copilot:
 
-> *Add a column called Yield check that says OK if Yield strength (MPa) meets the minimum in cell J1,
-> and CHECK if it doesn't or if the cell is blank.*
+```text
+Add a column called Yield check that says OK if Yield strength (MPa) meets the minimum in cell J1,
+and CHECK if it doesn't or if the cell is blank.
+```
 
-Cell J1 holds `485`, labelled *Minimum yield (MPa)*. Copilot adds the column and explains it. Now read
-the formula. Suppose part of it is `[@[Yield strength (MPa)]]>J1`. *Meets the minimum* means `>=`, so a
-certificate at exactly 485 MPa gets CHECK. That error is cautious. Reading the tensile column instead
-would mark weak heats OK.
+Cell J1 holds `485`, labelled *Minimum yield (MPa)*. Copilot adds the column. Read the formula. Suppose
+part of it is `[@[Yield strength (MPa)]]>J1`. *Meets the minimum* means `>=`, so a certificate at exactly
+485 MPa gets CHECK. That error is cautious. Reading the tensile column instead would mark weak heats OK.
 
-Then test it. Type `485` into a spare row: OK? Clear it: CHECK? Try a known failing value. Only then
-delete the test row and trust the column, for what it checks. *OK* means one number meets one limit, not
+Then test it. Type `485` into a spare row: OK? Clear it: CHECK? Try a known failing value. Then delete
+the test row. *OK* means one number meets one limit, not
 that the certificate is accepted.
 
 ## Using it well
 
 - **Describe the result, the columns and the limit** in the prompt, by name ({{topic:clarity}}).
 - **Keep limits in their own labelled cells**, and ask Copilot to refer to them.
-- **Read the formula before you read the results**: references, operators, constants.
-- **Test on four known rows**: pass, fail, exactly on the limit, blank.
-- **Ask for an explanation** of any formula you inherit, and check it against the formula bar.
+- **Read the formula before the results**: references, operators, constants.
+- **Test four known rows**: pass, fail, on the limit, blank.
+- **Ask for an explanation** of any formula you inherit.
+
+## Prompts to try
+
+**Explain an inherited formula.** *Start from:* the cell selected, with the pane in **Chat only**.
+
+```text
+Explain the formula in the selected cell step by step. Name each column it reads, each constant it
+uses and what it returns for a blank cell.
+```
+
+*Check:* the explanation against the formula bar: references, operators, constants.
+
+**Add a calculated column.** *Start from:* the certificate table, with `485` in J1.
+
+```text
+Add a column called Margin (MPa) that subtracts the value in cell J1 from Yield strength (MPa).
+Refer to J1; don't type the number. Leave the cell blank if the yield value is blank.
+```
+
+*Check:* 485 gives 0, a blank stays blank, and one row matches your own subtraction.
+
+**Before and after: a vague check.** *Start from:* the same table.
+
+```text
+Add a column that flags bad certificates.
+```
+
+*What came back:* a formula testing *Tensile strength (MPa)* against `485`, typed into the formula.
+*Improved:*
+
+```text
+Add a column called Yield check that says OK if Yield strength (MPa) is at least the value in cell
+J1, and CHECK if it is lower or blank. Refer to J1.
+```
+
+*Check:* it reads the yield column, uses `>=` and refers to J1. Test 485 and a blank.
 
 ## Pitfalls
 

@@ -142,10 +142,10 @@ not yet written. Basic's rows describe what was written.
 | `how-copilot-sees-your-work` | Revision C of `SWI70000318` in a site production can't open; `SWI70000402` not found; the *Confidential* customer specification for `PRJ-2031`; a chat summary that ranks people |
 | `copilot-chat` | Finding which document covers weld prep inspection, and checking the citation; what happened on `PRJ-2031` this week; prompts for the plant safety page's cladding-cell rule, `SWI70000318` section 5.2 beside the Standards page, and the limits in an uploaded `SWI70000318` |
 | `copilot-in-word` | Asking `SWI70000318` for a quote rather than a summary; drafting a note from the file; filling `GWI70000027` for a new LWI; reviewing revision C with tracked changes; prompts for section 5.2's two limits, the missing appendix B, a handover note from QN `300001234`, a note from `DGL70000009` section 3, the LWI's *Scope* and *Records*, `SOP70000101`'s *Disposition* and a Portuguese question about section 5 |
-| `copilot-in-excel` | A table of the ten supplier material certificates: asking, filling, a formula against the 485 MPa minimum, and a messy supplier spreadsheet |
+| `copilot-in-excel` | A table of the ten supplier material certificates: asking, filling, a formula against the 485 MPa minimum, and a messy supplier spreadsheet; prompts for finding a certificate, a margin column against the 485 MPa in a cell, a Plan before tidying the supplier's sheet, and filling the table a few rows at a time |
 | `copilot-in-powerpoint` | An old QN training deck that disagrees with `SOP70000101`, on who decides the disposition and on the number of priority levels (four, against the SOP's three); a six-slide supervisor briefing built from the SOP, put on the corporate template and edited down; a toolbox talk for new cladding operators built from `SWI70000318` |
-| `copilot-in-outlook` | The document controller's thread about the three documents past their review date: summary, drafted reminders, Prioritize, and what the summary missed |
-| `copilot-in-teams` | The channel thread on `ECN70000042` and revision C; a rewritten status post; a design review recap with a misheard document number |
+| `copilot-in-outlook` | The document controller's thread about the three documents past their review date: summary, drafted reminders, Prioritize, and what the summary missed; prompts for what was decided and what is still open, a reminder and a reply, Prioritize phrases, the withdrawal reply, and a shared-mailbox thread |
+| `copilot-in-teams` | The channel thread on `ECN70000042` and revision C; a rewritten status post; a design review recap with a misheard document number; prompts for the thread's open questions and shared files, a status post's tone and a Brazilian Portuguese translation, a decision and its owner, and a list of every number said, to catch a misheard `SWI70000381` |
 | `using-agents-others-built` | Asking the Production Assistant about work order `100004521` and auditing the cited half and the looked-up half; asking it outside its job |
 | `finishing-basic` | A week of the habits: the QN prompt, the Chat question about weld prep inspection, the certificate table, the overdue-documents reminder, an agent answering outside its job |
 
@@ -309,7 +309,7 @@ can read. A Word copy someone saved shows only the revision letter printed in it
 | `TDS70000044`, a technical datasheet for a coating In Company no longer buys. Past its review date, and cited in the cladding supplier's purchase specification | TDS | `copilot-in-outlook`, `automation-and-workflows` |
 | `DGL70000009` Cladding Design Guidelines. Section 3 explains the 3.0 mm: 0.5 mm dilution + 1.0 mm machining + 1.5 mm service. It explains, it does not set the requirement | DGL (Teamcenter) | Engineering questions, `copilot-in-word`, `knowledge-and-rag`, `advanced-rag` |
 | *Weld Overlay Acceptance Criteria*, on the In Company Standards site: a summary table, which says the work instruction governs where the two differ | SharePoint | `how-copilot-sees-your-work`, `copilot-chat`, `using-agents-others-built`, `knowledge-and-rag`, `testing-and-evaluation` |
-| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered like `MC-0413`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. In Company's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
+| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered `MC-0413` to `MC-0422`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. In Company's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
 | The customer specification for `PRJ-2031`, labelled *Confidential* | Customer document | `how-copilot-sees-your-work` |
 | Plant safety and PPE rules | Web page (SharePoint) | `copilot-chat`, `knowledge-and-rag` |
 | Quality notification text, as a user pastes it or the assistant returns it (see below) | QN | `prompting`, `copilot-in-word`, `using-agents-others-built`, `safety-and-moderation`, `snowflake-cortex` |
@@ -341,7 +341,7 @@ twenty-three messages about `SOP70000114`, `SWI70000318` and `TDS70000044`. In m
 says the datasheet is cited in the cladding supplier's purchase specification. In message 6, everyone
 agrees to re-review all three. Message 14 asks whether `SOP70000114` needs a full review or only a
 date change, and nobody answers. In messages 21–22, the datasheet's owner proposes withdrawing it, and
-someone agrees.
+someone agrees. The thread's subject is *Documents past their review date*.
 
 **Roles.** Basic names roles, never people: production and shift supervisors, the quality engineer
 assigned to a QN, the quality lead, the document controller, manufacturing engineers, a production

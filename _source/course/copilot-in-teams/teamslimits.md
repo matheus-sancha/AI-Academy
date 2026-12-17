@@ -1,15 +1,14 @@
 ## TL;DR
 
-Teams is the one app where what Copilot can do depends on a setting somebody else chose. You can use
-Copilot during a meeting without a transcript. But asking about the meeting **afterwards** needs a
-transcript, and whether there is one is up to the organiser's meeting options. So two meetings on the
-same day can give you a full recap and nothing at all. A transcript can also mishear, and everything
+In Teams, what Copilot can do depends on a setting somebody else chose. It works during a meeting without
+a transcript, but asking about it **afterwards** needs one, and that's the organiser's choice. So two
+meetings on one day can give a full recap and nothing. A transcript can also mishear, and everything
 built on it inherits the error.
 
 ## Why it matters
 
-People assume Copilot remembers every meeting. It remembers the ones that were transcribed. Finding
-that out the morning after, when you need the decision, is too late.
+People assume Copilot remembers every meeting. It remembers only the transcribed ones, and the
+morning after is a bad time to find out.
 
 ## How it works
 
@@ -38,13 +37,12 @@ the spoken language. Recording starts transcription automatically. Who may do it
 the organiser sets: organisers and co-organisers, presenters as well, or no one.
 <!-- /verified -->
 
-So if a meeting matters, ask the organiser beforehand. If you're the organiser, decide before people
-join. Everyone sees a notice when a meeting is being transcribed.
+So if a meeting matters, ask the organiser beforehand, or decide before people join if it's yours.
 
 ### Other meetings and other content
 
 - **Meetings outside In Company.** Microsoft: *"Copilot won't work in meetings that are hosted outside
-  the participant's organization."* A supplier's meeting is outside its reach.
+  the participant's organization."*
 - **Shared content.** In chats, Copilot can't read images, Loop components or shared files
   ({{topic:teamsask}}).
 - **Languages.** Microsoft lists English, Spanish, Japanese, French, German, Portuguese, Italian and
@@ -53,41 +51,72 @@ join. Everyone sees a notice when a meeting is being transcribed.
 ### When the transcript is wrong
 
 Copilot names people by *"the first string in the attendee's display name"*. Two attendees with the
-same first name look the same in its answers. People can also hide their identity in transcripts.
+same first name look the same. People can also hide their identity in transcripts.
 
 <!-- verified tenant=2026-10 -->
 Microsoft's pages don't say how well transcription handles document and part numbers, names, or two
 people talking at once.
 <!-- /verified -->
 
-Assume it can get them wrong. A recap is built on the transcript, so it repeats what it misheard.
+Assume it can get them wrong: the recap repeats what the transcript misheard.
 
 ## In practice at In Company
 
-Two meetings on the same day, both about revision C of `SWI70000318`, *Cladding Preparation and
-Inspection*.
+Two meetings on one day, both about revision C of `SWI70000318`.
 
-**The morning design review** is set to *During and after the meeting* and is transcribed. The quality
-engineer gets a recap, checks its tasks ({{topic:teamsrecap}}), and asks Copilot what was decided
-about section 5.
+**The morning design review** is set to *During and after the meeting* and transcribed. The quality
+engineer checks the recap's tasks ({{topic:teamsrecap}}) and asks what was decided about section 5.
 
 **The afternoon call with the cladding cell** was set up by someone else, with Copilot *Only during
-the meeting*. The engineer used Copilot during the call, to catch up after joining late. The next
-morning they ask it what the cell agreed about the queue of XT bores. There's no transcript, so
-Copilot has only the meeting chat, which says nothing useful. The engineer writes down what they
-remember, posts it in the chat, and asks the cell to correct it.
+the meeting*. The engineer used Copilot to catch up after joining late. The next
+morning, asking what the cell agreed about the queue of XT bores gets nothing: with no transcript,
+Copilot has only the meeting chat. The engineer posts what they remember there and asks the cell to
+correct it.
 
 Back in the morning recap, one line reads *"Revision C of SWI70000381 to be released after
-qualification."* The transcript had misheard *318* as *381*, and the recap repeated it. `SWI70000381`
-is a different document. The engineer corrects the number before the notes go anywhere.
+qualification."* The transcript misheard *318* as *381*, and the recap repeated it. There is no
+`SWI70000381`. The engineer corrects the number before the notes go anywhere.
 
 ## Using it well
 
 - **Decide on transcription before the meeting**, or ask the organiser to.
 - **Write your own notes** when a meeting isn't transcribed.
-- **Check every document number and name** in a recap against what you know was said.
-- **Don't expect Copilot** in meetings hosted by another organisation.
+- **Check document numbers and names** in a recap.
 - **Watch for shared first names** in tasks and answers.
+
+## Prompts to try
+
+**A misheard number.** *Start from:* the **Recap** tab of a transcribed meeting.
+
+```text
+List every document, ECN and part number mentioned in this meeting, with the time each was said.
+```
+
+*Check:* each number against the Controlled Documents library. A number that isn't there, like
+`SWI70000381`, was misheard.
+
+**No transcript afterwards.** *Start from:* Copilot during a meeting set to *Only during the meeting*.
+
+```text
+Summarise what has been agreed so far about the queue of XT bores, and who is doing what.
+```
+
+*Check:* paste it into the meeting chat before it ends, and ask the cell to correct it.
+
+**Before and after: half a transcript.** *Start from:* the chat of a meeting transcribed from partway
+through.
+
+```text
+What was decided in this meeting?
+```
+
+*What came back:* the second half's decisions, as if they were the whole meeting's. *Improved:*
+
+```text
+When does the transcript start? List what was decided after that, with times.
+```
+
+*Check:* fill in the first half yourself.
 
 ## Pitfalls
 
@@ -103,7 +132,6 @@ is a different document. The engineer corrects the number before the notes go an
 
 **Organiser**: the person who scheduled the meeting and controls its options.
 
-**Meeting options**: the settings for one meeting, including Copilot and who can record and transcribe.
+**Meeting options**: the settings for one meeting, Copilot and transcription included.
 
-**Live transcription**: Teams turning speech into text with speakers' names and timestamps as the
-meeting runs.
+**Live transcription**: Teams turning speech into text, with names and timestamps, as the meeting runs.

@@ -108,7 +108,7 @@ Basic renames the fifth slot because its reader designs nothing (settled here, r
 three written Basic lessons already use the new heading.
 
 The six app modules' lessons add *Prompts to try*, practical prompts to copy
-([#129](https://github.com/matheus-sancha/AI-Academy/issues/129)): at least three, each with what to
+([#129](https://github.com/matheus-sancha/AI-Academy/issues/129), [#130](https://github.com/matheus-sancha/AI-Academy/issues/130)): at least three, each with what to
 start from, the prompt in a fenced `text` block and what to check, and one of them a worked
 before/after. The other Basic modules keep the seven slots.
 
