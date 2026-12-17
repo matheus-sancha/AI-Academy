@@ -17,8 +17,8 @@ not broken. Knowing where Copilot is weak tells you where to read yourself.
 
 Microsoft's FAQ says Copilot in Word is **limited in the number of words it can process per prompt**.
 The summary page adds that Copilot takes the whole document into account but **doesn't always cite
-later content**. Neither page gives the number. You don't need it: the longer the document, the more you ask about a
-section by name.
+later content**. Neither page gives the number. You don't need it: the longer the document, the more you
+ask about a section by name.
 
 ### Language
 
@@ -87,8 +87,8 @@ know whether Copilot reads a deletion as gone, as still there, or at all. So:
 Summarise this SOP.
 ```
 
-**What came back:** four bullets on raising and recording a QN, one on *Closure*, nothing on
-*Disposition*.
+**What came back:** four bullets on raising and recording a QN, one line on *Priority*, nothing on
+*Disposition* or *Closure*.
 
 **Improved prompt:**
 
@@ -100,10 +100,10 @@ Summarise only the Disposition section of this SOP in three bullets. Quote the s
 
 ### Formatting: a hold point marked only in red
 
-**Start from:** a passage whose hold point is shown only by red bold text, selected.
+**Start from:** a passage whose hold points, steps 3 and 6, are shown only by red bold text, selected.
 
 ```text
-Rewrite this passage shorter. Before you do, list every step that is a hold point. In the rewrite, start each of those steps with the words "HOLD POINT:".
+Rewrite this passage shorter. Steps 3 and 6 are hold points. Start each of those steps with the words "HOLD POINT:" and keep them in the rewrite.
 ```
 
 **Check:** choose **Insert below** ({{topic:wordmake}}), and count the hold points in both versions.

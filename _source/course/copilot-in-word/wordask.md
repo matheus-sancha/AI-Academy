@@ -8,8 +8,9 @@ passage and name the section, and read that passage yourself before you act on i
 ## Why it matters
 
 Controlled documents are long, and you usually need one step of them. Copilot in Word gets you to the
-right page fast. It is less good at telling you exactly what that page says. A summary that drops *"at every measurement point"* from an acceptance criterion still
-reads perfectly well, and it changes what gets accepted.
+right page fast. It is less good at telling you exactly what that page says. A summary that drops *"at
+every measurement point"* from an acceptance criterion still reads perfectly well, and it changes what
+gets accepted.
 
 ## How it works
 

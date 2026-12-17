@@ -79,7 +79,8 @@ reading the deck end to end catches it.
 Each starts from the `SOP70000101` briefing.
 
 <!-- unknown since=2026-12 -->
-That Copilot edits a slide you name by number, when you ask in the pane.
+That Copilot edits a slide you name by number, when you ask in the pane. If it doesn't, edit that
+slide yourself.
 <!-- /unknown -->
 
 ### A rewrite softens the deadline (before and after)

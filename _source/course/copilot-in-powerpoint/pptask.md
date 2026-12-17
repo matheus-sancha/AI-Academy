@@ -8,9 +8,10 @@ presentation of a document, not the document itself.
 ## Why it matters
 
 Decks travel. A training deck is still forwarded to new starters long after the procedure behind it
-changed, and Copilot answers from it fluently, with no sign that it's out of date. Microsoft's FAQ says Copilot *"can't
-understand meaning or evaluate accuracy"*. So an answer about a deck is a claim about what the deck
-says. Whether the deck is right is a separate question, and it's yours ({{topic:hallucination}}).
+changed, and Copilot answers from it fluently, with no sign that it's out of date. Microsoft's FAQ says
+Copilot *"can't understand meaning or evaluate accuracy"*. So an answer about a deck is a claim about
+what the deck says. Whether the deck is right is a separate question, and it's yours
+({{topic:hallucination}}).
 
 ## How it works
 

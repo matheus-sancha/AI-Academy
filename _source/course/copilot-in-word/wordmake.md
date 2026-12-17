@@ -7,10 +7,10 @@ way you choose what stays, and you answer for it.
 
 ## Why it matters
 
-Copilot helps with a blank page and with a dense paragraph, and the risk differs. A rework can quietly drop a word that mattered. A draft
-from a description can fill a note with numbers that look right and aren't
-In Company's, because the model writes what is *likely* ({{topic:llm}}), and a likely thickness is not your
-thickness.
+Copilot helps with a blank page and with a dense paragraph, and the risk differs. A rework can quietly
+drop a word that mattered. A draft from a description can fill a note with numbers that look right and
+aren't In Company's, because the model writes what is *likely* ({{topic:llm}}), and a likely thickness is
+not your thickness.
 
 ## How it works
 

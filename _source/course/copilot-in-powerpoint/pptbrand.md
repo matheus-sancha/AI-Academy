@@ -3,12 +3,14 @@
 A generated deck takes its look from the **template** it was built on, so the template you start from
 decides most of your rework. Copilot uses the template's **sample slides, placeholders, theme colours
 and theme fonts**. It doesn't use one-off formatting, and it doesn't resize text that overflows. Start
-from In Company's template or brand kit, then check what generation doesn't fix: overflow, images and layout fit.
+from In Company's template or brand kit, then check what generation doesn't fix: overflow, images and
+layout fit.
 
 ## Why it matters
 
 "On-brand" sounds like a promise. Microsoft's page is more careful. It describes what Copilot *reads*
-from a template, and what happens when the template doesn't give it enough. Knowing the difference saves slides presented with text running off the edge.
+from a template, and what happens when the template doesn't give it enough. Knowing the difference saves
+slides presented with text running off the edge.
 
 ## How it works
 
@@ -72,8 +74,8 @@ The deck now looks like In Company's. What it *says* still needs checking.
 ## Prompts to try
 
 <!-- unknown since=2026-12 -->
-That Copilot follows instructions on layouts, images and text length, and edits a slide you name,
-when asked in the pane.
+That Copilot follows layout, image and length instructions in the pane, and edits a slide you name.
+If not, edit by hand.
 <!-- /unknown -->
 
 ### Tell it what the template can't (before and after)

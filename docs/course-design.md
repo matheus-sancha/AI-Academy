@@ -77,7 +77,7 @@ Microsoft's docs draw the line elsewhere (Basic tier: Chat grounded in the web o
 account: work grounding is on by default in Chat for every employee, and the features Microsoft gates
 harder are all available too (meeting recap, mail Prioritize, Teams rewrite, and PowerPoint's
 Designer-gated features). So no lesson carries a `[!NOTE]`, and every UI claim in Basic is
-`verified tenant`. Lessons never state who holds which licence. This is a fact about the real readers, not about
+`verified tenant` or an open `unknown`. Lessons never state who holds which licence. This is a fact about the real readers, not about
 In Company, so it lives here and not in `scenario.md`.
 
 ## Pedagogy
@@ -101,11 +101,16 @@ Both variants end in *Go deeper*, auto-filled from the roadmap's links.
 | Level | Skeleton |
 |---|---|
 | Intermediate, Advanced | TL;DR → Why it matters → How it works → In practice at In Company → **Design guidance** → Pitfalls (*symptom → cause → fix*) → Key terms |
-| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → Pitfalls → Key terms |
+| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → *Prompts to try* (lessons of Microsoft Copilot Chat, Copilot in Word, Excel, PowerPoint, Outlook and Teams only) → Pitfalls → Key terms |
 
 Basic renames the fifth slot because its reader designs nothing (settled here, raised by
 [#25](https://github.com/matheus-sancha/AI-Academy/issues/25)); the slot's job is unchanged and the
 three written Basic lessons already use the new heading.
+
+The six app modules' lessons add *Prompts to try*, practical prompts to copy
+([#129](https://github.com/matheus-sancha/AI-Academy/issues/129)): at least three, each with what to
+start from, the prompt in a fenced `text` block and what to check, and one of them a worked
+before/after. The other Basic modules keep the seven slots.
 
 **Pitfalls is the load-bearing section**, not a footnote. It is where a tenant-dependent step, a
 result that differs with nothing to grade it against, and a click-path that has moved all get said
@@ -451,7 +456,7 @@ blocks, marked every item *Holds* with no notes, and the 87 `volatile` blocks on
 for them (which A2A card path is right, what a blocked prompt returns, whether `PRECEDING` works). The other
 192 blocks keep their tags: 146 Azure and Foundry claims for which no account exists, 43 that are docs-only
 or about the course's own structure, and 3 code samples covered by the capstone's offline tests, which has
-never run live. `build.py --strict` passes with 190 unknowns open, the oldest since 2026-09.
+never run live. `build.py --strict` passed then with 190 unknowns open, the oldest since 2026-09.
 
 Module counts include each level's assumed-knowledge module; the 42 assumed pointers are not topics.
 Measured on the finished pages, Advanced's 121 topics come to **184,684 words**: 108 full lessons 151,598,

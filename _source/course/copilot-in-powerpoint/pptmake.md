@@ -7,9 +7,10 @@ judgement about which ones matter.
 
 ## Why it matters
 
-A deck from a description has the problem of a Word draft from one ({{topic:wordmake}}): the model writes what is *likely* ({{topic:llm}}), and a likely procedure is
-not In Company's procedure. Starting from the document fixes most of that. What's left is subtler:
-slides compress, and compression is where a qualifier or a name quietly disappears.
+A deck from a description has the problem of a Word draft from one ({{topic:wordmake}}): the model writes
+what is *likely* ({{topic:llm}}), and a likely procedure is not In Company's procedure. Starting from the
+document fixes most of that. What's left is subtler: slides compress, and compression is where a
+qualifier or a name quietly disappears.
 
 ## How it works
 
@@ -61,8 +62,8 @@ included. Cut them in the chat: *"Remove Purpose, Scope, Definitions and Referen
 and Recording the defect."* Six titles remain. Approve them.
 
 Now read every slide against the SOP. Slide 4 reads *"Disposition: agreed between the supervisor and
-quality"*. The SOP says the disposition belongs to **the quality engineer assigned to the QN**. The bullet kept the topic and lost the person. Fix it by hand,
-in the SOP's words.
+quality"*. The SOP says the disposition belongs to **the quality engineer assigned to the QN**. The
+bullet kept the topic and lost the person. Fix it by hand, in the SOP's words.
 
 The last slide sends people to the source: *"`SOP70000101` governs. This briefing doesn't replace it."*
 
@@ -110,7 +111,8 @@ Remove every slide that isn't about what the audience does. Merge slides that re
 **Start from:** the generated deck.
 
 <!-- unknown since=2026-12 -->
-That Copilot writes notes for a deck it has already built, when asked in the pane.
+That Copilot writes notes for a deck it has already built, when asked in the pane. If it doesn't,
+write them yourself.
 <!-- /unknown -->
 
 ```text
