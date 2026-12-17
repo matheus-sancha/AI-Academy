@@ -21,7 +21,6 @@ Source format, one file per deck plus an optional translation <deck>.pt-BR.md:
 A translation must have the same slides, in the same layouts, drawing on the same topics.
 """
 import re
-from pathlib import Path
 
 import course
 
@@ -29,14 +28,14 @@ try:
     from pptx import Presentation
     from pptx.enum.lang import MSO_LANGUAGE_ID
     from pptx.oxml.ns import qn
-    from pptx.util import Emu, Pt
+    from pptx.util import Emu
 except ImportError:
     raise SystemExit("error: python-pptx is missing, so the slide decks can't be built: pip install -r _build/requirements.txt")
 
 WIDTH = Emu(12192000)  # 13.333 in: PowerPoint's 16:9 default, the same height as the 4:3 template python-pptx ships
 LAYOUT = {"title": "Title Slide", "content": "Title and Content", "comparison": "Comparison"}
 LANGUAGE = {"en": MSO_LANGUAGE_ID.ENGLISH_UK, "pt-BR": MSO_LANGUAGE_ID.BRAZILIAN_PORTUGUESE}
-# The plain theme's text sizes, in points, sized so the decks fit 16:9 at 100% with no autofit.
+# The plain theme's text sizes, in points, chosen so the decks fit 16:9 without autofit having to shrink them.
 TITLE_PT, BODY_PT = 40, (28, 24, 20)
 COMPARISON_PT = {"heading": 28, "body": (22, 20)}
 INLINE = re.compile(r"(\*\*[^*]+\*\*|\*[^*\s][^*]*\*|`[^`]+`)")
@@ -190,19 +189,19 @@ def plain_theme():
 def render(meta, slides, lang, refs, where, report):
     prs = plain_theme()
     layouts = {l.name: l for l in prs.slide_layouts}
+    expand_here = lambda text: expand(text, refs, where, report)
     for s in slides:
         slide = prs.slides.add_slide(layouts[LAYOUT[s["layout"]]])
         ph = {p.placeholder_format.idx: p for p in slide.placeholders}
-        x = lambda t: expand(t, refs, where, report)
         slide.shapes.title.text_frame.text = ""
-        runs(slide.shapes.title.text_frame.paragraphs[0], x(s["title"]), lang)
+        runs(slide.shapes.title.text_frame.paragraphs[0], expand_here(s["title"]), lang)
         if s["layout"] == "comparison":
             for (head, body), col in zip(((1, 2), (3, 4)), s["columns"]):
-                runs(ph[head].text_frame.paragraphs[0], x(col["heading"]), lang)
-                fill(ph[body].text_frame, [x(l) for l in col["body"]], lang)
+                runs(ph[head].text_frame.paragraphs[0], expand_here(col["heading"]), lang)
+                fill(ph[body].text_frame, [expand_here(l) for l in col["body"]], lang)
         else:
-            fill(ph[1].text_frame, [x(l) for l in s["body"]], lang)
-        notes(slide.notes_slide.notes_text_frame, x(s["notes"]), lang)
+            fill(ph[1].text_frame, [expand_here(l) for l in s["body"]], lang)
+        notes(slide.notes_slide.notes_text_frame, expand_here(s["notes"]), lang)
     props = prs.core_properties
     props.title, props.language = meta.get("title", slides[0]["title"] if slides else ""), lang
     props.author = props.last_modified_by = "AI Academy build"

@@ -171,7 +171,7 @@ Lesson: {{topic:pptmake}}.
 - Asks all three for a review, though TDS70000044 is up for withdrawal
 - Offers a 30-day extension nobody offered
 ### After
-Write the facts yourself, one line per document, with a date. Then select **Coaching by Copilot**.
+Write the facts yourself, one line per document: what you need from its owner. Then select **Coaching by Copilot**.
 - Work its tone and clarity suggestions in by hand
 - Check: what **Apply all suggestions** changed. In the course's example, "by Friday" became "at your earliest convenience"
 
@@ -255,14 +255,14 @@ Lessons: {{topic:hallucination}}, {{topic:tenantgrounding}} and {{topic:basiccov
 
 ## Where to go next
 <!-- from: basiccovered -->
-- The **Basic** level of the course: 11 short modules, for everyone, and nothing in it builds anything
+- The **Basic** level of the course: short modules, for everyone, and nothing in it builds anything
 - Open the course's `index.html` and choose the Basic roadmap
 - Start with {{module:how-copilot-works}}, then {{module:prompting}}
 - Keep the prompts that worked where you'll find them again
 - Microsoft's adoption site links a **Prompt Gallery** of ready-to-run prompts
 
 Notes:
-Point people at the Basic level. Each module has a five-question self-check, and the closing lesson compresses the level into seven habits, naming the module to reread when one slips.
+Point people at the Basic level. Each module ends with a self-check, and the closing lesson compresses the level into seven habits, naming the module to reread when one slips.
 
 The course also has levels for engineers who build agents. Nobody needs them to use Copilot well; that's a different job.
 

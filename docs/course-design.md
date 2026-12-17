@@ -264,7 +264,7 @@ target, because globally-unique ids let the build resolve it
 ## Sourcing: doc, tenant, unknown
 
 **No bare assertions** ([#15](https://github.com/matheus-sancha/AI-Academy/issues/15)). Every product
-claim is sourced one of three ways:
+claim is sourced one of three ways (a slide deck traces its claims to lessons instead, below):
 
 | Tier | For | How it is written |
 |---|---|---|
@@ -276,6 +276,11 @@ An open unknown is legitimate content; only a stale one fails `--strict`. **Sile
 — a reader told that skills don't reach a running conversation, and told nothing about tools, will
 assume tools behave the same way, so the marker goes next to the fact the wrong generalisation would
 hang off.
+
+**A slide deck sources through its lessons.** A slide has no room for a citation and no marker syntax, so
+each slide of a deck in `_source/slides/` names the topics or modules it draws on (`<!-- from: … -->`), and
+says only what those lessons say. The build fails a slide that names none, or names one outside the deck's
+level. Whether the slide matches its lessons is a review check, not a build check.
 
 **Where a claim can be marked matters.** All three markers are **lesson syntax**. The roadmap format
 has no marker mechanism, so a topic description cannot carry an unknown — keep an unverified assertion
@@ -366,7 +371,7 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 ## Delivery & tooling
 
 - **Repository:** source lives in the **public** GitHub repo `matheus-sancha/AI-Academy`: `_source/`,
-  `_build/`, `docs/`. Built HTML and PDFs are **not** committed.
+  `_build/`, `docs/`. Built HTML, PDFs and slide decks are **not** committed.
 - **Public-repo rule:** only the fictional company In Company (identifier formats and document codes
   follow the maintainer's conventions, but every value is invented) and placeholders
   (`<your-account>`). No real organization names, tenant or account identifiers, internal URLs or
@@ -374,8 +379,9 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 - **Working copy:** cloned **outside OneDrive** so OneDrive never syncs `.git`. `build.py` writes to
   `--out DIR`, else `AI_ACADEMY_OUT`, else `dist/`; the maintainer points `AI_ACADEMY_OUT` at the
   OneDrive share.
-- **Distribution:** files only (HTML + PDF, shared over OneDrive). Everything must work from
-  `file://` — no `fetch`, a search index inlined into the JS, relative links only.
+- **Distribution:** files only (HTML + PDF, and the slide decks as `.pptx`, shared over OneDrive).
+  Everything must work from `file://` — no `fetch`, a search index inlined into the JS, relative links
+  only.
   Both former risks here are tested: the inlined search answers in 1–2 ms over `file://` at 296
   entries ([#76](https://github.com/matheus-sancha/AI-Academy/issues/76)), and readers print lesson
   pages to PDF from their own browser
@@ -394,6 +400,9 @@ _source/
       overview.md                            outcomes, assumed knowledge, self-check
       llm.md  context.md  hallucination.md   lessons (file name = topic id)
       llm.pt-BR.md                           optional translation
+  slides/
+    copilot-intro.md                         a slide deck: a heading per slide, notes, from: lessons
+    copilot-intro.pt-BR.md                   its translation, kept to the same slides
 ```
 
 ### What the build enforces
@@ -412,6 +421,9 @@ external links and the pin. Full syntax and flag reference:
 | Malformed markers; `volatile` / `tenant` / `unknown` blocks older than 6 months | |
 | A full lesson that does not open with `## TL;DR` | |
 | `continues: yes` on the last level; two roadmaps declaring different `skills_pin` values | |
+| A deck slide with no speaker notes, or (past the title slide) no `from:` | Whether a deck slide says only what its `from:` lessons say |
+| A deck `from:` naming a topic or module outside the deck's level | |
+| A pt-BR deck whose slides, layouts or `from:` lessons differ from the English deck's | |
 
 **Topics with no lesson are counted, never a failure** — `--strict` included. That is a deliberate
 demotion (2026-09-20): 249 unwritten topics would otherwise make the release gate unreachable for the

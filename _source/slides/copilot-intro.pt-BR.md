@@ -169,11 +169,11 @@ Lição: {{topic:pptmake}}.
 ## Copilot no Outlook: seus fatos, com orientação
 <!-- from: mailmake -->
 ### Antes
-*"Lembre os responsáveis pelo SOP70000114, SWI70000318 e TDS70000044 de que a revisão está atrasada."*
+*"Lembre os responsáveis pelo SOP70000114, SWI70000318 e TDS70000044 de que a data de revisão venceu."*
 - Pede revisão aos três, embora o TDS70000044 esteja proposto para retirada
 - Oferece uma prorrogação de 30 dias que ninguém ofereceu
 ### Depois
-Escreva você mesmo os fatos, uma linha por documento, com uma data. Depois selecione **Orientação do Copilot** (*Coaching by Copilot*).
+Escreva você mesmo os fatos, uma linha por documento: o que você precisa do responsável. Depois selecione **Orientação do Copilot** (*Coaching by Copilot*).
 - Incorpore à mão as sugestões de tom e clareza
 - Confira: o que **Aplicar todas as sugestões** (*Apply all suggestions*) mudou. No exemplo do curso, "até sexta-feira" virou "assim que possível"
 
@@ -225,7 +225,7 @@ Lições: {{topic:visibility}}, {{topic:tenantgrounding}} e {{topic:missingconte
 
 ## O que não colar
 <!-- from: sensitive -->
-- **Que assistente é este?** Com a sua conta de trabalho, prompts e respostas ficam sob a proteção de dados empresariais. Um site de IA para consumidores, incluindo o Copilot pessoal, tem outros termos
+- **Que assistente é este?** Com a sua conta de trabalho, prompts e respostas ficam sob a proteção de dados empresariais (*enterprise data protection*). Um site de IA para consumidores, incluindo o Copilot pessoal, tem outros termos
 - **Que rótulo o arquivo tem?** O Copilot respeita a proteção dele. Nunca rebaixe nem remova um rótulo para fazer o Copilot funcionar
 - **Ele está coberto por um contrato?** Documentos de clientes e fornecedores podem ter termos: pergunte antes ao responsável
 - Sem rótulo significa "ainda não classificado", não "público"
@@ -243,7 +243,7 @@ Lição: {{topic:sensitive}}.
 <!-- from: hallucination, tenantgrounding, basiccovered -->
 - **Abra a citação**: qual documento, qual revisão, qual seção
 - Sem citação, a resposta não está fundamentada
-- Peça que ele cite o trecho quando um valor importa
+- Peça que ele cite literalmente o trecho quando um valor importa
 - Confira números, nomes e datas contra a fonte
 - Desconfie mais do detalhe que você não pediu
 - Leia tudo antes de sair das suas mãos: vai com o seu nome
@@ -257,14 +257,14 @@ Lições: {{topic:hallucination}}, {{topic:tenantgrounding}} e {{topic:basiccove
 
 ## Para onde ir depois
 <!-- from: basiccovered -->
-- O nível **Basic** do curso: 11 módulos curtos, para todos, e nada nele constrói coisa alguma
+- O nível **Basic** do curso: módulos curtos, para todos, e nada nele constrói coisa alguma
 - Abra o `index.html` do curso e escolha o roadmap Basic
 - Comece por {{module:how-copilot-works}} e depois {{module:prompting}}
 - Guarde os prompts que funcionaram onde você vá encontrá-los de novo
 - O site de adoção da Microsoft tem uma **Prompt Gallery** de prompts prontos para usar
 
 Notes:
-Encaminhe as pessoas para o nível Basic. Cada módulo tem uma autoavaliação de cinco perguntas, e a lição de encerramento resume o nível em sete hábitos, indicando o módulo a reler quando um deles falhar.
+Encaminhe as pessoas para o nível Basic. Cada módulo termina com uma autoavaliação, e a lição de encerramento resume o nível em sete hábitos, indicando o módulo a reler quando um deles falhar.
 
 O curso também tem níveis para engenheiros que constroem agentes. Ninguém precisa deles para usar bem o Copilot; é outro trabalho.
 

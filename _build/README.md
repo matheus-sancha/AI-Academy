@@ -46,7 +46,7 @@ The course is documentation only: there are no labs, exercises or environments t
 
 Every build writes each deck in `_source/slides/` to `slides/` in the output folder, next to `index.html`, whose
 home page links them. Today there is one, **How to use Copilot**: `slides/copilot-intro.pptx` and
-`slides/copilot-intro.pt-BR.pptx`, a 15-slide introduction to present before pointing people at Basic.
+`slides/copilot-intro.pt-BR.pptx`, an introduction to present before pointing people at Basic.
 
 ````
 ---
@@ -72,11 +72,12 @@ Lesson: {{topic:wordmake}}.    **bold**, *italic*, `code`; a {{topic:}} or {{mod
 
 A deck uses PowerPoint's standard layouts in the plain 16:9 Office theme and fills only their placeholders, with no
 position or font set on a slide, so a presenter can apply their own template under *Design* and the text reflows.
-Text is sized to fit at 100% with no autofit; check a long slide by rendering it (LibreOffice:
+Text is sized to fit without autofit having to shrink it; check a long slide by rendering it (LibreOffice:
 `soffice --headless --convert-to pdf <deck>.pptx`).
 
-A slide with no notes or no `from:`, a `from:` naming a topic outside the deck's level, and an unknown macro all fail
-the build. A `.pt-BR.md` must keep the English deck's slides, layouts and `from:` topics, or the build fails.
+A slide with no notes, a slide other than the title slide with no `from:`, a `from:` naming a topic outside the
+deck's level, and an unknown macro all fail the build. A `.pt-BR.md` must keep the English deck's slides, layouts
+and `from:` topics, or the build fails.
 pt-BR UI labels follow the lessons' rule, pt-BR first with the English in parentheses.
 
 ## Lesson syntax

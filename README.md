@@ -46,8 +46,9 @@ Every topic has a lesson and every module has an overview: 313 pages in all. Eve
 and per-topic **progress tracking**. The capstone's code lives in
 [technik-capstone](https://github.com/matheus-sancha/technik-capstone).
 
-The course also ships a **How to use Copilot** slide deck in English and pt-BR (`slides/` in the zip, linked from
-the home page): 15 slides with speaker notes, for a 20–30 minute introduction before people start Basic.
+The course also ships a **How to use Copilot** slide deck with speaker notes, in English and pt-BR (`slides/` in
+the zip, linked from the home page): a 20–30 minute introduction before people start Basic. Every claim on it
+comes from a Basic lesson.
 
 **Next:** a pt-BR translation of Basic.
 
@@ -137,7 +138,8 @@ Built files are never committed.
   macros that stop a cross-reference from going stale.
 - Never write a module id, topic id, path or level into prose by hand. Use the `{{topic:…}}` and
   `{{module:…}}` macros, so a bad reference fails the build instead of rotting.
-- Every product claim gets a citation, a tenant verification or an `unknown` marker.
+- Every product claim gets a citation, a tenant verification or an `unknown` marker. A slide deck can't carry
+  those, so each of its slides names the lessons it draws on (`<!-- from: … -->`) and claims only what they say.
 - All scenario content uses the fictional company **In Company** (subsea equipment). Keep every client,
   project, site and part number invented. Never commit real organisation names, tenant or account
   details, or credentials.
