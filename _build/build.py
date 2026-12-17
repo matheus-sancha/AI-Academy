@@ -204,8 +204,26 @@ def pdf(page, name):
     print(f"built pdf/{name} ({target.stat().st_size // 1024} KB)")
 
 
-def build_index(levels, metas):
-    """The home page: one card per level, in level order."""
+LANG_NAMES = {"en": "English", "pt-BR": "Português (Brasil)"}
+
+
+def decks_html(decks):
+    """The home page's slide-deck box: each deck slides.build wrote, linked in each language it has; none, no box."""
+    if not decks:
+        return ""
+    lines = []
+    for deck in decks:
+        links = " · ".join(f'<a href="slides/{path.name}"' + (f' hreflang="{lang}"' if lang != "en" else "")
+                           + f">{LANG_NAMES[lang]}</a>" for lang, path in deck["files"].items())
+        before = f" (before {course.label(deck['level'])})" if deck["level"] else ""
+        lines.append(f'<li><b>{html.escape(deck["title"])}</b>{before}: {links}</li>')
+    return ('<div><h3>Slide decks</h3><p>PowerPoint decks with speaker notes, to introduce a level to a team before '
+            'people start it. To use your own template, pick it under <i>Design</i> in PowerPoint.</p>'
+            f'<ul>{"".join(lines)}</ul></div>')
+
+
+def build_index(levels, metas, decks):
+    """The home page: one card per level, in level order, and a link to each slide deck the build wrote."""
     page = (Path(__file__).resolve().parent / "index_template.html").read_text(encoding="utf-8")
     cards, ids = [], {}
     for n, (lvl, sections) in enumerate(levels.items(), 1):
@@ -222,7 +240,8 @@ def build_index(levels, metas):
     chip = ['<span>{}</span>'] + ['<span style="background:#fff">{}</span>'] * (len(levels) - 1)  # first one filled
     flow = "<b>→</b>".join(c.format(course.label(lvl)) for c, lvl in zip(chip, levels))
     repl = {"{{N_LEVELS}}": COUNT_WORDS.get(len(levels), str(len(levels))), "{{LEVEL_FLOW}}": flow,
-            "{{LEVEL_CARDS}}": "\n    ".join(cards), "{{LEVEL_IDS}}": json.dumps(ids), "{{VERIFIED}}": VERIFIED}
+            "{{LEVEL_CARDS}}": "\n    ".join(cards), "{{LEVEL_IDS}}": json.dumps(ids), "{{VERIFIED}}": VERIFIED,
+            "{{DECKS}}": decks_html(decks)}
     for k, v in repl.items():
         page = page.replace(k, v)
     (OUT / "index.html").write_text(page, encoding="utf-8")
@@ -245,10 +264,11 @@ if __name__ == "__main__":
         out = build_level(meta, sections, levels)
         if "--pdf" in sys.argv:
             pdf(out, f"ai-engineering-on-microsoft-{meta['id']}.pdf")
-    build_index(levels, metas)
+    decks = slides.build(levels, metas, ROOT, OUT, report)
+    for path in (p for deck in decks for p in deck["files"].values()):
+        print(f"built {path.relative_to(OUT).as_posix()}")
+    build_index(levels, metas, decks)
     print(f"built {course.build(levels, metas, ROOT, OUT, report)} course pages + search index")
-    for deck in slides.build(levels, metas, ROOT, OUT, report):
-        print(f"built {deck.relative_to(OUT).as_posix()}")
     course.check_internal_links(OUT, report, "--pdf" in sys.argv)
 
     for w in report.warnings:

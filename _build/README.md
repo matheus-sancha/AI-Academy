@@ -80,8 +80,9 @@ stay English.
 
 ## Slide decks
 
-Every build writes each deck in `_source/slides/` to `slides/` in the output folder, next to `index.html`, whose
-home page links them. Today there is one, **How to use Copilot**: `slides/copilot-intro.pptx` and
+Every build writes each deck in `_source/slides/` to `slides/` in the output folder, next to `index.html`. The home
+page's *Slide decks* box links each deck the build wrote, in every language it was written in, and is left out when
+there is none. Today there is one, **How to use Copilot**: `slides/copilot-intro.pptx` and
 `slides/copilot-intro.pt-BR.pptx`, an introduction to present before pointing people at Basic.
 
 ````
