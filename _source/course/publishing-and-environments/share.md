@@ -82,7 +82,7 @@ The agent did the right thing, abstaining rather than inventing ({{topic:citatio
 
 Two decisions came out of it. The quality site's owner granted planners read access to released work
 instructions, which was an access decision, not an agent one. And one person from each of the four
-user groups became a named tester in *In Company Agents Test* ({{topic:envs}}), so the next change is tried by
+user groups became a named tester in the *In Company Agents Test* environment ({{topic:envs}}), so the next change is tried by
 every group before anyone else sees it.
 
 ## Design guidance

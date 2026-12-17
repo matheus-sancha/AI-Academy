@@ -2,16 +2,16 @@
 
 A controlled document has a required structure, and a draft that ignores it costs more to fix than it
 saved. So start from the template, keep its headings, and use Copilot to **fill sections one at a
-time** from a source, not to invent the shape. And say it plainly: a Copilot draft is **not a released
+time** from a source, not to invent the shape. A Copilot draft is **not a released
 revision**. It has no number and no approval, and it goes through the same review as anything you typed.
 
 ## Why it matters
 
 At In Company, every new controlled document starts from `GWI70000027`, the *Controlled Document Authoring
-Template*. Reviewers read a draft against that structure. Ask Copilot for *"a work instruction for
-recording overlay thickness"* and you get something that looks like a work instruction: its own
-headings, its own order, sections the template doesn't have and none of the ones it requires. Now you're
-fixing the shape before anyone can review the content.
+Template*. Ask Copilot for *"a work instruction for
+recording overlay thickness"* and you get its own headings and order, with
+sections the template lacks and none it requires. Now you're fixing the shape before anyone can review
+the content.
 
 The second risk is quieter. A draft that Copilot has made look finished gets treated as finished.
 
@@ -41,7 +41,7 @@ controlled templates from.
 | *"Write a work instruction for…"* | The headings, the order and the content |
 | *"Fill the Scope section of this document from…"* | The content of one section, inside a structure that's already right |
 
-The second is the request you want. It's {{topic:decompose}} applied to a document: one section, one
+Ask the second. It's {{topic:decompose}} applied to a document: one section, one
 source, one prompt, checked before the next.
 
 ### What a draft is, and what it isn't
@@ -52,8 +52,7 @@ source, one prompt, checked before the next.
 | Reviewed and approved | Yes | No |
 | What work is done to | Yes | Never |
 
-Copilot can't release anything, and it doesn't know what is released. Everything it writes into the
-template is a proposal, exactly like text you typed yourself.
+Copilot can't release anything, and doesn't know what is released.
 
 ## In practice at In Company
 
@@ -68,8 +67,7 @@ open `GWI70000027`. Its headings are *Purpose*, *Scope*, *References*, *Safety*,
 > [TO CONFIRM] instead of guessing.*
 
 Read the steps against section 5. Is the limit still *"not less than 3.0 mm at every measurement
-point"*? Each `[TO CONFIRM]` is a question for the cell lead, not a gap to fill with whatever sounds
-right. Then move on to *Records*, with its own prompt.
+point"*? Each `[TO CONFIRM]` is a question for the cell lead. Then move on to *Records*, with its own prompt.
 
 ### The sections to keep away from Copilot
 
@@ -78,16 +76,54 @@ right. Then move on to *Records*, with its own prompt.
 - **Revision history and approvals.** Leave them empty. The release process fills them, and an
   invented approver or date is worse than a blank.
 
-The finished draft goes into review like any other. Copilot doesn't shorten that path.
-
 ## Using it well
 
-- **Start from the template, never from a blank page**, for anything controlled.
 - **One section per prompt**, each with its source named.
-- **Tell it to keep the headings** and to add none.
 - **Ask for a placeholder, not a guess**, where the source is silent.
 - **Never let it fill numbers, revision letters, approvers or dates.**
 - **Mark the file as a draft** until it's released, and review it as your own work.
+
+## Prompts to try
+
+### One section, scoped (before and after)
+
+**Start from:** `GWI70000027` open as the new LWI.
+
+**Weak prompt:**
+
+```text
+Write the Scope section.
+```
+
+**What came back:** a scope for all cladding at every In Company site.
+
+**Improved prompt:**
+
+```text
+Fill the Scope section of this document. This LWI covers recording overlay thickness readings in the cladding cell only, under SWI70000318 section 5. Keep this document's headings. Where you'd need to guess, write [TO CONFIRM].
+```
+
+**Check:** the scope names the cell and the task, and nothing wider.
+
+### Records that the Procedure asks for
+
+**Start from:** the draft with *Procedure* filled and checked.
+
+```text
+Fill the Records section of this document. List only the records that the Procedure section asks for, one line each: what is recorded and where. Where the Procedure doesn't say where, write [TO CONFIRM].
+```
+
+**Check:** each record traces to a step in *Procedure*. A form number Copilot supplied is a guess.
+
+### Has the structure held?
+
+**Start from:** the finished draft, with the pane in **Chat only** ({{topic:wordask}}).
+
+```text
+List this document's headings in order. Compare them with: Purpose, Scope, References, Safety, Procedure, Records, Revision history. Name any heading that is missing, renamed or added.
+```
+
+**Check:** the headings yourself too. This is a quick check, not a sign-off.
 
 ## Pitfalls
 
@@ -96,12 +132,11 @@ The finished draft goes into review like any other. Copilot doesn't shorten that
 | Headings renamed, reordered or added | You asked for the whole document | Fill one section at a time, and say *keep the headings* |
 | *References* lists a document that doesn't exist | It filled a gap with a likely number | Check every number where documents are released |
 | A draft circulates as if it were approved | It looks finished | Mark it as a draft and send it through review |
-| The template isn't under **Browse brand templates** | Your organisation hasn't set it up there | Open the template from its usual location |
 
 ## Key terms
 
-**Controlled document**: a document whose structure, review and release are governed. At In Company,
-work instructions, SOPs and the rest of the document set.
+**Controlled document**: a document whose structure, review and release are governed, such as a work
+instruction or an SOP.
 
 **Template**: the document a new controlled document starts from. At In Company, `GWI70000027`.
 
