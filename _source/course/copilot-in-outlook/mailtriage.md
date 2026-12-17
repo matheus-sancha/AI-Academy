@@ -57,6 +57,9 @@ taught it two phrases:
 
 ```text
 It's about a controlled document past its review date
+```
+
+```text
 It mentions SOP70000114, SWI70000318 or TDS70000044
 ```
 

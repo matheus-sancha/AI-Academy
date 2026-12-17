@@ -87,7 +87,7 @@ Plan how you would remove the merged title row and the blank rows from this shee
 and the rows it touches. Don't change anything yet.
 ```
 
-*Check:* each step names rows you can see, and the sheet is unchanged until you approve.
+*Check:* each step names rows you can see, and nothing in the sheet has changed yet.
 
 **Text numbers.** *Start from:* the same copy, in Edit mode, AutoSave off.
 

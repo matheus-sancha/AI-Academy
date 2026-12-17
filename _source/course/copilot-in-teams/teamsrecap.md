@@ -103,7 +103,7 @@ ended?
 **Before and after: a general summary.** *Start from:* the **Recap** tab.
 
 ```text
-Summarize the meeting.
+Summarise the meeting.
 ```
 
 *What came back:* a fair summary, with the qualification task under the NDT lead, who only raised it.
