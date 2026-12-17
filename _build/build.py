@@ -30,7 +30,7 @@ badge — the badge is not an identifier.
 """
 import datetime, html, json, os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
-import course
+import course, slides
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "_source"
@@ -247,6 +247,8 @@ if __name__ == "__main__":
             pdf(out, f"ai-engineering-on-microsoft-{meta['id']}.pdf")
     build_index(levels, metas)
     print(f"built {course.build(levels, metas, ROOT, OUT, report)} course pages + search index")
+    for deck in slides.build(levels, metas, ROOT, OUT, report):
+        print(f"built {deck.relative_to(OUT).as_posix()}")
     course.check_internal_links(OUT, report, "--pdf" in sys.argv)
 
     for w in report.warnings:
