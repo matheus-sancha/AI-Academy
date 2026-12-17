@@ -114,7 +114,7 @@ Tudo o que está em {{module:prompting}} vale para estes prompts.
 De que EPI eu preciso para o revestimento?
 ```
 
-**O que voltou:** uma lista genérica da web, sem citar nada da In Company.
+**Resultado:** uma lista genérica da web, sem citar nada da In Company.
 
 **Prompt melhorado:**
 

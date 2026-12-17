@@ -107,7 +107,7 @@ Mode*), refinando o roteiro.
 Deixe com uma cara profissional.
 ```
 
-**O que voltou:** uma foto de banco na maioria dos slides, cada uma para conferir.
+**Resultado:** uma foto de banco na maioria dos slides, cada uma para conferir.
 
 **Prompt melhorado:**
 

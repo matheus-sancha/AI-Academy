@@ -96,7 +96,7 @@ O último slide manda as pessoas para a fonte: *"O `SOP70000101` prevalece. Este
 Novos operadores.
 ```
 
-**O que voltou:** um roteiro de doze slides, um por seção, incluindo *Revision history*.
+**Resultado:** um roteiro de doze slides, um por seção, incluindo *Revision history*.
 
 **Prompt melhorado:**
 

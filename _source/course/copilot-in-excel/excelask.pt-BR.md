@@ -133,7 +133,7 @@ média na barra de status.
 Resuma estes dados.
 ```
 
-*O que voltou:* um parágrafo sobre cada coluna, com médias de que ninguém precisava e nenhuma linha apontada.
+*Resultado:* um parágrafo sobre cada coluna, com médias de que ninguém precisava e nenhuma linha apontada.
 *Melhorado:*
 
 ```text

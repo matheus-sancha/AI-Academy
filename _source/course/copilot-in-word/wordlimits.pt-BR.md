@@ -59,7 +59,7 @@ vigente ou se aplica ao caso continua sendo decisão sua.
 ### Revisando um rascunho com controle de alterações
 
 A alteração de engenharia `ECN70000042` foi liberada, e um rascunho da revisão C da `SWI70000318` está
-circulando com o controle de alterações ligado. Ele acrescenta uma verificação por ultrassom antes do
+circulando com o controle de alterações ligado. Ele acrescenta uma inspeção por ultrassom antes do
 revestimento na seção 4 e aperta o limite de porosidade na seção 5. Pedem que você o revise.
 
 O prompt tentador é *"resuma o que mudou nesta revisão"*. Diante da incerteza acima, você não sabe se o
@@ -95,7 +95,7 @@ Copilot lê uma exclusão como removida, como ainda presente, ou se a lê de fat
 Resuma este SOP.
 ```
 
-**O que voltou:** quatro tópicos sobre abrir e registrar uma QN, uma linha sobre *Priority* e nada sobre
+**Resultado:** quatro tópicos sobre abrir e registrar uma QN, uma linha sobre *Priority* e nada sobre
 *Disposition* ou *Closure*.
 
 **Prompt melhorado:**

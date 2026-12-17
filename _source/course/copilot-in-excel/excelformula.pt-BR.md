@@ -128,7 +128,7 @@ em branco.
 Acrescente uma coluna que marque os certificados ruins.
 ```
 
-*O que voltou:* uma fórmula que testa *Tensile strength (MPa)* contra `485`, digitado dentro da fórmula.
+*Resultado:* uma fórmula que testa *Tensile strength (MPa)* contra `485`, digitado dentro da fórmula.
 *Melhorado:*
 
 ```text

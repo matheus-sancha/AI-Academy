@@ -91,7 +91,7 @@ Todos começam com a `SWI70000318` aberta no Word, com o painel em **Somente cha
 Qual é o limite para indicações?
 ```
 
-**O que voltou:** um único valor, 1,5 mm, e nenhuma palavra sobre a que superfície ele se aplica.
+**Resultado:** um único valor, 1,5 mm, e nenhuma palavra sobre a que superfície ele se aplica.
 
 **Prompt melhorado:**
 

@@ -107,7 +107,7 @@ você mesmo esse slide.
 Deixe o slide 2 mais curto.
 ```
 
-**O que voltou:** três tópicos, e *"no máximo até o fim do turno"* tinha virado *"prontamente"*.
+**Resultado:** três tópicos, e *"no máximo até o fim do turno"* tinha virado *"prontamente"*.
 
 **Prompt melhorado:**
 

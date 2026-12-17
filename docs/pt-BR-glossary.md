@@ -51,8 +51,7 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | What you will be able to do | O que você vai conseguir fazer |
 | The thread through this module | O fio condutor deste módulo |
 | Self-check | Autoavaliação |
-| Prompts to try | Prompts para experimentar |
-| Start from / Weak prompt / What came back / Improved prompt / Check | Ponto de partida / Prompt fraco / O que voltou / Prompt melhorado / Confira |
+| Prompts to try (*Start from:*, *What came back:*, *Improved:*, *Check:*, *Before and after*) | Prompts para experimentar (*Ponto de partida:*, *Resultado:*, *Melhorado:*, *Confira:*, *Antes e depois*) |
 
 ## AI and prompting terms
 
@@ -93,6 +92,7 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | `[TO CONFIRM]` | `[A CONFIRMAR]` | the placeholder a template prompt asks for; later mentions follow the prompt |
 | OK / CHECK | OK / VERIFICAR | the values a check-column prompt asks for |
 | rework (a passage) | reformular / reformulação | not *retrabalho*, which on the floor is repair work |
+| weak prompt / improved prompt | prompt fraco / prompt melhorado | the labels of a *Prompts to try* before-and-after |
 
 ## Copilot and Microsoft 365 terms
 

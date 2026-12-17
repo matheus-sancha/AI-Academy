@@ -132,7 +132,7 @@ valor, deixe a célula vazia e liste as células vazias.
 Preencha o resto da tabela a partir dos certificados.
 ```
 
-*O que voltou:* oito linhas de uma vez, uma delas com uma resistência baixa demais, porque o fornecedor dela
+*Resultado:* oito linhas de uma vez, uma delas com uma resistência baixa demais, porque o fornecedor dela
 informa em ksi. *Melhorado:*
 
 ```text

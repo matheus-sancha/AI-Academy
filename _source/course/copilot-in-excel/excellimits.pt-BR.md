@@ -139,7 +139,7 @@ fique só o número, e acrescente (MPa) a cada cabeçalho. Não altere nenhuma o
 Quais destas corridas devemos rejeitar?
 ```
 
-*O que voltou:* duas corridas listadas *"para rejeitar"*, escritas como uma decisão. *Melhorado:*
+*Resultado:* duas corridas listadas *"para rejeitar"*, escritas como uma decisão. *Melhorado:*
 
 ```text
 Quais corridas têm Yield strength (MPa) abaixo de 485? Liste cada uma com o número do certificado.

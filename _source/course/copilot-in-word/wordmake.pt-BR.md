@@ -101,7 +101,7 @@ trabalho.
 Transforme isto numa nota de passagem de turno.
 ```
 
-**O que voltou:** uma nota bem arrumada, com uma causa provável e uma data de liberação. A QN não registra
+**Resultado:** uma nota bem arrumada, com uma causa provável e uma data de liberação. A QN não registra
 nenhuma das duas.
 
 **Prompt melhorado:**

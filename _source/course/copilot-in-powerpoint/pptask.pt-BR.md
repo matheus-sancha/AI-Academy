@@ -100,7 +100,7 @@ Todos começam com a apresentação de treinamento sobre QNs aberta, com o paine
 Quantos níveis de prioridade uma QN tem?
 ```
 
-**O que voltou:** *"Quatro"*, sem citar nenhum slide.
+**Resultado:** *"Quatro"*, sem citar nenhum slide.
 
 **Prompt melhorado:**
 
