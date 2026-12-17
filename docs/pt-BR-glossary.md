@@ -40,6 +40,9 @@ isn't here is added in the same PR, so the next translation finds it. How transl
   can't open or close inside a table. Keep the label, pt-BR first with the English in parentheses; don't
   describe the control in words to keep the table outside a block, or the reader can't match it to the
   button.
+- **A `<details>` whose `<summary>` holds an unchecked label** is wrapped whole, the same way: one
+  `unknown` block opens on the line before `<details>` and closes after `</details>`, since no marker can
+  go inside a `<summary>` line. Any block in its answer is dropped, since blocks can't nest.
 - **"Rework" is always *reformular / reformulação***, never *retrabalho*, which on the floor is repair work.
   That holds for a passage, a slide or a deck: *"decides most of your rework"* is *decide o quanto você vai
   ter de reformular*.
@@ -133,7 +136,14 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | workbook / deck | pasta de trabalho / apresentação | |
 | outline (PowerPoint) | roteiro | |
 | speaker notes | anotações do orador | |
-| recap (Teams) | recapitulação | |
+| recap (Teams) | recapitulação | the page, in prose; where a lesson names it as the tab or as its key term, it is the **Recapitulação** (*Recap*) label in *UI labels* |
+| thread (mail, chat, channel) | conversa (*thread*) | *channel thread*: conversa de canal; *reply-all thread*: conversa com responder a todos |
+| inbox / primary mailbox / archive mailbox | caixa de entrada / caixa de correio principal / caixa de correio de arquivo morto | |
+| compose box | caixa de redação | |
+| transcript / live transcription / organiser | transcrição / transcrição ao vivo / organizador | |
+| AI notes / follow-up task | anotações de IA / tarefa de acompanhamento | |
+| publisher (of an agent) | quem publicou; publicador | *publicador* only as the key term |
+| Double Key Encryption | Criptografia de Chave Dupla (*Double Key Encryption*) | |
 | web grounding / work grounding | fundamentação na web / fundamentação no trabalho | |
 | governing document / governs | documento que prevalece / prevalece | |
 | tracked changes | controle de alterações; alterações controladas | the Word feature / the edits it records |
@@ -158,6 +168,12 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | co-authoring / co-authors | editar junto / quem está editando junto | `excellimits`, the Excel `overview` |
 | per-prompt limit | limite por prompt | key term in `wordlimits` |
 | overflow (text) / overflows | transbordamento / transborda | text that doesn't fit its placeholder; `pptbrand` |
+| Prioritize (the Outlook feature, in prose) | priorização | the feature noun, *a priorização*; its uses as a name in `mailtriage` (the TL;DR, the key term) and in the Outlook `overview` (question 3) sit in `unknown` blocks, and the control is the *Priorizar* label in *UI labels* |
+| triage | triagem | key term in `mailtriage` |
+| rule (Outlook) | regra | key term in `mailtriage`: *as suas próprias regras* |
+| chat (Teams) | chat | masculine, *o chat*; the key term in `teamsask` defines it as *uma troca de mensagens* |
+| channel / post (in a channel) | canal / publicação | *publicar* for *post*; key term *Canal* in `teamsask` |
+| meeting options | opções da reunião | key term in `teamslimits`; the menu itself is the *Opções de reunião online* label |
 
 ## UI labels
 
@@ -171,8 +187,19 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | Edit / Chat only | Editar / Somente chat | deck (Excel) |
 | Agent Mode | Modo Agente | deck (PowerPoint) |
 | Insert below / Replace | Inserir abaixo / Substituir | deck (Word) |
-| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook) |
-| Recap | Recapitulação | deck (Teams) |
+| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook), `mailmake` (which also writes the short form *Aplicar todas* (*Apply all*), as the English does), the Outlook `overview` |
+| Recap | Recapitulação | deck (Teams), `teamslimits`, `teamsrecap` |
+| Summary by Copilot / Summarize / Summarize a file | Resumo do Copilot / Resumir / Resumir um arquivo | `mailask` |
+| Draft / Draft with Copilot / Generate / Keep it / Help me write / Help me reply | Rascunho / Rascunho com o Copilot / Gerar / Manter / Ajude-me a escrever / Ajude-me a responder | `mailmake` |
+| tone / clarity / reader sentiment | tom / clareza / sentimento do leitor | `mailmake` |
+| Settings > Copilot > Prioritize | Configurações > Copilot > Priorizar | `mailtriage` |
+| "Can't summarise" | "Não é possível resumir" | `maillimits` |
+| Open Copilot / Show more / Send / More actions > Summarize thread / Sources | Abrir o Copilot / Mostrar mais / Enviar / Mais ações > Resumir conversa / Fontes | `teamsask` |
+| Rewrite with Copilot / Rewrite / Adjust / Make it / Make it sound / Concise / confident / Replace / Edit / Done / Custom Tone | Reescrever com o Copilot / Reescrever / Ajustar / Deixar / Fazer soar / Conciso / confiante / Substituir / Editar / Concluído / Tom personalizado | `teamsmake`, the Teams `overview` |
+| View recap / Recording / Transcript / AI notes / Mentions / Speakers / Chapters | Exibir recapitulação / Gravação / Transcrição / Anotações de IA / Menções / Locutores / Capítulos | `teamsrecap` |
+| Allow Copilot and Facilitator / Online meeting options > Copilot and other AI / During and after the meeting / Only during the meeting / Off | Permitir Copilot e Facilitador / Opções de reunião online > Copilot e outras IAs / Durante e após a reunião / Somente durante a reunião / Desativado | `teamslimits`, the Teams `overview` |
+| Record and transcribe > Start transcription | Gravar e transcrever > Iniciar transcrição | `teamslimits` |
+| Built for your org / Built with Power Platform / Add / Built by your org / About / Start over | Criado para sua organização / Criado com o Power Platform / Adicionar / Criado pela sua organização / Sobre / Recomeçar | `usingagents` |
 | Auto / Quick Response / Think deeper | Automático / Resposta rápida / Pensar mais a fundo | `m365chat` |
 | Chat only (Word) / View more / Summary | Somente chat / Ver mais / Resumo | `wordask` |
 | Generate / Regenerate / Auto Rewrite | Gerar / Gerar novamente / Reescrita automática | `wordmake` |
@@ -223,6 +250,14 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | customer agreement / non-disclosure agreement | contrato com o cliente / acordo de confidencialidade | |
 | work order | ordem de serviço | the SAP order (`100004521`); not *ordem de produção* |
 | operator | operador | a person on the floor; an SAP *operation* is an *operação* |
+| document controller | controlador de documentos | |
+| technical datasheet (TDS) | folha de dados técnicos (TDS) | feminine: *a TDS*; *a SWI*, *a ECN*, but *o SOP* |
+| withdraw (a document) / make obsolete | retirar / tornar obsoleto | |
+| purchasing | setor de compras | |
+| ultrasonic (UT) check / UT inspector | inspeção por ultrassom (UT) / inspetor de UT | keep the abbreviation *UT* |
+| cladding cell / cladding supervisor / NDT lead | célula de revestimento / supervisor de revestimento / líder de END | |
+| design review | revisão de projeto | |
+| Basic / Intermediate / Advanced (the course's levels) | Basic / Intermediate / Advanced | names, kept: *o nível Basic*; the *roadmap* is the *mapa do curso* |
 | headings inside In Company documents | kept in English | template and SOP sections (*Scope*, *Disposition*) and slide titles of existing decks (*Roles*), like the spreadsheets' column headings |
 | hold point | ponto de espera | |
 | heat / heat number (of bar) | corrida / número da corrida | |
@@ -235,7 +270,6 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | controlled document / released revision | documento controlado / revisão liberada | |
 | concession (a deviation permit) | concessão | `pptask` |
 | site (a plant location) | unidade | not *site*, which in these lessons is a SharePoint site |
-| ultrasonic (UT) check / UT inspector | inspeção por ultrassom (UT) / inspetor de UT | keep the abbreviation *UT* |
 | SWI / LWI (work instructions) | SWI / LWI | feminine: *a SWI*, *a LWI* |
 | GWI (Global Work Instruction) | GWI | masculine: *o GWI*, since `GWI70000027` is the template, *o modelo* |
 | SOP / ECN / DGL (gender) | SOP / ECN / DGL | *o SOP*, *a ECN*, *o DGL* |
