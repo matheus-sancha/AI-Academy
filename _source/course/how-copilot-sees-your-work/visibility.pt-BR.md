@@ -4,8 +4,8 @@ source: f4f6e2c2
 ---
 ## TL;DR
 
-O Copilot trabalha **dentro das permissões que você já tem**. Ele só lê conteúdo que você mesmo poderia
-abrir, então não consegue mostrar um documento que seria negado se você clicasse no link, e usá-lo nunca
+O Copilot trabalha **dentro das permissões que você já tem**. Ele só lê conteúdo que você mesmo poderia abrir,
+então não consegue mostrar um documento cujo acesso seria negado a você se clicasse no link, e usá-lo nunca
 amplia o seu acesso. O outro lado dessa regra importa tanto quanto: tudo o que está **compartilhado em
 excesso** fica muito mais fácil de encontrar, porque o Copilot pesquisa isso por você. O Copilot não cria
 erros de compartilhamento. Ele encontra os que sempre estiveram lá.
@@ -76,7 +76,7 @@ arquivo num site de rascunhos, o que deveria fazê-lo parar: um rascunho não é
 
 Agora suponha que alguém tenha compartilhado o site da engenharia com *todos da organização*, para
 facilitar uma revisão, e nunca tenha desfeito isso. O supervisor faz a mesma pergunta, e desta vez o
-Copilot cita a revisão C, não liberada, com uma citação.
+Copilot reproduz a revisão C, não liberada, com uma citação.
 
 Nada mudou no Copilot. O acesso sempre esteve lá. O Copilot só o encontrou.
 

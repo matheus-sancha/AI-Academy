@@ -72,7 +72,7 @@ ou anexado, ou conteúdo encontrado para você. **Garantir que ele tenha o mater
 você controla.**
 
 > [!NOTE]
-> É por isso que "qual Copilot é o mais inteligente" costuma ser a primeira pergunta errada. Um modelo
+> É por isso que "qual Copilot é o mais inteligente" costuma ser a pergunta errada para começar. Um modelo
 > capaz sem nada para ler vai inventar; um modelo comum com o documento certo vai reproduzi-lo
 > corretamente.
 

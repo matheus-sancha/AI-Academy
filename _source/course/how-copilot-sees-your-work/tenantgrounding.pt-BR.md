@@ -40,8 +40,8 @@ do que ele usou.
 
 Essa busca não é uma simples correspondência de palavras-chave. A Microsoft monta um **índice semântico**
 (*semantic index*) do conteúdo da sua organização, que encontra correspondências pelo significado e também
-pela redação, então "verificações do revestimento" pode encontrar um documento que só diz "inspeção do
-revestimento por solda". Esse alcance também é o motivo de ele às vezes encontrar um documento *sobre* o
+pela redação, então "verificações do revestimento" pode encontrar um documento que só diz "overlay
+inspection". Esse alcance também é o motivo de ele às vezes encontrar um documento *sobre* o
 assunto certo que não é o documento certo.
 
 Dois limites dão forma ao resto deste módulo: ele só pesquisa o que você já poderia abrir
@@ -67,9 +67,9 @@ O Copilot encontra dois documentos que você consegue abrir: a instrução de tr
 biblioteca Controlled Documents, e a tabela-resumo *Weld Overlay Acceptance Criteria* no site Standards da
 In Company. Os dois mencionam a espessura do revestimento.
 
-Suponha que a resposta cite a tabela-resumo e a cite corretamente. Cada palavra é real. Mas a página do
-Standards diz que **a instrução de trabalho prevalece onde as duas divergirem**, então a resposta só está
-certa se o resumo estiver atualizado, e ela não tem como dizer se está.
+Suponha que a resposta cite literalmente a tabela-resumo e indique a fonte corretamente. Cada palavra é real.
+Mas a página do Standards diz que **a instrução de trabalho prevalece onde as duas divergirem**, então a
+resposta só está certa se o resumo estiver atualizado, e ela não tem como dizer se está.
 
 A correção não é uma pergunta melhor. É ler a citação:
 

@@ -73,7 +73,7 @@ Copilot nunca amplia o acesso de ninguém. Releia {{topic:visibility}}.
 </details>
 
 <details>
-<summary>3. O Copilot cita um rascunho de revisão salarial de outro departamento, com uma citação. Você consegue abrir o arquivo. O que você faz?</summary>
+<summary>3. O Copilot reproduz um trecho de um rascunho de revisão salarial de outro departamento, com uma citação. Você consegue abrir o arquivo. O que você faz?</summary>
 
 Não use, não encaminhe e avise o responsável pelo arquivo ou pelo site de que ele está compartilhado em
 excesso. O Copilot não quebrou nada: o arquivo já estava aberto para você, e o Copilot o encontrou porque
@@ -97,7 +97,7 @@ e lhe dá uma resposta que você consegue conferir. Releia {{topic:missingconten
 O rótulo não está atrapalhando. Ele está dizendo como a sua organização classifica o arquivo, e um site
 para consumidores fica inteiramente fora das proteções da sua organização. O caminho melhor é o Copilot de
 trabalho, conectado com a sua conta de trabalho, em que o resumo pode herdar o rótulo. Antes, confira se o
-contrato com o cliente permite que o documento vá para uma ferramenta de IA, perguntando ao responsável
+contrato com o cliente permite, de fato, que o documento vá para uma ferramenta de IA, perguntando ao responsável
 por ele. Releia {{topic:sensitive}}, e {{topic:rai}} para assumir a responsabilidade pelo que você enviar
 depois.
 </details>

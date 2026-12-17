@@ -98,9 +98,9 @@ mensagem só a partir dela. Um erro flagrado na primeira etapa nunca chega à me
 <details>
 <summary>5. O seu prompt de resumo de QN funcionou perfeitamente nas últimas três QNs em que você o usou. Um colega quer compartilhá-lo com todos os supervisores. O que você faz primeiro?</summary>
 
-Teste-o em casos **diferentes** daqueles para os quais ele foi escrito, principalmente um em que a QN não
-tem o que o prompt pede, como uma descrição de uma linha só. Três boas execuções em QNs típicas mostram que
-ele funciona em QNs típicas. Casos magros ou incomuns são onde um título convida a inventar conteúdo. Se ele
-falhar, mude uma coisa de cada vez, rode todos os casos de novo e guarde a versão que se sustenta, com uma
-anotação do motivo de cada mudança. Releia {{topic:iterate}}.
+Teste-o em casos **diferentes** daqueles para os quais ele foi escrito, principalmente um em que a QN não tem
+o que o prompt pede, como uma descrição de uma linha só. Três boas execuções em QNs típicas mostram que ele
+funciona em QNs típicas. Casos com pouca informação ou incomuns são onde um título convida a inventar
+conteúdo. Se ele falhar, mude uma coisa de cada vez, rode todos os casos de novo e guarde a versão que se
+sustenta, com uma anotação do motivo de cada mudança. Releia {{topic:iterate}}.
 </details>

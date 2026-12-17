@@ -72,7 +72,7 @@ trazer uma, e nada na resposta mostra de onde ela veio.
 4. *"Redija uma mensagem de três linhas no Teams para o planejador: a unidade está retida na operação de
    revestimento, a disposição está pendente e ainda não há data de liberação definida."*
 
-A mensagem da etapa 4 agora *diz* que não há data, a única coisa que o planejador mais precisava ouvir. A
+A mensagem da etapa 4 agora *diz* que não há data, justamente o que o planejador mais precisava ouvir. A
 conferência na etapa 1 é o que tornou o resto seguro.
 
 > [!NOTE]

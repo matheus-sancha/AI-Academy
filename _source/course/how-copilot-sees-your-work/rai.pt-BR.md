@@ -48,7 +48,7 @@ Um líder de equipe pede ao Copilot que resuma o chat do Teams do mês passado s
 
 > *Quais operadores causaram mais atrasos?*
 
-O Copilot produz, com confiança, uma lista de nomes em ordem. Passe pela lista de verificação:
+O Copilot produz, com confiança, uma lista de nomes classificada. Passe pela lista de verificação:
 
 - **Imparcialidade.** A lista reflete quem foi *mencionado* perto de "atraso" num chat. Quem relatou
   problemas com mais frequência pode aparecer no topo.
@@ -89,7 +89,7 @@ Você redige, com a ajuda do Copilot, uma nota para a planta sobre uma mudança 
 
 | Sintoma | Causa | Correção |
 |---|---|---|
-| Uma lista de pessoas em ordem, tirada de um chat | Pedir ao Copilot que julgue pessoas a partir de impressões | Pergunte por causas e itens em aberto |
+| Uma lista classificada de pessoas, tirada de um chat | Pedir ao Copilot que julgue pessoas a partir de impressões | Pergunte por causas e itens em aberto |
 | Uma nota sai com uma etapa que não está no procedimento | Nenhuma conferência antes do envio | Confira cada afirmação que muda o que alguém faz |
 | Os leitores não sabem em que um resumo se baseia | Nenhuma fonte informada | Cite o documento e a seção |
 | "O Copilot disse" quando um erro é descoberto | Tratar o rascunho como a decisão | Quem envia é responsável; confira antes de enviar |

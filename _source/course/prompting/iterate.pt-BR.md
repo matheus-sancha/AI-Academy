@@ -95,7 +95,7 @@ O mesmo hábito vira um conjunto de testes quando você constrói um agente: {{m
 
 | Sintoma | Causa | Correção |
 |---|---|---|
-| Um prompt que "funcionava" falha no documento seguinte | Ele foi testado num único caso | Teste 3–4 casos diferentes entre si, incluindo um magro |
+| Um prompt que "funcionava" falha no documento seguinte | Ele foi testado num único caso | Teste 3–4 casos diferentes entre si, incluindo um com pouca informação |
 | Depois de várias edições, você não sabe o que ajudou | Várias coisas mudaram de uma vez | Uma mudança por rodada; rode todos os casos de novo |
 | Respostas diferentes para o mesmo documento | Variação normal entre execuções | Rode os casos importantes duas vezes; aperte o formato e a saída |
 | Uma boa correção vive se perdendo | Ela ficou num chat, como continuação da conversa | Incorpore-a ao próprio prompt e guarde essa versão |
