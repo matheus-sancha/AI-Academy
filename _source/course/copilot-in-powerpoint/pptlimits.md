@@ -50,7 +50,7 @@ all six, including the one with the limit in it. Check what changed before you k
 - **Language.** Microsoft says quality is highest in English and varies in other languages. A
   Portuguese source document may give a weaker draft.
 
-## In practice at Technik
+## In practice at In Company
 
 The `SOP70000101` briefing for shift supervisors is built and on-brand ({{topic:pptmake}},
 {{topic:pptbrand}}). Before anyone presents it, the quality lead edits it down.

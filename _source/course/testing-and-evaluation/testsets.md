@@ -83,7 +83,7 @@ whatever the agent replied, is not documented. Write later turns so they still m
 earlier answer differed.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's first set started with the generated ten, kept four, and was written up to 24 cases
 across the seven capability areas. A sample, one row per category:

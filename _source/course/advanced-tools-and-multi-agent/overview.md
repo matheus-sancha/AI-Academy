@@ -105,7 +105,7 @@ data policies govern it is unverified. Assume they do ({{topic:customconn}}, {{t
 <details>
 <summary>2. The assistant is getting large, so a colleague proposes splitting it in two: a production agent over SAP and an engineering agent over Teamcenter and the documents, with handoff between them. What is wrong with that, and what would make it right?</summary>
 
-The split follows Technik's systems, and its questions do not. The sharpest question the assistant
+The split follows In Company's systems, and its questions do not. The sharpest question the assistant
 answers is whether a work order is running against a superseded revision — `100004510` still names
 drawing `DU700001042` revision B after `ECN70000051` released C — and answering it means joining SAP
 operations to the Teamcenter revision view in one query. Under a handoff that question crosses the
@@ -114,7 +114,7 @@ boundary mid-thought, and neither agent can perform the join.
 The documented default is also against them: a single agent with tools is "Often the right default
 for enterprise use cases", and multi-agent orchestration "Adds coordination overhead, latency, and
 failure modes". Three reasons justify the split — prompt complexity, tool overload, or a security
-requirement — and only the third applies at Technik, where Snowflake is read by one service role
+requirement — and only the third applies at In Company, where Snowflake is read by one service role
 while the SharePoint documents are read with each user's own permissions. That is the real seam, and
 the superseded-revision query stays whole on one side of it ({{topic:multiagent}},
 {{topic:connrefs}}).
@@ -143,7 +143,7 @@ connector instead ({{topic:cuaadv}}, {{topic:customconn}}).
 
 What leaves, and who the far side is. Copilot Studio's A2A payload carries "Full chat history, not
 just the latest user utterance", so one question exports a whole thread — work order numbers, part
-and drawing numbers, and quality notification text. Two of Technik's QNs, `300001267` and
+and drawing numbers, and quality notification text. Two of In Company's QNs, `300001267` and
 `300001270`, carry injected instructions in their descriptions, so forwarding the thread also
 forwards hostile text into a system with its own tools and none of your supervision.
 

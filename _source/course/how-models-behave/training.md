@@ -10,7 +10,7 @@ we fine-tune this?" will be asked, and the answer is usually a well-argued no.
 ## Why it matters
 
 "Train it on our data" is the most common suggestion from people outside the team, and it is
-usually the wrong shape for the problem. It sounds like it would teach the model Technik's facts.
+usually the wrong shape for the problem. It sounds like it would teach the model In Company's facts.
 It would not: fine-tuning adjusts behaviour, not a retrievable store of facts, and the facts in
 question change every day. Being able to explain that clearly, without dismissing the question, is a
 genuinely useful skill.
@@ -60,21 +60,21 @@ The permissions row decides more real projects than any other. Fine-tuning bakes
 trained on into a model every user shares. Retrieval can apply each user's own access rights at query
 time.
 
-## In practice at Technik
+## In practice at In Company
 
-**Should Technik fine-tune a model on its controlled documents?** No. The documents are revised
+**Should In Company fine-tune a model on its controlled documents?** No. The documents are revised
 continuously — `SWI70000318` is waiting on revision C right now — a fine-tuned model could not cite
 the clause it used, and an engineer who cannot check the source will not trust the answer. This is a
 grounding problem, and {{module:knowledge-and-rag}} solves it.
 
-**Should Technik fine-tune to classify quality notifications?** Possibly, and {{module:models-and-fine-tuning}} works through the
+**Should In Company fine-tune to classify quality notifications?** Possibly, and {{module:models-and-fine-tuning}} works through the
 decision properly. The shape fits: a fixed taxonomy of defect types, years of labelled history, high
 volume, no citation needed, and the mapping is a judgement about language rather than a fact that
 changes. Even then the honest first step is to try a well-written prompt with a few examples and
 measure it. Fine-tuning is what you reach for when prompting has been measured and found wanting —
 not before.
 
-**Should Technik fine-tune so the assistant writes notifications in the house format?** Probably not.
+**Should In Company fine-tune so the assistant writes notifications in the house format?** Probably not.
 A skill containing the template and the rules does the same job ({{module:agent-skills}}), costs nothing to change, and
 can be read and reviewed by a human. Fine-tuning becomes attractive only if the prompt is long, the
 volume is very high, and the token saving genuinely matters.

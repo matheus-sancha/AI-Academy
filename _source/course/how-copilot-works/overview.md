@@ -27,7 +27,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company, its documents and how it works.
 
 You will meet one document here — the work instruction `SWI70000318` — and one wrong answer about

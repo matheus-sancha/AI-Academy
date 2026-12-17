@@ -96,21 +96,21 @@ there — so what the remote agent acts as is set entirely by the connection you
 configured.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's agent reaches its own server through a Foundry toolbox ({{topic:stageship}}), not over
-A2A, and nothing inside Technik needs A2A at all: both halves of the split {{topic:multiagent}}
+A2A, and nothing inside In Company needs A2A at all: both halves of the split {{topic:multiagent}}
 considered live in one tenant. A2A is the exit the design keeps open, for the first counterparty
 outside it — an EPC contractor's or a supplier's agent answering about their own scope.
 
 Before that connection is made, the full-chat-history fact becomes a governance decision rather than
 a protocol detail. A Production Assistant thread holds work order numbers, part and drawing numbers
-and quality notification text — and two of Technik's QNs, `300001267` and `300001270`, carry injected
-instructions in their descriptions. Forwarding a whole thread exports Technik's manufacturing detail
+and quality notification text — and two of In Company's QNs, `300001267` and `300001270`, carry injected
+instructions in their descriptions. Forwarding a whole thread exports In Company's manufacturing detail
 to another company *and* forwards hostile text to a system with its own tools and nobody's
 supervision ({{topic:ctxsecurity}}, {{topic:threats}}).
 
-So Technik's rule is narrow: an external A2A agent is added only with OAuth, only after its card has
+So In Company's rule is narrow: an external A2A agent is added only with OAuth, only after its card has
 been read, and only for a question whose context can be stated without the thread. Where that is
 impossible, the right integration is a tool, not an agent.
 

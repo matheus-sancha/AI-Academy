@@ -72,7 +72,7 @@ Errors are results too. Tools should be "robust to error", which means the error
 the model reads and acts on — so write it as an instruction to the model, not as a stack trace for
 you ({{topic:loop}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone publishes three tools where the Intermediate build had five, and each description is
 roughly 250 characters. The shape is deliberate on both sides:

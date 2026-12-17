@@ -162,7 +162,7 @@ Drawing DU700001042 (XT V2 valve body, clad bore): the released revision is rev 
 The operation was released against revision B and revision C is current, so a correct answer names both. An answer
 from one tool alone is wrong.
 
-## In practice at Technik
+## In practice at In Company
 
 You finish holding a server that starts over stdio, a test suite that passes without a network, and the two
 outputs above in front of you in agent mode. Nothing here is an agent yet. If the editor shows a different

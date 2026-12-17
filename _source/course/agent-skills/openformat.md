@@ -19,7 +19,7 @@ the description discipline and the packaging rules are the specification's, not 
 **Strategic: you are not writing into a proprietary box.** Most of what you configure in Copilot Studio
 lives in Copilot Studio: a topic, for instance, has no meaning outside it. A skill is a folder
 of Markdown and files that you can keep in source control, review in a pull request, and run in a different
-product. When the procedure is Technik's, owned by a quality engineer rather than by whoever built the agent,
+product. When the procedure is In Company's, owned by a quality engineer rather than by whoever built the agent,
 that difference decides who can maintain it.
 
 ## How it works
@@ -40,7 +40,7 @@ standard, and open to contributions. It defines four things, and nothing about a
 
 ### Who reads it
 
-The specification's overview lists dozens of clients. The ones a Technik engineer is likely to meet are
+The specification's overview lists dozens of clients. The ones an In Company engineer is likely to meet are
 **GitHub Copilot** and **VS Code**, both Microsoft products, plus coding agents such as Claude Code and
 Cursor. Copilot Studio's skills overview links the same specification and describes skills as portable
 packages that follow it. Its own pages restate the specification's rules: the same naming rule for `name`
@@ -77,7 +77,7 @@ rejects the four optional fields (`license`, `compatibility`, `metadata`, `allow
 Keep them out of a skill you upload until it has been tested with them.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The `qn-write-up` skill is written once and kept in a Git repository owned by the quality team, next to the
 documents it encodes. From that one folder:

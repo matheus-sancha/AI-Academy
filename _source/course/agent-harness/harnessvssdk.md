@@ -74,7 +74,7 @@ So a complete decision has two axes. Runtime ownership picks harness, SDK or pla
 channel and the packaging route — and a custom engine agent is how an SDK-built agent gets into Teams
 and Microsoft 365 Copilot at all.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant exists twice, and the second build is justified by exactly three things that
 configuration could not give it.
@@ -90,7 +90,7 @@ code, not configuration ({{topic:stageagent}}, {{topic:evalharness}}).
 
 Then it gives the runtime straight back. Stage 5 deploys the agent as a Foundry hosted agent reaching
 the server through a toolbox, so the identity, the scaling and the tracing are Foundry's problem rather
-than Technik's ({{topic:stageship}}, {{topic:agentid}}). What the rebuild gave up is the Teams channel
+than In Company's ({{topic:stageship}}, {{topic:agentid}}). What the rebuild gave up is the Teams channel
 and the low-code publishing path — which is why `customengine` is a topic of its own and not a
 footnote here.
 

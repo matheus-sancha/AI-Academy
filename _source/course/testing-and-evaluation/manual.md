@@ -86,7 +86,7 @@ detailed error descriptions, and the agent's content.
 > Microsoft warns that a snapshot file contains all of the agent's content, which might include sensitive
 > information. Do not attach one to a ticket in a public repository.
 
-## In practice at Technik
+## In practice at In Company
 
 A planner writes: *"Asked about blocked work orders on 2031 and it said none, but I know 100004521 is stuck
 at cladding."*

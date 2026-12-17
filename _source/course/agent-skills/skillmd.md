@@ -25,7 +25,7 @@ specification's, so it holds in VS Code as much as in Copilot Studio ({{topic:op
 ```markdown
 ---
 name: qn-write-up
-description: Drafts a quality notification (QN) write-up in Technik's SOP70000101 format from a described defect. Use when someone has found a defect on a part, weld or coating and wants it written up or worded as a QN. Not for looking up existing QNs or their status.
+description: Drafts a quality notification (QN) write-up in the In Company SOP70000101 format from a described defect. Use when someone has found a defect on a part, weld or coating and wants it written up or worded as a QN. Not for looking up existing QNs or their status.
 ---
 ```
 
@@ -85,7 +85,7 @@ The body refers to these by **relative path from the skill's root**, one level d
 `Fill in [the template](assets/qn-template.md)`. A file the body never mentions is a file the agent has no
 reason to open.
 
-## In practice at Technik
+## In practice at In Company
 
 The complete `qn-write-up` skill is one folder:
 

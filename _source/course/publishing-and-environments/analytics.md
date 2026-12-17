@@ -75,7 +75,7 @@ Each number is a question, not an answer:
 The transcript is where every row ends. Read sessions, not just charts, and turn what you find into test cases:
 {{topic:feedback}} is that loop.
 
-## In practice at Technik
+## In practice at In Company
 
 Two weeks after the Production Assistant reached all four user groups, its Monitor tab showed:
 

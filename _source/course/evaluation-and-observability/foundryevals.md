@@ -101,7 +101,7 @@ This lesson follows the page that gives the specific answer, but the reference h
 in a project.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 On a live run the capstone adds three Foundry judges to its code checks: Intent Resolution and Task
 Adherence, both system evaluators marked preview, and Tool Call Accuracy, a process evaluator that

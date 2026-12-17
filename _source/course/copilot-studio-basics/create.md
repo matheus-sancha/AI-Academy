@@ -86,12 +86,12 @@ Add **one** knowledge source. Ask five real questions in Preview, starting a new
 tested questions is a baseline; an agent with four sources and three tools on day one is a debugging
 problem with no baseline.
 
-## In practice at Technik
+## In practice at In Company
 
-The description that starts the Technik Production Assistant:
+The description that starts the In Company Production Assistant:
 
 ```
-An internal assistant for Technik manufacturing and engineering staff: production planners,
+An internal assistant for In Company manufacturing and engineering staff: production planners,
 quality engineers, manufacturing engineers and supervisors. It answers questions about work orders,
 manufacturing operations, quality notifications, controlled documents and Teamcenter revisions.
 

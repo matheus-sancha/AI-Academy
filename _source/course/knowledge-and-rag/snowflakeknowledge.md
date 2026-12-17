@@ -8,7 +8,7 @@ run, so anything someone will act on belongs in a view or a tool you wrote.
 
 ## Why it matters
 
-Questions about Technik's manufacturing data have a long tail. *Which work orders are late to start
+Questions about In Company's manufacturing data have a long tail. *Which work orders are late to start
 Coating this week? How many operations did Plant 2 confirm last month? Which parts have the most open
 notifications?* Nobody will build a tool for each one, and planners will never stop inventing new ones.
 
@@ -54,7 +54,7 @@ is acceptable. For a number someone reports upwards, it is not.
 **Each user's own role is the boundary.** The Snowflake connector's user-delegated authentication maps a
 person's Microsoft Entra sign-in to a Snowflake user with a matching login name. A user with no Snowflake
 account gets nothing, and a user with broad access can reach everything their role can read, whichever
-tables you selected. This is the opposite of Technik's rule for agents, which read as `TECHNIK_AGENT_RO`
+tables you selected. This is the opposite of In Company's rule for agents, which read as `TECHNIK_AGENT_RO`
 ({{topic:connauth}}).
 
 ### Knowledge or tool?
@@ -71,7 +71,7 @@ tables you selected. This is the opposite of Technik's rule for agents, which re
 The rule that holds up in practice: **questions you can name become tools, and questions you cannot name
 become knowledge.** When a knowledge question turns out to be asked every day, promote it to a tool.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant does not use Snowflake as knowledge. It is on the GitHub Copilot harness, and most
 of its users have no Snowflake account. Its work order questions are named ones, so they are tools

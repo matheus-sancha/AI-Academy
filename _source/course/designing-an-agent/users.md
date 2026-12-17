@@ -65,7 +65,7 @@ Read each one and say what it settled. Then keep asking questions, but now about
 *"every sample opens with the ECN reference; should the agent always do that?"* A question about a real
 document gets a precise answer; a question about an imagined one gets a guess.
 
-## In practice at Technik
+## In practice at In Company
 
 The first answer to *"who uses the Production Assistant?"* was *"everyone in operations"*. The accepted
 version, after three rounds:

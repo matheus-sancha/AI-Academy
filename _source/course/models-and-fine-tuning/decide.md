@@ -1,6 +1,6 @@
 ## TL;DR
 
-Microsoft calls prompt engineering, RAG and fine-tuning "not mutually exclusive but … complementary", so *which one?* is the wrong question. Ask what the failing cases need, and answer it with an experiment: fix an evaluation set and a pass mark, score the best prompt, read the failures, add one technique, score the same set again, and price what the addition costs per request. The pages put prompt engineering first and call fine-tuning an advanced capability, and they disagree about whether it can teach facts, so that part is a test and not a rule. At Technik's volume, the quality-notification classifier fails the cost test before it reaches the quality one.
+Microsoft calls prompt engineering, RAG and fine-tuning "not mutually exclusive but … complementary", so *which one?* is the wrong question. Ask what the failing cases need, and answer it with an experiment: fix an evaluation set and a pass mark, score the best prompt, read the failures, add one technique, score the same set again, and price what the addition costs per request. The pages put prompt engineering first and call fine-tuning an advanced capability, and they disagree about whether it can teach facts, so that part is a test and not a rule. At In Company's volume, the quality-notification classifier fails the cost test before it reaches the quality one.
 
 ## Why it matters
 
@@ -37,17 +37,17 @@ The classic page names two ways fine-tuning cuts cost: fewer tokens per task, an
 
 Neither page gives a price or a break-even point, so the saving is arithmetic you do yourself, in tokens first.
 
-## In practice at Technik
+## In practice at In Company
 
 The candidate is the classifier from {{topic:lifecycle}}: read a quality notification's description and fill its defect type, for reports and filters. The label is a reading and never a disposition, which belongs to the assigned quality engineer ({{topic:aisql}}). The figures below are invented for the example.
 
-Say the two plants raise about 40 QNs a week, so three months of history holds about 520 closed QNs, each with a defect type a person chose. Technik's own pass mark, set by the quality lead, is agreement with an engineer on 95 of every 100 notifications. Hold 100 QNs back as the test set. That leaves 420 to train and tune on.
+Say the two plants raise about 40 QNs a week, so three months of history holds about 520 closed QNs, each with a defect type a person chose. In Company's own pass mark, set by the quality lead, is agreement with an engineer on 95 of every 100 notifications. Hold 100 QNs back as the test set. That leaves 420 to train and tune on.
 
 **Baseline.** Write a prompt that lists the six labels, includes a way to decline (`other`) and carries examples. Run it, or `AI_CLASSIFY` in Snowflake, which takes examples too. A label is right or wrong, so an exact-match check grades it and no judge is needed ({{topic:llmjudge}}).
 
 **Failures.** Suppose a QN describing "gas pits in the overlay" comes back as `other`. That is vocabulary, and one more example in the prompt fixes it. Suppose `porosity` and `lack of fusion` are swapped on a dozen QNs where two engineers disagree. That is a taxonomy problem, so fix the definitions and relabel before any run.
 
-**Cost.** Twelve examples of about 100 tokens put 1,200 tokens on every call. At about 173 notifications a month, that is roughly 208,000 tokens of overhead a month. A fine-tuned model with an empty prompt saves at most that, and the hosting charge is owed whether or not anyone asks. At Technik's volume, fine-tuning does not win on cost.
+**Cost.** Twelve examples of about 100 tokens put 1,200 tokens on every call. At about 173 notifications a month, that is roughly 208,000 tokens of overhead a month. A fine-tuned model with an empty prompt saves at most that, and the hosting charge is owed whether or not anyone asks. At In Company's volume, fine-tuning does not win on cost.
 
 **Quality.** It could still win on accuracy, but only if the best prompt misses the pass mark. And 420 examples sit below the classic overview's guidance of 500 or more for production ({{topic:dataprep}}).
 

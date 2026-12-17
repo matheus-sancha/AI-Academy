@@ -99,7 +99,7 @@ because that is exactly what it is. Before adding one, answer in writing:
    worse than never firing.
 6. **Does anything send, post or fetch?** Instructions that move data out deserve the hardest look.
 
-## In practice at Technik
+## In practice at In Company
 
 The quality team keeps `qn-write-up` in a Git repository ({{topic:openformat}}). It ships as a package
 because it bundles a template and a defect-type list. You upload the `.zip` to the Production Assistant, still

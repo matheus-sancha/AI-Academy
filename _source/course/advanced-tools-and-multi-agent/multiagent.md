@@ -96,23 +96,23 @@ five, with human-in-the-loop on each ({{topic:mafworkflows}}), while Foundry Age
 managed, no-code approach to agent chains" whose workflows "are primarily nondeterministic, which
 limits the range of patterns that you can fully implement" ({{topic:foundryagents}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The obvious split follows the systems: a production agent over SAP, an engineering agent over
 Teamcenter, documents and standards, with handoff between them. It is also the wrong first move, and
 the data says why.
 
-Technik's sharpest question is whether a work order is running against a superseded revision —
+In Company's sharpest question is whether a work order is running against a superseded revision —
 `100004510` still names drawing `DU700001042` revision B after `ECN70000051` released C. Answering it
 means joining `V_WORK_ORDER_OPERATIONS` to the Teamcenter revision view in one query. Under a handoff the
 question crosses the boundary mid-thought: one agent holds the work order, the other the revisions,
-and neither can perform the join. The split follows Technik's systems; its questions do not.
+and neither can perform the join. The split follows In Company's systems; its questions do not.
 
 So the Production Assistant stays one agent with tools, the documented default. The one justification
 that would survive here is the page's third reason — a security requirement. SAP and Teamcenter data
 reach Snowflake through one read-only service role, while the controlled documents in SharePoint are
 read with each user's own permissions ({{topic:connrefs}}). Two identities is a real boundary, not a
-tidiness preference, and if Technik ever splits, that is the seam — with the superseded-revision
+tidiness preference, and if In Company ever splits, that is the seam — with the superseded-revision
 query kept whole on the Snowflake side.
 
 ## Design guidance

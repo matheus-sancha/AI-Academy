@@ -52,21 +52,21 @@ of model for the agent. Reasoning models generally do not expose temperature at 
 it if it is supplied. Check the linked documentation for the current surface.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
-Four Technik tasks, four different answers about temperature.
+Four In Company tasks, four different answers about temperature.
 
 | Task | Setting | Why |
 |---|---|---|
 | Read back the status of work order `100004521` | Lowest available | There is one right answer. Variation is pure downside, and the answer must be the same whoever asks, at 09:00 or at 09:05 |
 | Extract fields from a supplier material certificate into JSON ({{module:automation-and-workflows}}) | Lowest available | Structured output consumed by a flow. A creative variation is a broken flow |
-| Draft a quality notification write-up in Technik's format ({{module:agent-skills}}) | Low to moderate | The format is fixed, but the prose describing a defect benefits from a little natural variation |
+| Draft a quality notification write-up in the In Company format ({{module:agent-skills}}) | Low to moderate | The format is fixed, but the prose describing a defect benefits from a little natural variation |
 | Suggest possible causes for repeated overlay porosity | Moderate | You want a range of hypotheses, not the single most predictable one. This is the only case on the list where variety is the point |
 
 Note what is *not* on the list: nothing is improved by a high temperature. In an internal engineering
 assistant, "creative" is rarely a compliment.
 
-There is one more Technik-specific reason to stay low. Identifiers like `DU700001042` tokenise into
+There is one more In Company-specific reason to stay low. Identifiers like `DU700001042` tokenise into
 fragments, and at higher temperatures the chance of sampling a wrong digit somewhere in that sequence
 is no longer negligible. A drawing number that is right 98% of the time is not usable.
 

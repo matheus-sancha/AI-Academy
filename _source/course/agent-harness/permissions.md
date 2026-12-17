@@ -90,7 +90,7 @@ A `preToolUse` hook is the local equivalent, inspecting a tool's arguments and r
 `deny` or `ask` — but "do not assume `ask` pauses an unattended session",
 and "Hooks are not a substitute for enforced permissions, sandboxing, or enterprise controls."
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone server illustrates the principle, because its safety comes from nowhere near a dialog. It
 connects as `TECHNIK_AGENT_SVC` holding `TECHNIK_AGENT_RO`, a read-only role that reads three views and

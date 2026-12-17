@@ -16,7 +16,7 @@ dependency you did not declare, an error nobody reads, a script a reviewer skimm
 
 The payoff is precise. Anthropic's argument for bundling code is one sentence: "because code is
 deterministic, this workflow is consistent and repeatable." That is the property a model cannot give
-you. Technik's efficiency figure reads 110.9% or 88.9% depending on whether stale confirmations were
+you. In Company's efficiency figure reads 110.9% or 88.9% depending on whether stale confirmations were
 dropped, and the difference is a `QUALIFY` clause ({{topic:qualify}}). You do not want that decided
 per turn.
 
@@ -98,7 +98,7 @@ One field does let you be honest about requirements. `compatibility`, up to 500 
 environment requirements (intended product, system packages, network access, etc.)", and "Most skills
 do not need" it. A script needing the network is exactly the case that does.
 
-## In practice at Technik
+## In practice at In Company
 
 The document-revision package splits cleanly along *who does the work*:
 
@@ -130,7 +130,7 @@ or 5, read `references/swi-sections.md`. Start the draft from
 `assets/revision-template.md`.
 ```
 
-Two things Technik does not do. It does not pre-approve `shell`: the agent reads and drafts, and a
+Two things In Company does not do. It does not pre-approve `shell`: the agent reads and drafts, and a
 read-only role already bounds the query side ({{topic:sfroles}}). And the script holds no
 credentials — it reads `os.environ`, and connects through a read-only role, never the engineer's own.
 

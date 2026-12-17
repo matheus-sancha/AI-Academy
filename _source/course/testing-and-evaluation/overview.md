@@ -36,7 +36,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One evaluation set for the Technik Production Assistant, from first case to first harvest.
+One evaluation set for the In Company Production Assistant, from first case to first harvest.
 
 {{topic:whyeval}} fixes two near-twin tools and finds that the score did not move while a case regressed.
 {{topic:judge}} watches a case pass while naming revision D, which is In Work. {{topic:manual}} replays a

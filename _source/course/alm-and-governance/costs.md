@@ -89,12 +89,12 @@ Sizing starts from requests per minute, average input and output tokens and the 
 take more capacity than input ones. The page does not give minimum sizes or tokens-per-PTU values, and the
 latency target it promises carries no number.
 
-## In practice at Technik
+## In practice at In Company
 
 | Meter | What uses it | Exhausted, it | Seen in |
 |---|---|---|---|
 | Copilot Credits | The Production Assistant, per interaction and per feature | Stops the agent at its hard stop, or blocks its flows | Admin center reports; Monitor shows less |
-| AI Builder credits | A prompt in a Technik flow, if one is used | Fails the action | The consumption report |
+| AI Builder credits | A prompt in an In Company flow, if one is used | Fails the action | The consumption report |
 | Foundry tokens | The capstone's model calls | Nothing: the pages describe no cap | Traces; Cost Management |
 | Reserved PTUs | Nothing yet | Returns 429, or spills over | Reservation utilisation |
 | Snowflake credits | `TECHNIK_AGENT_WH` | Per resource monitor ({{topic:sfcost}}) | Snowflake usage views |

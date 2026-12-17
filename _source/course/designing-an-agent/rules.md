@@ -71,7 +71,7 @@ adds an escalation system topic ({{topic:topics}}) and agent flows, whose human-
 **approval requests** or **request information** from a person as a step in the flow. The brief records the
 condition and the recipient either way; the mechanism is chosen later ({{topic:hitl}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's rules slots, after the interview and after reading `SOP70000101` and `SOP70000114`:
 
@@ -92,7 +92,7 @@ has everything needed to sound sure: the QN, the inspection document, the accept
 The refusal still delivers almost everything the user needed. What it withholds is the one sentence that would
 have been a decision.
 
-**Escalation.** Technik's controlled documents in Teamcenter and its internal standards on SharePoint can drift
+**Escalation.** In Company's controlled documents in Teamcenter and its internal standards on SharePoint can drift
 apart.
 
 > If a released controlled document and an internal standard state different acceptance criteria for the same

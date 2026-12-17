@@ -78,19 +78,19 @@ history building up for days, which is why a fault reported from Teams may not r
 and why {{topic:contextcost}} names long threads as a place limits bite. Monitor reports on **sessions**,
 the production view of the same unit.
 
-## In practice at Technik
+## In practice at In Company
 
-You have just uploaded the *QN write-up* skill to the Technik Production Assistant, in the Preview chat
+You have just uploaded the *QN write-up* skill to the In Company Production Assistant, in the Preview chat
 you have been using all afternoon. You ask:
 
 > *Draft a QN write-up for `300001234`.*
 
-The answer is a reasonable paragraph in no particular format — nothing like Technik's QN layout. The
+The answer is a reasonable paragraph in no particular format — nothing like In Company's QN layout. The
 tempting conclusion is that the upload failed, and the tempting fix is to re-zip the package and try again.
 
 Instead, in order:
 
-1. **New chat.** Ask the same question. If the reply is now in Technik's format, nothing was wrong: the
+1. **New chat.** Ask the same question. If the reply is now in the In Company format, nothing was wrong: the
    skill was installed, just not bound to the old conversation.
 2. **Still generic?** Open Build and look for the skill in the components panel. If it is not listed, it
    was skipped at load; the load-time checks are listed in {{topic:addskill}}.

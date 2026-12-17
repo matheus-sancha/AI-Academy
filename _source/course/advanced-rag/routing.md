@@ -17,7 +17,7 @@ the wrong tool, in the same confident tone as a right one, so routing is where a
 
 ### Three kinds of question
 
-| Kind | Technik example | Right tool | A wrong tool returns |
+| Kind | In Company example | Right tool | A wrong tool returns |
 |---|---|---|---|
 | Aggregate over rows | *What is welding efficiency at Plant 1 this month?* | Text-to-SQL over a semantic view | Paragraphs about efficiency, and no sum |
 | Passages | *What does `SWI70000318` allow on a sealing surface?* | Document search | No answer, since Analyst resolves only what SQL can |
@@ -67,13 +67,13 @@ Nothing on it describes a question that needs a sum over a source.
 ### Where the route is decided
 
 There are three places, in rising order of certainty. The platform's planner decides from the descriptions you wrote
-({{topic:tooldesc}}), which is cheap and probabilistic. Your instructions can state the rule, as Technik's
+({{topic:tooldesc}}), which is cheap and probabilistic. Your instructions can state the rule, as In Company's
 `<knowledge_routing>` block does ({{topic:citations}}). And code can decide before any model runs: an identifier shaped
 like a document number goes to the lookup. The capstone's instructions already check an identifier's format before a tool
 is called ({{topic:stageagent}}). This course's position, which neither page states, is to route in code where a
 wrong route is silent and costly, and to leave the rest to the planner, where a bad route is visible and cheap.
 
-## In practice at Technik
+## In practice at In Company
 
 *Work order `100004521` has not moved. What is holding it, and what does the work instruction say about the porosity?*
 That is three questions. The first reads SAP: the order is released, its current operation is `0020` Cladding,

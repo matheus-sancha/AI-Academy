@@ -3,7 +3,7 @@
 Three things stall the route, and none of them is a mistake. **A connector your tenant does not have**: run the
 **Check** line the tool plan carries, find out why it failed, and take the answer back to stage 3. Do not
 patch the instructions. **A result that does not match the example**: expected, because your brief is not
-Technik's. Judge the output against the stage's finished-when test, not against how much it resembles a
+In Company's. Judge the output against the stage's finished-when test, not against how much it resembles a
 course page. **A click path that has moved**: find the panel by its name in the Build tab, and leave the route's
 order alone. A fourth thing looks like a stall and is not one: an **error code**. That is the product
 reporting a failure, and the code says who fixes it.
@@ -45,14 +45,14 @@ while the administrator decides, because stages 4 to 6 only need the tool *named
 
 ### A result that does not match the example
 
-Every example in this level is the Technik Production Assistant: seven capability areas, five tools, one skill,
+Every example in this level is the In Company Production Assistant: seven capability areas, five tools, one skill,
 four user groups. Your agent is not that agent. Its brief will have different slots, the tool plan might have
 no connector at all, and the skill creator might turn down the skill you asked for, because it fails the
 earns-a-skill test ({{topic:skillsvs}}). None of that means the stage failed.
 
 The test is the **finished-when** column in {{topic:theroute}}:
 
-- A brief is finished when every slot passed its acceptance test, not when it is as long as Technik's.
+- A brief is finished when every slot passed its acceptance test, not when it is as long as In Company's.
 - A tool plan with no blocks is finished if the brief has no live data, writes or fixed processes.
 - An evaluation set is finished when it holds 25 cases in the quota, whatever the questions are.
 
@@ -89,7 +89,7 @@ are likely during a build:
 The first is the build's own risk: a weeks-long conversation is the long history Microsoft names as its most
 common cause. Saved files keep it cheap.
 
-## In practice at Technik
+## In practice at In Company
 
 At stage 3 the Production Assistant's plan opens with the Snowflake connector block. The engineer runs its
 **Check** at once: **Add a tool**, search *Snowflake*. The connector is there but disabled, and the hover text
@@ -109,7 +109,7 @@ follow Microsoft's page for today's path, and still delete the six first.
 - **Run every Check line when the plan arrives.** Looking changes nothing; finding out at stage 7 does.
 - **Tell a missing connector from a blocked one.** One is a design question, the other a policy question.
 - **Send design problems back to their owner.** Never write around a missing tool in the instructions.
-- **Judge shape, not content.** Your agent's outputs should look different from Technik's.
+- **Judge shape, not content.** Your agent's outputs should look different from In Company's.
 - **Search by panel name** when a click path moves, and keep the order.
 - **Read the error code before improvising.** It says whose problem it is.
 

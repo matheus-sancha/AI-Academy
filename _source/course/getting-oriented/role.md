@@ -57,9 +57,9 @@ A **maker** builds low-code solutions for their own team, usually in one environ
 an evaluation set. That is a legitimate and valuable way to work — {{topic:agentbuilder}} is exactly
 that surface — and the difference is not skill. It is that you are expected to produce evidence.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant answers questions across seven capability areas. A Copilot user can
+The In Company Production Assistant answers questions across seven capability areas. A Copilot user can
 already ask about a work instruction and get a decent answer. Here is what the engineer decides that
 no model decides for them:
 

@@ -73,14 +73,14 @@ It explains the constraints. Topics exist in one Copilot Studio harness and skil
 arbitrarily but because they are different runtimes with different loops. {{topic:chooseharness}} is a
 real architectural decision for exactly this reason — and a permanent one.
 
-And it is what Advanced opens up. {{module:pro-code-agents}} rebuilds the Technik assistant in Microsoft
+And it is what Advanced opens up. {{module:pro-code-agents}} rebuilds the In Company assistant in Microsoft
 Agent Framework, where you write the loop yourself. Everything a harness decides silently becomes a line
 of your code — which is more control, more work, and a much clearer view of what was happening all along
 ({{module:agent-harness}}).
 
-## In practice at Technik
+## In practice at In Company
 
-Consider one Technik question under two harnesses, same model, same instructions:
+Consider one In Company question under two harnesses, same model, same instructions:
 
 > *"Which CNC program revision should machining use for `P7000001042`, and is work order `100004513`
 > using it?"*

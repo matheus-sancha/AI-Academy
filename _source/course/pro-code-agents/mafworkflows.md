@@ -87,12 +87,12 @@ patterns for coordinating agents". They are the five from {{topic:multiagent}} u
 shipped as code. That lesson's warnings travel with them. A prebuilt handoff is still a handoff, and
 it still needs a rule for who may finish.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone has no workflow, and that is the first worked example. One agent with three read-only
 tools answers its questions in a few calls. Nothing in it has a fixed order worth enforcing.
 
-The second example is a process Technik does have. When an ECN is released, some open work orders
+The second example is a process In Company does have. When an ECN is released, some open work orders
 are left on superseded revisions. After `ECN70000051`, work order `100004510` still references
 drawing `DU700001042` revision B, and `100004513` still references CNC program `T7000000217`
 revision A. A sweep that catches this has well-defined steps.
@@ -112,13 +112,13 @@ agents, and here it does not involve an agent at all. Only the third step needs 
 rows into a notice a planner can act on. The fourth is a person. The assistant will not write to
 SAP or Teamcenter, so the output is a notice and never a change.
 
-That makes it a fixed graph with one fan-out, over the work orders, and one pause. Technik would
+That makes it a fixed graph with one fan-out, over the work orders, and one pause. In Company would
 write it on the graph API for two reasons. The topology is fixed, which is what that API is "best
 for". And the functional API is experimental, which is a poor base for a process that must still run
 after the next upgrade. The pause is why the checkpoint matters. An approval requested near the end
 of a shift may be answered the next morning, by which time the process that asked may be gone.
 
-Before building any of it, Technik would ask the question from {{topic:lowvspro}}. A flow with an
+Before building any of it, In Company would ask the question from {{topic:lowvspro}}. A flow with an
 approval step has the same shape in Copilot Studio ({{topic:agentflows}}, {{topic:approvals}}).
 Code wins only if a requirement exceeds that route. Here the candidate is testing: a graph in the
 capstone's repository runs under the same offline tests and the same read-only identity.

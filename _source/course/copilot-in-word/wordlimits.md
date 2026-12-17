@@ -53,7 +53,7 @@ Microsoft is blunt about this: Copilot in Word **can't understand meaning or eva
 can make mistakes or misread facts. It can tell you what the document says. Whether the document is
 right, current or applicable is still your call.
 
-## In practice at Technik
+## In practice at In Company
 
 ### Reviewing a draft with tracked changes
 

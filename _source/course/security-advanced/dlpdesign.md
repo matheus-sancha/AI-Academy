@@ -76,16 +76,16 @@ other lists it among connectors that cannot be blocked. Whether endpoint filteri
 or public-website knowledge is also stated by one page and absent from the other's list.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's Teamcenter server is a custom connector to Copilot Studio and a Foundry toolbox target for
+In Company's Teamcenter server is a custom connector to Copilot Studio and a Foundry toolbox target for
 the capstone's agent. Two doors, and two different governors. Design the policy for the first.
 
 | Decision | Setting | Why |
 |---|---|---|
 | Tenant baseline scope | All environments | Environment admins cannot override it |
 | Business group | Snowflake, SharePoint knowledge, the Teams and Microsoft 365 channel, *Microsoft Copilot Studio*, *Application Insights in Copilot Studio* | The assistant's footprint ({{topic:dlp}}); Application Insights is what {{topic:tracing}} depends on |
-| Blocked | *Chat without Microsoft Entra ID authentication in Copilot Studio*, the Direct Line, Facebook and WhatsApp channels | Nobody at Technik should publish an unauthenticated or external agent |
+| Blocked | *Chat without Microsoft Entra ID authentication in Copilot Studio*, the Direct Line, Facebook and WhatsApp channels | Nobody at In Company should publish an unauthenticated or external agent |
 | Custom connectors | Allow the server's host, `<your-server-host>/*`, and end with `*` as Deny rather than the default Ignore | Every new custom connector is then a decision |
 | HTTP | Blocked in production; endpoint-filtered in development | Child flows share a dependency with HTTP, so test them first |
 | Roll-out | Scope the policy to development and test, read every violation, then add production | A policy change can break a published agent |

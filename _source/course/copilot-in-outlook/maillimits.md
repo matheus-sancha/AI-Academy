@@ -53,7 +53,7 @@ Microsoft doesn't say how far back Copilot reaches into an old thread in your pr
 whether it reads attachment types beyond PDF, Word and PowerPoint.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 The document controller is ready to close out the three overdue documents.
 
@@ -63,9 +63,9 @@ skim the original thread for conditions, and find message 4, from purchasing: *"
 in our cladding supplier's purchase specification. Please tell us before it's withdrawn."* Nobody
 answered it. The summary didn't include it, and the reply didn't either. The controller adds
 purchasing to the reply and asks them to update the specification first. If the reply had gone out
-as drafted, Technik's supplier would have been left citing a withdrawn datasheet.
+as drafted, In Company's supplier would have been left citing a withdrawn datasheet.
 
-**The mailbox Copilot can't see.** Owners' questions about reviews also arrive in Technik's shared
+**The mailbox Copilot can't see.** Owners' questions about reviews also arrive in the In Company shared
 *Document Control* mailbox. There's no summary button there. Microsoft says Copilot works only on the
 primary mailbox. So the controller reads that thread the old way. It's short, and that's fine.
 

@@ -86,7 +86,7 @@ call the functions until someone revokes them and grants a narrower role. `AI_FU
 it covers the scalar functions but not `AI_AGG` and `AI_SUMMARIZE_AGG`. The management page's per-user limit works by revoking
 such a role from users over their limit, and warns that any other role carrying `CORTEX_USER` bypasses it.
 
-## In practice at Technik
+## In practice at In Company
 
 *From [`seed/03_access.sql`, lines 13–21](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/seed/03_access.sql#L13-L21):*
 
@@ -107,7 +107,7 @@ through `PUBLIC`, and read-only describes its data and not its spend. The capsto
 A managed server that exposes `SYSTEM_EXECUTE_SQL` would hand the model that choice ({{topic:sfmcp}}). The warehouse has no
 monitor, and the server sets no `QUERY_TAG`, though the connector's submit action accepts one ({{topic:sfintegrate}}).
 
-*Adapted from the create-and-assign example on the resource monitors page. The quota is Technik's choice:*
+*Adapted from the create-and-assign example on the resource monitors page. The quota is In Company's choice:*
 
 ```sql
 USE ROLE ACCOUNTADMIN;

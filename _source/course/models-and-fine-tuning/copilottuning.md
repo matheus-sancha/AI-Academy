@@ -18,9 +18,9 @@ Access needs an eligible tenant, and an administrator may have to enable tuning.
 The page says access through Frontier was "planned for April 2026". Updated in November 2026, the page still describes limited early access, so the date's status is unclear. It does not say which base model is tuned, what a run costs, how a trained model honours each reader's permissions, or whether a tuned agent can be called from outside Microsoft 365 Copilot. The video the roadmap lists was not watched, and nothing here depends on it.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-The closest fit is a **document validation** agent that checks a draft revision of `SWI70000318` against a rulebook of Technik's document rules. Nobody has written that rulebook. Start with the template's defaults, give it the rules as context, and tune the model only if evaluation says the defaults miss.
+The closest fit is a **document validation** agent that checks a draft revision of `SWI70000318` against a rulebook of In Company's document rules. Nobody has written that rulebook. Start with the template's defaults, give it the rules as context, and tune the model only if evaluation says the defaults miss.
 
 This route does not replace the Foundry one. A tuned agent lives in Microsoft 365 Copilot, so the Production Assistant cannot call it, and none of this module's controls apply: no training type, no hyperparameters. You trade control for a route a domain expert can run. Before asking for access, check whether a skill ({{module:agent-skills}}) can hold the rules, which costs nothing to change.
 

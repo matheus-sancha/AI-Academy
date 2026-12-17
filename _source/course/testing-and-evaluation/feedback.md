@@ -73,7 +73,7 @@ Three kinds of signal deserve more than a case:
 - **The same complaint from several users.** Check whether it is one failure or a missing task.
 - **A failed session with no reaction.** Errors the user gave up on are the ones that never get reported.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's team harvests every Monday. One week's list held four thumbs down, two with
 comments, and three failed sessions.

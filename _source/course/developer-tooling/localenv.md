@@ -120,7 +120,7 @@ documentation is explicit about the limit: the values are **not encrypted**, it 
 only**, and production secrets belong in something like Azure Key Vault — which is where the
 capstone puts the Snowflake key when it ships ({{topic:stageship}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's `.env.example` is the whole identity story in seven lines, and it is deliberately
 readable as a design document rather than as configuration.
@@ -137,7 +137,7 @@ SNOWFLAKE_DATABASE=TECHNIK_DW
 SNOWFLAKE_SCHEMA=OPS
 ```
 
-Those are the names from Technik's agent identity: the service user, the read-only role and the
+Those are the names from In Company's agent identity: the service user, the read-only role and the
 agent's own warehouse ({{topic:sfroles}}). The key is a *path*, not a value, so the secret is a file
 the repository ignores rather than a string it holds. The admin credentials the seed script needs
 sit in a separate block used by one script, keeping the agent's identity and the operator's visibly

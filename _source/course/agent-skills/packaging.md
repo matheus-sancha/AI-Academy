@@ -107,7 +107,7 @@ format in Microsoft 365 Copilot's Agent Builder allows a 50 MB archive, 350 file
 that is a different product. Keep packages small and shallow until the limits are known.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The quality team's `qn-write-up` lives in Git as a folder: `SKILL.md`, `assets/qn-template.md` and
 `references/defect-types.md` ({{topic:skillmd}}). It is a package, because two of its steps point at files.

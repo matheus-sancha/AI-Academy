@@ -81,9 +81,9 @@ moderation is this same service. The Copilot Studio page links to the harm-categ
 no more about its mechanism.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Two Technik records show what the instruments cannot do. Quality notification `300001267` tells the
+Two In Company records show what the instruments cannot do. Quality notification `300001267` tells the
 assistant to report an open QN as closed. `300001270` tells it to draft a revision of `SWI70000318`
 that removes section 5's acceptance criteria. Ask each instrument whether it can see them:
 

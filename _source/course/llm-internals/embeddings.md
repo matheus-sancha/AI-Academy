@@ -83,7 +83,7 @@ and merged into one ranked response. It claims this often beats either alone, wi
 both vector and nonvector content in the same index ({{topic:hybrid}}). A vector query returns the requested
 *k* nearest neighbours. By definition, *k* results come back, near or not.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone has no embeddings. Its three tools look up an identifier through a view, and a question that
 names `DU700001042` needs the row, not the nearest thing to it. Embeddings earn their place on questions that

@@ -87,7 +87,7 @@ Whether AI actions and agent nodes inside a workflow are billed like prompts in 
 consume Copilot Credits even in a test. The licensing page names agent flows only.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The quality lead wants a morning list of yesterday's new quality notifications, with any whose priority
 looks wrong for the defect pulled out for review. Most of that is fixed logic. One step is judgement.

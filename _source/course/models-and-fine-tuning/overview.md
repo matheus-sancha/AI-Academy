@@ -4,7 +4,7 @@ This is a **reference module, not a read-through**. Nothing later in the level d
 
 {{topic:training}} gave you the stages a model goes through and the order to escalate in: prompt, retrieval, then training. This module starts where that stops. It covers what Microsoft lets you run in Foundry, how to decide whether to run it, what the data has to look like, what a smaller model trained on a larger one's answers is worth, how a model is served to several callers, and what happens when the version you trained on is retired. Eight lessons cover it, two of them short and optional.
 
-One example runs through all eight: a classifier that reads a quality notification's description and fills in its defect type. It is a good example because it fails. At Technik's volume the classifier does not repay its hosting, so the module is mostly about how to find that out before you pay for it. The volumes, labels and pass mark are invented, and nothing in the module was run.
+One example runs through all eight: a classifier that reads a quality notification's description and fills in its defect type. It is a good example because it fails. At In Company's volume the classifier does not repay its hosting, so the module is mostly about how to find that out before you pay for it. The volumes, labels and pass mark are invented, and nothing in the module was run.
 
 ## Before you start
 

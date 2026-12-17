@@ -107,7 +107,7 @@ order you will meet them:
 
 When one of them goes differently, believe your run and not the page.
 
-## In practice at Technik
+## In practice at In Company
 
 You finish this page holding four things. A `.env` with the admin settings and the agent's identity. A key file at
 `keys/technik_agent_svc.p8`, written once. A Snowflake account where `TECHNIK_AGENT_SVC` holds only

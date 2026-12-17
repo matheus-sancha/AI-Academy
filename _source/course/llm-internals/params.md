@@ -91,7 +91,7 @@ roadmap's "best-effort reproducibility" for `seed` is therefore unsourced. The A
 that even at temperature 0 a model is not fully deterministic ({{topic:temperature}}).
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone sets two things on its model calls and nothing else. The loop options go on the client:
 

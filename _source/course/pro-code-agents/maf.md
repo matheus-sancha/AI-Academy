@@ -117,7 +117,7 @@ name three different models in their samples, so treat every sample value as a p
 ({{topic:language}}).
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 The rebuild of the Production Assistant is one call to `build_agent`, and three callers use it.
 

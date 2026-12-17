@@ -38,7 +38,7 @@ manifest:
 
 ```typespec
 @instructions("""
-  Answer from Technik's standards and released controlled documents only.
+  Answer from In Company's standards and released controlled documents only.
 """)
 namespace StandardsAgent {
   op od_sp is AgentCapabilities.OneDriveAndSharePoint<ItemsByUrl = [
@@ -51,7 +51,7 @@ The scoping array carries all the risk. Leave `ItemsByUrl` out and the agent rea
 and SharePoint content in your Microsoft 365 organization that the signed-in user can access". Teams
 messages, Copilot connectors and web search fail open the same way. Scope is something you opt into.
 
-## At Technik
+## At In Company
 
 The standards agent from {{topic:declarative}} reuses the capstone's MCP server as one plugin with
 three tools, well inside both thresholds. Pin those three, so a server change reaches the agent

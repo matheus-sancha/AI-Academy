@@ -1,13 +1,13 @@
 ## What this module is for
 
-Every number the Technik Production Assistant reports about work orders comes out of Snowflake, through SQL
+Every number the In Company Production Assistant reports about work orders comes out of Snowflake, through SQL
 someone wrote. That SQL decides whether the number is right before any model sees it. An agent cannot
 notice that an operation was confirmed twice, or that a join doubled the rows. It reports what the query
 returned, fluently and with confidence. This module is the SQL an engineer needs to make sure the query
 returns the truth, and the connector setup that decides as whom it runs.
 
 These are the level's only lessons sourced from Snowflake's own documentation rather than Microsoft's. The
-last lesson returns to Power Platform. Every example queries Technik's model in `TECHNIK_DW.OPS`, described
+last lesson returns to Power Platform. Every example queries In Company's model in `TECHNIK_DW.OPS`, described
 on the scenario page, which exists on paper only. The course provides no database, so the queries are for
 reading and adapting, not running.
 

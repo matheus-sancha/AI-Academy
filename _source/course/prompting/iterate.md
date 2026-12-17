@@ -40,7 +40,7 @@ Three habits make the loop work:
 - **Run each case more than once** when the answers matter, so you can tell a real improvement from
   ordinary variation between runs.
 
-## In practice at Technik
+## In practice at In Company
 
 The summary prompt from the rest of this module (audience, source, the five headings, *"not stated"*) has
 worked well on quality notification `300001234`. Before you hand it to other supervisors, try it on three

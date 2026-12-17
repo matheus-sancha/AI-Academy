@@ -104,7 +104,7 @@ rebinding to interact with local MCP servers from remote websites". The scheme i
 HTTP+SSE, from `2024-11-05`, is deprecated — "New implementations SHOULD NOT adopt it; existing
 implementations SHOULD migrate to Streamable HTTP."
 
-## In practice at Technik
+## In practice at In Company
 
 The Teamcenter server is one program with both transports, chosen by a flag. Nothing about the tools
 changes between them.

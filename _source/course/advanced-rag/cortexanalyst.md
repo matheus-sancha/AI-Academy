@@ -5,7 +5,7 @@ accurate is the **semantic view** it reads: a Snowflake object that holds your b
 and verified example queries. A bare schema has no definition of *efficiency* or *released*, and the model guesses one.
 Snowflake's page now recommends moving to Cortex Agents, so the semantic view is the part that lasts. The pages
 describe a semantic view as sitting over physical tables, and nothing on them says a rule living in a database view
-carries over, which matters for Technik's views. And Analyst answers only what SQL can answer.
+carries over, which matters for In Company's views. And Analyst answers only what SQL can answer.
 
 ## Why it matters
 
@@ -73,7 +73,7 @@ The page opens by recommending a move to Cortex Agents, which Snowflake says sup
 higher answer quality. A semantic view can be an agent's tool ({{topic:cortexagents}}), so the view is the durable
 investment, and {{topic:routing}} covers how an agent chooses between Analyst and search.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant answers efficiency through a fixed tool, `Get operation efficiency`. A planner who asks about
 welding at Plant 2 last week has no tool, and that is the long tail. A semantic view over the `OPS` data could serve it:
@@ -85,7 +85,7 @@ written in the shape of the page's net-revenue metric. Synonyms map a planner's 
 The trap is a number. Welding at Plant 1 in September reads **110.9%** over `SAP_WO_OPERATIONS`, because operations
 confirmed twice are counted twice (26 rows for 20 operations), and **88.9%** once the stale postings are dropped with
 `QUALIFY` ({{topic:qualify}}). The rule behind 88.9% lives in the view `V_WORK_ORDER_OPERATIONS`. The Snowflake pages
-describe a semantic view as sitting over physical tables, and Technik's agent role is deliberately denied the raw
+describe a semantic view as sitting over physical tables, and In Company's agent role is deliberately denied the raw
 table, since `TECHNIK_AGENT_RO` reads views wherever a rule lives. The two designs collide. Analyst needs `SELECT` on
 what the model names, and the role reaches operations only through the view. Grant the raw table to make Analyst work and the flaw returns
 as an answer with a definition's confidence.

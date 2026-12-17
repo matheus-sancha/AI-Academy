@@ -9,7 +9,7 @@ Expect to cut: a draft deck is generous with slides and short on judgement about
 
 A deck from a description has the same problem as a Word draft from a description
 ({{topic:wordmake}}): the model writes what is *likely* ({{topic:llm}}), and a likely procedure is
-not Technik's procedure. Starting from the document fixes most of that. What's left is subtler:
+not In Company's procedure. Starting from the document fixes most of that. What's left is subtler:
 slides compress, and compression is where a qualifier or a name quietly disappears.
 
 ## How it works
@@ -48,13 +48,13 @@ notes on doing it well:
 
 Cut at the outline, before there's anything to unpick.
 
-## In practice at Technik
+## In practice at In Company
 
 The quality lead asks for a short briefing for shift supervisors on `SOP70000101` *Quality
 Notification Handling*: when to raise a QN, how its priority is set, and who decides what happens to
 the part. Supervisors don't need the rest.
 
-Open a new deck from Technik's template, open Copilot, and reference `SOP70000101`. Copilot asks who the
+Open a new deck from In Company's template, open Copilot, and reference `SOP70000101`. Copilot asks who the
 deck is for. Answer in the chat:
 
 > *Shift supervisors. Six slides at most: when to raise a QN, how priority is set, who decides the
@@ -84,7 +84,7 @@ The last slide sends people to the source: *"`SOP70000101` governs. This briefin
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| A deck full of plausible content that isn't Technik's | It was built from a description | Build it from the document instead |
+| A deck full of plausible content that isn't In Company's | It was built from a description | Build it from the document instead |
 | One slide per section, *Scope* and *References* included | The outline mirrors the document's structure | Cut and merge in the chat before approving |
 | *"Agreed between the supervisor and quality"* | Compression dropped who decides | Restore the source wording for roles and limits |
 | Your instructions were ignored | They were in the same prompt as the file reference | Reference the file, then give instructions in a follow-up |

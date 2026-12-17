@@ -54,9 +54,9 @@ talked into a write — not by a user, not by an instruction hidden in content i
 confusion. Approvals are for what the agent genuinely must do; **privilege** handles everything it never
 should ({{topic:connauth}}).
 
-## In practice at Technik
+## In practice at In Company
 
-Four points in the Technik design, and the reasoning differs at each:
+Four points in the In Company design, and the reasoning differs at each:
 
 | Where | Mechanism | Why there |
 |---|---|---|
@@ -73,7 +73,7 @@ that approvals are noise, and then the one that matters gets the same treatment.
 
 **Why is reading not gated?** Because the identity already bounds it. The assistant reads Snowflake as
 `TECHNIK_AGENT_RO`, a read-only role on `TECHNIK_AGENT_WH`, which can read and write nothing. Asking a person
-to approve reads would be theatre — and the Technik data contains notification descriptions that try to talk
+to approve reads would be theatre — and the In Company data contains notification descriptions that try to talk
 the agent into more than reading ({{topic:injection}}), against which a privilege boundary is far stronger
 than an approval.
 

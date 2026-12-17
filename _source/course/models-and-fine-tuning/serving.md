@@ -53,7 +53,7 @@ The page lists what sits beside limits. **Managed identity** authenticates to Az
 The page gives no latency figure for the extra hop, no break-even point for adding a gateway, and no word on whether a semantic cache is partitioned by caller. It says nothing on what a logged prompt means for data protection.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone has one deployment and one caller. *From [`azure.yaml`, lines 14–22](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/azure.yaml#L14-L22):*
 
@@ -71,7 +71,7 @@ The capstone has one deployment and one caller. *From [`azure.yaml`, lines 14–
 
 Nothing in the capstone's own code retries, falls back or sits behind a gateway, and the pages here do not say what unit `capacity` counts in. That suits one agent, since the gateway page says a single app can manage tokens with a limit on the deployment.
 
-The second consumer changes it. Take an invented day at Technik. The Production Assistant answers engineers in daylight. The overnight certificate extraction from {{topic:structured}} runs on its own batch deployment, so its quota is separate and cannot starve the assistant. A pilot for another team shares the assistant's pool. That pilot is the case for a per-consumer limit keyed on the app, and for a second deployment as a priority-ordered backup. The backup would be `gpt-4.1-mini` again, on another resource, the same model, so a failover changes where the answer is computed and not what it says.
+The second consumer changes it. Take an invented day at In Company. The Production Assistant answers engineers in daylight. The overnight certificate extraction from {{topic:structured}} runs on its own batch deployment, so its quota is separate and cannot starve the assistant. A pilot for another team shares the assistant's pool. That pilot is the case for a per-consumer limit keyed on the app, and for a second deployment as a priority-ordered backup. The backup would be `gpt-4.1-mini` again, on another resource, the same model, so a failover changes where the answer is computed and not what it says.
 
 The classifier from {{topic:decide}} would not need any of this. At about 40 quality notifications a week, a hosted fine-tune would sit idle and bill for hosting, and a gateway cannot cure that.
 

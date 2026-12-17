@@ -80,9 +80,9 @@ The GitHub Copilot harness's publish dialog offers to add the agent to the **org
 
 Whichever route you use, people still need to be **shared** on the agent to chat with it ({{topic:share}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Production Assistant is published to **Teams** and **Microsoft Copilot**, the two places Technik's planners
+The Production Assistant is published to **Teams** and **Microsoft Copilot**, the two places In Company's planners
 and engineers already work, and nothing else. A website would need a different authentication choice and buys
 nothing for internal users.
 

@@ -61,7 +61,7 @@ By the end of this module you should be able to:
 {{topic:threats}} comes first because everything else is a response to something on its list. It
 gives the method, applies it to the capstone, and finds the rows that only a grader or a person can
 stop. {{topic:contentsafety}} is the classifier half of the response: what each instrument asks,
-where it sits, and which of Technik's attacks none of them can see. {{topic:modtuning}} is the
+where it sits, and which of In Company's attacks none of them can see. {{topic:modtuning}} is the
 tuning half, because a classifier has thresholds and a threshold is a decision somebody should record.
 
 {{topic:purview}} and {{topic:dlpdesign}} turn from the model to the data. Purview governs what the

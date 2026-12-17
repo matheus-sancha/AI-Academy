@@ -93,7 +93,7 @@ absent `code_challenge_methods_supported` means "MCP clients **MUST** refuse to 
 > authorization server you use is your design decision, and these requirements apply whichever you
 > pick.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone is two deployments with two different answers, and the split follows the transport.
 
@@ -127,7 +127,7 @@ boundary — which is why {{topic:permissions}} matters more here than any heade
 
 **Over HTTP, stage 5 adds the identity layer outside the code.** The server runs on Container Apps
 behind Entra built-in authentication with a required `Teamcenter.Read` app role, and the agent reaches
-it through a Foundry connection authenticating as its own Entra Agent ID. Entra is Technik's choice,
+it through a Foundry connection authenticating as its own Entra Agent ID. Entra is In Company's choice,
 not the spec's instruction, and the platform validates the token — so the server code holds no OAuth
 at all ({{topic:stageship}}).
 

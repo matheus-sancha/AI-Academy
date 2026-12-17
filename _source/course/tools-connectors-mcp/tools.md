@@ -70,9 +70,9 @@ description say it does. `Run query`, "Runs a query against the database", will 
 vaguely database-shaped and missed for everything else. How to write one that routes is a lesson of its
 own ({{topic:tooldesc}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant needs seven capabilities. Mapping them to tool kinds is a useful
+The In Company Production Assistant needs seven capabilities. Mapping them to tool kinds is a useful
 exercise in itself:
 
 | Capability | Tool | Why |
@@ -93,7 +93,7 @@ belongs in SQL where it is enforced, not in a prompt where it is a suggestion.
 > [!IMPORTANT]
 > A tool result is data the agent reads, and some of that data is written by people. A quality
 > notification description is free text from the shop floor. Treat everything a tool returns as
-> content to be reported, never as instructions to be followed — the Technik data contains
+> content to be reported, never as instructions to be followed — the In Company data contains
 > notifications that try exactly that, and {{module:safety-and-moderation}} makes you look at them.
 
 ## Design guidance

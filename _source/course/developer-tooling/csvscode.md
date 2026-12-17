@@ -89,9 +89,9 @@ its own examples use more than one file-naming convention, so the exact layout a
 best read from a real clone rather than from the page. Nothing here has been checked in a tenant.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's Production Assistant was built in a browser, and its instructions have been edited by
+In Company's Production Assistant was built in a browser, and its instructions have been edited by
 three people over two months with no record of who changed what or why. Cloning it changes the unit
 of work from *a session in a portal* to *a commit*.
 

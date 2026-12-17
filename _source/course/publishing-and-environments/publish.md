@@ -74,7 +74,7 @@ production, and its URL shouldn't go to users.
 What you are checking in the real channel is what the preview pane cannot show: sign-in, what the user's own
 access returns ({{topic:share}}), and how answers render ({{topic:channels}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's description, first draft:
 

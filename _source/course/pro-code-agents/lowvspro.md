@@ -91,9 +91,9 @@ that produces the artifact used in the plugin." Its readiness checklist adds tha
 which tool and repository are the system of record." Two routes that both work become one wrong
 answer when nobody owns the second.
 
-## In practice at Technik
+## In practice at In Company
 
-Run Technik's assets through the filter and they land on three routes, which is the normal result.
+Run In Company's assets through the filter and they land on three routes, which is the normal result.
 
 | Component | Hardest requirement | Route | System of record |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Run Technik's assets through the filter and they land on three routes, which is 
 
 The third row is hypothetical, and it makes the point. A manufacturing engineer drafting revision C of
 `SWI70000318` in Word wants the acceptance criteria next to the draft. That is retrieval over
-Microsoft 365 content with nothing to orchestrate, so it is a declarative agent. Technik wants it
+Microsoft 365 content with nothing to orchestrate, so it is a declarative agent. In Company wants it
 reviewed and promoted through staging like everything else, so it takes the source-controlled route,
 not Agent Builder. The MCP server is not rebuilt for it. It is reused as an action
 ({{topic:plugins}}), and its owner stays the capstone team.

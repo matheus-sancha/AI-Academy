@@ -29,7 +29,7 @@ parses. The result goes back as a message with the role `tool` and a `tool_call_
 The Responses API uses a different request and response format, which the page leaves to another page
 ({{topic:params}} lists the renamed fields).
 
-*Adapted from the single-function sample on the function calling page, with Technik's values:*
+*Adapted from the single-function sample on the function calling page, with In Company's values:*
 
 ```json
 [
@@ -87,7 +87,7 @@ Chat Completions and mentions none of the three. The capstone shows Agent Framew
 in either curated source covers Copilot Studio, so treat that sentence as the course's reading, not Microsoft's.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 Take a controlled-document question: *is revision B of `SWI70000318` still the released one?* The capstone's
 `get_revision_status` is the definition the model chooses from. Its argument types come first:

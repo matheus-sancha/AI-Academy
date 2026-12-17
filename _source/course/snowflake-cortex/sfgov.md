@@ -52,7 +52,7 @@ reading data it has no need for. A column takes one masking policy. If a row acc
 first, and a column cannot appear in both policies' signatures.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 **The capstone's views stay plain.** They deduplicate, translate status codes and leave out unreleased work orders. None
 of that is secret, and the agent's role cannot read the tables behind them anyway. The page's own rule is to spare

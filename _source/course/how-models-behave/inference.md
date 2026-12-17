@@ -51,7 +51,7 @@ inference), and a second inference to write the answer from the result. Reasonin
 internal thinking tokens, which are decoded like any others but never shown. A three-second answer
 may contain two inferences, one query and several thousand invisible tokens.
 
-## In practice at Technik
+## In practice at In Company
 
 Take one question: *"What was machining efficiency last month, by work centre?"*
 

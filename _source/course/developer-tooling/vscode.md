@@ -78,7 +78,7 @@ covers them, and the capstone does not use one, so treat the fit as unchecked he
 {{topic:localenv}} pins the runtime a simpler way.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone repository is the worked example for this whole module, and it is a plain VS Code
 workspace: a pinned Python version, two dependency projects, a gitignored `.env`, and one MCP server
@@ -86,7 +86,7 @@ that the editor can start.
 
 That last file is the point at which the editor stops being a text editor and becomes part of the
 agent. `.vscode/mcp.json` tells VS Code how to launch the Teamcenter MCP server, and once it is
-running, agent mode can be asked about work order `100004510` and will answer from Technik's data
+running, agent mode can be asked about work order `100004510` and will answer from In Company's data
 rather than from the model's memory.
 
 *From [`.vscode/mcp.json`, lines 1–9](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/.vscode/mcp.json#L1-L9):*

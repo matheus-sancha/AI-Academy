@@ -69,7 +69,7 @@ to an agent flow** if it is in a solution and the environment has Copilot Studio
 its billing to Copilot Studio, and it is **one-way**. A cloud flow cannot be converted to the new workflow
 format at all.
 
-## In practice at Technik
+## In practice at In Company
 
 Three documents are past their review date: `SOP70000114`, `SWI70000318` and `TDS70000044`. Nobody asks an
 agent about them. A weekly reminder to each owner is the right shape, and it is a cloud flow:
@@ -85,7 +85,7 @@ agent about them. A weekly reminder to each owner is the right shape, and it is 
 
 A few decisions in that table are worth explaining.
 
-**The query filters in Snowflake.** Step 1 returns three rows, not every document Technik has. The loop
+**The query filters in Snowflake.** Step 1 returns three rows, not every document In Company has. The loop
 then has nothing to check, only work to do.
 
 **The connection reads as the read-only role.** The flow uses a connection reference to the same service

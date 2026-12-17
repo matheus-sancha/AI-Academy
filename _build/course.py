@@ -355,7 +355,7 @@ def scenario_sidebar(levels, lang="en"):
                  for s in sections if has_course(s)]
         if items:
             groups.append(f'<div class="side-kicker">{label(lvl)}</div><ul class="side-list">{"".join(items)}</ul>')
-    return f'<div class="side-kicker">{ui["scenario"]}</div><div class="side-title">Technik</div>' + "".join(groups)
+    return f'<div class="side-kicker">{ui["scenario"]}</div><div class="side-title">In Company</div>' + "".join(groups)
 
 
 def crumbs(*parts):

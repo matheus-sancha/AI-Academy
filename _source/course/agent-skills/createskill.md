@@ -74,7 +74,7 @@ the activity trace to see whether the skill activated ({{topic:test}}). A wrong 
 description problem; fix that before touching the steps. Only when the right requests trigger is the output
 worth reading.
 
-## In practice at Technik
+## In practice at In Company
 
 Planners keep being asked by project managers why work orders are late, and the assistant's answers are
 inconsistent: sometimes a status code, sometimes a guess. The fix is a **delay note**, a fixed five-line format. It passes the
@@ -113,7 +113,7 @@ Request: "Why is 100004521 late?"
 - Not known: when the QN will be dispositioned
 ```
 
-Step 4 is Technik's own rule: there is no blocked flag, so *blocked* is worked out from two tools' answers.
+Step 4 is In Company's own rule: there is no blocked flag, so *blocked* is worked out from two tools' answers.
 
 The trigger test:
 

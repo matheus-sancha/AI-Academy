@@ -94,7 +94,7 @@ you see a *Not yet verified* note on a page, that is deliberate — it means nob
 particular claim yet, and you should confirm it in your own tenant before acting on it. Silence would
 be worse: a reader told nothing assumes the claim was checked.
 
-## In practice at Technik
+## In practice at In Company
 
 Three of the Production Assistant's requirements are tenant-dependent, and all three can be checked
 before any design work is wasted:

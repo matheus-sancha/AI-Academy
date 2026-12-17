@@ -80,9 +80,9 @@ No orchestration switch, no web-search switch and no ungrounded-responses switch
 The harness reasons through a goal on its own ({{topic:harness}}), and whether it answers from its sources
 or from what it knows is decided by the instructions and nothing else.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness, so its settings review is short:
+The In Company Production Assistant is on the GitHub Copilot harness, so its settings review is short:
 
 | Setting | Value | Why |
 |---|---|---|
@@ -98,10 +98,10 @@ cover — *"What is the minimum overlay thickness for Inconel on a manifold head
 acceptable answer is the abstention. That case goes in the evaluation set and stays there
 ({{topic:testsets}}).
 
-For moderation, ask twenty real questions in Technik's vocabulary — porosity in `SWI70000318`,
+For moderation, ask twenty real questions in the In Company vocabulary — porosity in `SWI70000318`,
 hydrostatic failures under `SWI70000402` — and see what is refused.
 
-If Technik built a second agent on the standard harness, its review would be longer: generative
+If In Company built a second agent on the standard harness, its review would be longer: generative
 orchestration on, **Allow ungrounded responses off**, web information off, moderation tested, and a
 citation instruction in place so the switch does not withhold correct answers.
 

@@ -74,19 +74,19 @@ sandbox environments can be restricted to admins, so in most tenants the test an
 are an administrator's to provide.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's three environments:
 
 | Stage | Environment | Type | Who is in it |
 |---|---|---|---|
 | Development | The engineer's own developer environment | Developer | The engineer |
-| Test | *Technik Agents Test* | Sandbox | The engineer; a tester from each of the four user groups |
-| Production | *Technik Agents* | Production | Users, through Teams; makers only through the admin |
+| Test | *In Company Agents Test* | Sandbox | The engineer; a tester from each of the four user groups |
+| Production | *In Company Agents* | Production | Users, through Teams; makers only through the admin |
 
 The test environment is the one people want to skip, and the one that earns its place first. The agent's
 Snowflake tool reads as `TECHNIK_AGENT_RO` on `TECHNIK_AGENT_WH`. In development it was connected with the
-engineer's own Snowflake login, which can read every `TC_*` and `SAP_*` table. In *Technik Agents Test* the
+engineer's own Snowflake login, which can read every `TC_*` and `SAP_*` table. In *In Company Agents Test* the
 connection had to be made again, this time with the agent's role, and the first revision question failed:
 nobody had granted `TECHNIK_AGENT_RO` `SELECT` on `V_RELEASED_REVISIONS`, the view the tool queries, so the tool
 found nothing and the agent said it could not look the revision up.

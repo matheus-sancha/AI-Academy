@@ -57,7 +57,7 @@ Microsoft's **output contract** pattern for instructions is the runtime form of 
 detail level, tone, what to include and what to exclude. Every line of the contract is easier to write once
 the reader and a real example are in the brief, and impossible to write well before.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's inputs, as the brief records them:
 

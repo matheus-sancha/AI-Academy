@@ -1,6 +1,6 @@
 ## What this module is for
 
-PowerPoint is where Technik's documents get retold: an SOP turned into a briefing, a procedure turned
+PowerPoint is where In Company's documents get retold: an SOP turned into a briefing, a procedure turned
 into training, a quarter turned into a review. A deck is short, read fast and often presented by
 someone who didn't write it. That makes it the place where a small slip in wording reaches the most
 people.
@@ -37,13 +37,13 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 One document carries the module: `SOP70000101` *Quality Notification Handling*. In the first lesson an
 old training deck about it gives a confident, out-of-date answer. In the next three, the quality lead
 turns the SOP itself into a six-slide briefing for shift supervisors: built from the file, put on
-Technik's template, and edited down until its one key point stands out. That point is who decides what
+In Company's template, and edited down until its one key point stands out. That point is who decides what
 happens to a nonconforming part: the quality engineer assigned to the QN. Only the documents are used.
 No system data is involved.
 
@@ -78,7 +78,7 @@ first, and restore the source wording. Reread {{topic:pptmake}}.
 </details>
 
 <details>
-<summary>4. You built the deck from Technik's template. Text runs off the bottom of one slide, and another has an unrelated stock photo. Didn't the template take care of that?</summary>
+<summary>4. You built the deck from In Company's template. Text runs off the bottom of one slide, and another has an unrelated stock photo. Didn't the template take care of that?</summary>
 
 No. Copilot uses a template's sample slides, placeholders, theme colours and fonts, but Microsoft says
 it doesn't resize text that overflows, and its images are stock or generated, so they need checking.

@@ -82,7 +82,7 @@ it is published.
 Turning a tool off keeps it attached but out of the choice; removing it detaches it. Either beats
 leaving an unused tool in the list.
 
-## In practice at Technik
+## In practice at In Company
 
 The assistant's two performance tools are the pair most likely to blur. *Efficiency* is routing hours
 ÷ actual hours × 100, per operation. *Lead time* is calendar days from release to technical completion,

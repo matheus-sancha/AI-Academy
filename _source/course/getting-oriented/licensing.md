@@ -100,7 +100,7 @@ pay-as-you-go environments and Microsoft 365 Copilot users get 100 per minute an
 You will be building in a developer environment ({{topic:devenv}}) — the tightest tier by an order of
 magnitude, and the single most common reason a long evaluation run behaves strangely.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant covers seven capability areas, so an evaluation set that treats each one
 seriously — happy path, an edge case, a refusal — runs to roughly twenty-five cases

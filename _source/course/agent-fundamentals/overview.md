@@ -42,7 +42,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-The Technik Production Assistant stops being an idea and becomes an architecture.
+The In Company Production Assistant stops being an idea and becomes an architecture.
 
 {{topic:agent}} establishes why it has to be an agent at all: someone in production control asks about late
 Coating work orders, narrows to a plant, points at one and asks what is holding it up — a path nobody drew,
@@ -115,11 +115,11 @@ was actually chosen and why, which is a different question from whether the answ
 </details>
 
 <details>
-<summary>4. In the Technik design, releasing a document revision needs an approval but reading Snowflake data needs nothing at all. Why is that not inconsistent?</summary>
+<summary>4. In the In Company design, releasing a document revision needs an approval but reading Snowflake data needs nothing at all. Why is that not inconsistent?</summary>
 
 Because they are different problems. Reading is bounded by **privilege**: the assistant reads as
 `TECHNIK_AGENT_RO`, a read-only role, so there is nothing to approve because nothing can be changed. Asking
-a person to approve reads would be theatre — and it would be weak theatre, because the Technik data contains
+a person to approve reads would be theatre — and it would be weak theatre, because the In Company data contains
 notification descriptions that try to talk the agent into doing more than reading, and a privilege boundary
 holds against that where an approval does not.
 

@@ -79,9 +79,9 @@ The left column is everything that applies to every turn and has nowhere else to
 is the clearest case: it governs every answer that touches two documents, and no single tool or source
 could hold it.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant got its first instructions as a by-product of creating it
+The In Company Production Assistant got its first instructions as a by-product of creating it
 ({{topic:create}}): a polite, generic draft that answered anything. Three things were fixed before any
 knowledge was added — scope, grounding posture and tone. Since then, every addition has been forced by
 something going wrong:

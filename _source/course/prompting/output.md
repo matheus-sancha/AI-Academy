@@ -42,7 +42,7 @@ Three refinements make a shape do more than look tidy:
 A format the source can't fill invites invention: ask for a column the QN has no information for, and
 you're asking to have it filled.
 
-## In practice at Technik
+## In practice at In Company
 
 **One QN, fixed headings.** The summary of quality notification `300001234` goes to the same team leads every
 time, so give it the same headings every time:

@@ -66,7 +66,7 @@ auto-suspend is a trade of credits against warm reads. Snowflake recommends a lo
 still matches the gaps in the workload. It also advises running homogeneous queries on one warehouse, because mixed
 complexity makes the load hard to read. Table size matters more than row count, and filters and joins count too.
 
-## In practice at Technik
+## In practice at In Company
 
 *From [`seed/03_access.sql`, lines 5–7](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/seed/03_access.sql#L5-L7):*
 

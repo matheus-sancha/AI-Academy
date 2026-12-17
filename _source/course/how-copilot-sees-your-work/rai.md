@@ -33,7 +33,7 @@ on. "Copilot wrote it" explains how a mistake happened. It doesn't move the resp
 A reformatted table needs none of this. The principles earn their keep when an answer is about
 **people**, feeds a **decision**, or leaves your hands.
 
-## In practice at Technik
+## In practice at In Company
 
 ### A summary about people
 

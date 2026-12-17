@@ -77,7 +77,7 @@ own guidance is that rewriting history is time-intensive and often unnecessary o
 is revoked — and a secret pushed to a public repository should be assumed read the moment it
 landed.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone repository is public, which makes this concrete rather than theoretical: secret
 scanning runs on it automatically and at no cost, and user-level push protection is already standing
@@ -85,7 +85,7 @@ between an engineer and a key in a commit.
 
 What it must never hold is enforced by three lines of configuration rather than by care: the `.env`
 holding the Snowflake account and Foundry endpoint, and `keys/`, holding the service user's private
-key ({{topic:localenv}}). It can be public because Technik is fictional and every value is invented
+key ({{topic:localenv}}). It can be public because In Company is fictional and every value is invented
 — a policy worth copying, since a training repository with one real account identifier in its
 history is indistinguishable from a leak.
 

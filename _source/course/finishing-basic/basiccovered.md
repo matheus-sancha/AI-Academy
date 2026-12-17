@@ -47,9 +47,9 @@ automating work. Those need a builder's tools and a builder's responsibilities. 
 course carries on for engineers, and starts with a readiness check on everything above:
 {{module:what-you-already-know}}.
 
-## In practice at Technik
+## In practice at In Company
 
-Here's one week of work at Technik, with the habit that matters at each step:
+Here's one week of work at In Company, with the habit that matters at each step:
 
 - **Monday.** You turn *"summarise this QN"* into a prompt that names the audience and five headings,
   for quality notification `300001234`. *Leave it little to guess.*

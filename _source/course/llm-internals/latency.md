@@ -80,7 +80,7 @@ request by a header. Priority processing is a pay-per-token option with a latenc
 {{topic:deploytypes}} lays these types out. One word needs care: *batching* in the page's lever list means several
 requests in one call, while a Batch deployment is asynchronous, with a 24-hour target and no real-time promise.
 
-## In practice at Technik
+## In practice at In Company
 
 One question to the capstone can make up to six model calls ({{topic:loop}}), run in sequence, so their latencies
 add. Suppose, with assumed figures, that TTFT is 0.6 s and TBT is 20 ms. A first call

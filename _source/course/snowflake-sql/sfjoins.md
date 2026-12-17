@@ -62,7 +62,7 @@ Before writing a join, say how many rows on each side share the key:
 The first two are safe if you meant them. The third is almost never what anyone meant, because the two
 sides are related only through the work order they share.
 
-## In practice at Technik
+## In practice at In Company
 
 **Filtering by plant.** {{topic:sfselect}} counted 41 welding confirmations in September across both
 plants. `SAP_WO_OPERATIONS` has no plant column, so join to the work order:

@@ -4,7 +4,7 @@ Chunking decides what a retrieval system can return, because a chunk is the smal
 Azure Architecture Center's page defines it as breaking documents into chunks that each hold semantically relevant
 content, and calls it crucial. Its guidance is a menu, not a recipe: approaches from fixed-size splitting to prebuilt
 models, matched to how much structure a document has. It gives no chunk size and no overlap amount, and it says to
-experiment. This lesson uses the menu on Technik's controlled documents, where the structure is numbered sections
+experiment. This lesson uses the menu on In Company's controlled documents, where the structure is numbered sections
 and the risk is a number separated from the sentence that gives it meaning.
 
 ## Why it matters
@@ -64,9 +64,9 @@ there are no specific rules. {{topic:cortexsearch}} carries the one chunk-size r
 single product. For everything else you measure ({{topic:rageval}}).
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's controlled documents have **inferred structure**. They are written in Word from a template, and the
+In Company's controlled documents have **inferred structure**. They are written in Word from a template, and the
 released revision is published as a PDF with numbered sections. `SWI70000318` has section 4 for preparation and
 section 5 for inspection, and section 5.2 holds two tables: indications up to 0.8 mm on sealing surfaces and 1.5 mm on
 non-sealing ones. By the page's own table, the match for this structure is custom code.
@@ -79,7 +79,7 @@ looks. `DGL70000009` section 3 explains the 3.0 mm overlay thickness as 0.5 mm o
 1.5 mm of service, and it explains where `SWI70000318` section 5 sets it. A chunk that quotes the explanation without
 saying it came from a design guideline lets the agent present a rationale as a requirement.
 
-The economic question is how many chunkers to write. Technik has ten controlled document types. Suppose, as an
+The economic question is how many chunkers to write. In Company has ten controlled document types. Suppose, as an
 assumption, that the work instructions and procedures share the authoring template's headings, so one heading-based
 chunker serves them. Datasheets and document lists may be different shapes, and each would cost another chunker. The page's advice is
 to count: each implementation carries engineering and maintenance costs, so write the second only when the first

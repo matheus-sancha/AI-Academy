@@ -73,7 +73,7 @@ model. Blaming it before working through these is the surest way to lose an afte
 - **Right passage, wrong statement**: the model paraphrased where it should have quoted. An instruction
   problem, and the cheapest of the three to fix.
 
-## In practice at Technik
+## In practice at In Company
 
 An engineer asks for the minimum overlay thickness on an XT bore. Three sources can answer, and they are
 not equal:

@@ -45,7 +45,7 @@ an irrelevant passage can come from.
 
 ### On the GitHub Copilot harness
 
-The Technik Production Assistant is built on this harness. Microsoft says it supports "the same categories
+The In Company Production Assistant is built on this harness. Microsoft says it supports "the same categories
 of knowledge sources as the standard harness" with two differences: there is **no general-knowledge
 switch**, and a drag-and-drop file upload is always available. Sources are added from **Build →
 Knowledge**.
@@ -66,14 +66,14 @@ automatically" with no change to the agent.
 A knowledge source is something the *maker* provides, so every user gets the same grounding. A file a user
 drops into one conversation is an *attachment*, which is a different feature.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant has two knowledge sources, and both are SharePoint:
 
 | Content | Source | Why |
 |---|---|---|
 | Released controlled documents: `SOP70000101`, `SOP70000114`, `SWI70000318`, `SWI70000402`, `DGL70000009` | The **Controlled Documents** library, where released Teamcenter documents are published as PDFs | Per-user permissions, because not everyone may read every controlled document; and a new revision replaces the old one in place |
-| Internal standards: *Weld Overlay Acceptance Criteria*, *Plant Safety and PPE* | The Technik **Standards** site | Changes more often than a controlled document; maintained by its owners in SharePoint |
+| Internal standards: *Weld Overlay Acceptance Criteria*, *Plant Safety and PPE* | The In Company **Standards** site | Changes more often than a controlled document; maintained by its owners in SharePoint |
 
 What it does **not** have matters as much. Work order, notification and revision data stay in Snowflake
 and reach the assistant through tools ({{topic:tools}}), because the questions about them can be named in

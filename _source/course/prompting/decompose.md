@@ -40,7 +40,7 @@ This works in one conversation, because each step's result stays in front of the
 ({{topic:context}}). Keep the conversation on this one job. When you move on to something unrelated, start
 a new chat.
 
-## In practice at Technik
+## In practice at In Company
 
 You need two things about quality notification `300001234`: a summary for the morning meeting and a short
 message to the planner whose schedule the held unit affects.

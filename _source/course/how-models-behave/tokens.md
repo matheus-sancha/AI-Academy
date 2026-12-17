@@ -8,13 +8,13 @@ and expensive" from a mystery into arithmetic.
 
 ## Why it matters
 
-Everything you send and everything you get back is billed, timed and limited in tokens. When a
-Technik work instruction is 9,000 tokens and the model's usable window is 128,000, you know
+Everything you send and everything you get back is billed, timed and limited in tokens. When an
+In Company work instruction is 9,000 tokens and the model's usable window is 128,000, you know
 immediately that you can afford to include about a dozen of them, not a hundred. When an agent that
 answered in two seconds starts taking twelve, the first question is what grew — and the answer is
 almost always the number of tokens going in.
 
-Token counting is also the quiet reason RAG exists. If you could paste every Technik document into
+Token counting is also the quiet reason RAG exists. If you could paste every In Company document into
 every request, you would. You cannot, so you retrieve the relevant pieces instead
 ({{module:knowledge-and-rag}}).
 
@@ -26,7 +26,7 @@ tokens and rare ones are split into several. The practical consequences:
 - **Common English words are one token each.** "the", "welding", "inspection".
 - **Rarer words split.** "hydrostatic" may become two or three tokens.
 - **Identifiers split badly.** `P7000001042` is not a word the tokeniser has ever seen, so it is
-  chopped into several pieces — often one per digit group. Technik part, drawing and document
+  chopped into several pieces — often one per digit group. In Company part, drawing and document
   numbers are expensive per character, and models are correspondingly worse at manipulating them
   than at handling prose.
 - **Whitespace and punctuation count.** A token frequently includes its leading space.
@@ -49,13 +49,13 @@ These are estimates, not measurements. When a number matters — you are close t
 bill — count rather than guess. Both input and output are tokens, and output is usually billed at a
 higher rate, so "be concise" is not only a style preference.
 
-## In practice at Technik
+## In practice at In Company
 
 Take `SWI70000318` *Cladding Preparation and Inspection*: nine pages, with two tables of acceptance
 criteria and a list of part numbers. Estimated at 650 tokens a page that is about 5,900 tokens; the
 tables and the identifiers push it closer to 7,000.
 
-Now think about what the Technik Production Assistant actually sends for one question
+Now think about what the In Company Production Assistant actually sends for one question
 about cladding preparation:
 
 | Part of the request | Approximate tokens |

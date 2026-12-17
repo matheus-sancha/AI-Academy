@@ -88,10 +88,10 @@ confirms the pattern — agents "load only the context they need, when they need
 about what is always loaded, so the ~100-token figure above is the specification's, not Microsoft's.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The document-revision skill is the one that forces the decision. Drafting revision C of `SWI70000318`
-from `ECN70000042` needs Technik's SWI section conventions, the ten controlled-document type codes, a
+from `ECN70000042` needs In Company's SWI section conventions, the ten controlled-document type codes, a
 revision template, and a change summary computed from the ECN's affected items. Written as one file,
 that is 500 lines before the procedure starts.
 

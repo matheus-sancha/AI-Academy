@@ -76,7 +76,7 @@ of prior agent work." And they can be narrowed: gates can be scoped "to specific
 rather than full agent outputs so that the orchestration can proceed autonomously for low-risk
 actions" ({{topic:hitl}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's agent has no retry policy and does not need one, because its recovery is carried by its
 tool errors. When an operation has no linked items, the server does not say *not found*:
@@ -104,7 +104,7 @@ And an operation sequence that is wrong comes back with the sequences that exist
 on its next pass instead of trying `0020`, `0030`, `0040` in turn. This is planning improved entirely
 from the tool's side ({{topic:tooldesc}}).
 
-The deterministic half is just as deliberate. Technik's operations data has confirmations posted
+The deterministic half is just as deliberate. In Company's operations data has confirmations posted
 twice, and welding at Plant 1 reads 110.9% efficient until the stale postings are dropped. That rule
 is not something an agent should rediscover per run: it lives in `V_WORK_ORDER_OPERATIONS`, which the
 agent's role reads instead of the table ({{topic:qualify}}, {{topic:sfviews}}).

@@ -50,7 +50,7 @@ question you actually have: *"What did we decide about X, and who is doing Y?"*
 The **Speakers** view and the transcript's speaker names and timestamps are how you check a task.
 Find the moment the task was agreed. Read who said *"I'll do it"*, not just who raised it.
 
-## In practice at Technik
+## In practice at In Company
 
 A design review meeting walks through revision C of `SWI70000318`, *Cladding Preparation and
 Inspection*: the new ultrasonic check before cladding, and the tighter porosity limit. It's

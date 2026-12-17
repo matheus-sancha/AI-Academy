@@ -101,18 +101,18 @@ a premium licence to run apps and flows in it. Export any solution you need befo
 {{topic:pipelines}} records the admin deployment page's 30-day warning for unmanaged targets. The pages this
 lesson reads give no date for it.
 
-## In practice at Technik
+## In practice at In Company
 
 | Environment | Type | Managed | Reason |
 |---|---|---|---|
 | Each engineer's own | Developer | Yes | An unmanaged developer environment is suspended from 15 December 2026 |
-| *Technik Pipelines Host* | Production | Not required by the page | It runs pipelines and nothing else |
-| *Technik Agents Test* | Sandbox | Yes | A pipeline target |
-| *Technik Agents* | Production | Yes | A pipeline target |
+| *In Company Pipelines Host* | Production | Not required by the page | It runs pipelines and nothing else |
+| *In Company Agents Test* | Sandbox | Yes | A pipeline target |
+| *In Company Agents* | Production | Yes | A pipeline target |
 
 Read the licence question first. The Production Assistant's users reach it through Teams, and the Copilot Studio
 licence is an entitlement for managed environments. The page covers flows in the context of agents. A
-manufacturing engineer who also opens a canvas app in *Technik Agents* is a Power Apps user and needs a premium
+manufacturing engineer who also opens a canvas app in *In Company Agents* is a Power Apps user and needs a premium
 licence.
 
 The capstone has no Power Platform environment. Its server and agent are code on Container Apps and Foundry, so

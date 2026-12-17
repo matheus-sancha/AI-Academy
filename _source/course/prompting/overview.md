@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 One request runs through all six lessons: *"Summarise this QN"*, about quality notification `300001234`,

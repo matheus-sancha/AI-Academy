@@ -79,7 +79,7 @@ Whether a workflow can use the Approvals connector as an ordinary connector node
 Microsoft 365 connectors in general and does not mention approvals.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 `ECN70000042` is released, and revision C of `SWI70000318` is waiting on it. The Production Assistant's
 drafting skill stops at a draft *ready for the document owner to submit for review* ({{topic:triage}}). From

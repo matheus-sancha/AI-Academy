@@ -4,13 +4,13 @@ Cortex AI functions put a model call inside a SQL expression, so a `SELECT` over
 The task-specific ones return a label (`AI_CLASSIFY`), a boolean (`AI_FILTER`), fields (`AI_EXTRACT`), a score
 (`AI_SIMILARITY`) or a summary across rows (`AI_AGG`), and `AI_COMPLETE` covers the rest. Three properties set them apart.
 Each row is billed in tokens, on top of the warehouse. A row the model cannot process comes back `NULL` and the query
-carries on, so a half-empty result looks finished. And the model reads text people wrote, which at Technik includes
+carries on, so a half-empty result looks finished. And the model reads text people wrote, which at In Company includes
 notifications with instructions planted in them. They suit batch enrichment, not a question a person is waiting on.
 
 ## Why it matters
 
 {{topic:snowflakeknowledge}} and {{topic:cortexanalyst}} let a model write SQL over your data. This is the opposite
-direction: SQL you write calls a model on each row. Technik's quality notifications show the need. The table says whether a
+direction: SQL you write calls a model on each row. In Company's quality notifications show the need. The table says whether a
 notification is Open or Closed and names its defect type, but what was done about the defect sits in a sentence of the
 description: ground out and re-inspected, accepted by concession, unit held. A query cannot filter on a sentence, and nobody
 wants a person to read every one. A function can turn it into a label where the data already lives, under the role that
@@ -62,7 +62,7 @@ By default a function that cannot process its input returns `NULL`, and the fail
 `return_error_details` argument turns the result into an object with a `value` and an `error`. The `AI_CLASSIFY` page does
 not say whether a second run returns the same label, and `AI_COMPLETE`'s advises a temperature of 0 for consistency.
 
-## In practice at Technik
+## In practice at In Company
 
 **Reading what the table does not say.** The seed holds twelve notifications. Read by a person, six record a rework
 (`300001198`, `300001241`, `300001248`, `300001252`, `300001259`, `300001263`), `300001205` was accepted by concession,
@@ -115,7 +115,7 @@ Nobody ran these statements. The pages do not say what `AI_CLASSIFY` returns for
 reports no confidence, or how any function treats instructions inside its input. They do not say whether a scalar
 subquery is accepted as an argument, whether any function accepts a `VARIANT`, or whether `AI_SIMILARITY` embeds both
 texts again for every row of a join, which decides how fast cost grows. {{topic:sfcost}} covers the bill. The category
-labels are Technik's own choice.
+labels are In Company's own choice.
 <!-- /unknown -->
 
 ## Design guidance

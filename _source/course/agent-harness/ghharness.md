@@ -81,7 +81,7 @@ the blockers you select: failed GitHub Actions workflows, merge conflicts, or bo
 **automations**, a task defined once and run on a schedule or on repository events. Session logs show
 the work and the tools used, with the caveat that "Logs do not replace your own review and testing."
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone repository gives each surface a job that suits its review point.
 
@@ -103,7 +103,7 @@ second, human-reviewed pull request ({{topic:cicd}}).
 
 Rulesets are the last thing to check before delegating. A branch protection rule on `main` "can prevent
 Copilot from creating or updating pull requests", and a repository admin can configure a bypass for
-Copilot. Technik would deliberately not grant that bypass: the whole value of the cloud surface is that
+Copilot. In Company would deliberately not grant that bypass: the whole value of the cloud surface is that
 its output arrives as something a person merges ({{topic:git}}).
 
 ## Design guidance

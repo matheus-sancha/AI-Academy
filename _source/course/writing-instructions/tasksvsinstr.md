@@ -67,14 +67,14 @@ That works in both directions. A task with no test case is a promise nobody chec
 to no task is testing something the agent was never asked to do. And if your tasks are written as
 procedure, you cannot derive cases from them at all, which is usually how this mistake gets found.
 
-## In practice at Technik
+## In practice at In Company
 
-A first draft of the Technik Production Assistant's `<tasks>`, written in one sitting:
+A first draft of the In Company Production Assistant's `<tasks>`, written in one sitting:
 
 1. Help engineers with work orders.
 2. Look up the work order number in SAP, then report its status and current operation.
 3. When someone asks about a revision, check the part number format first.
-4. Draft QN write-ups in Technik's format.
+4. Draft QN write-ups in the In Company format.
 5. Always cite the document and revision.
 6. Be fast.
 
@@ -95,7 +95,7 @@ After the split:
 <tasks>
 - Given a work order number, report its status and current operation.
 - Given a part or drawing number, report the latest released revision and the ECN that released it.
-- Given a QN number, draft a write-up in Technik's QN format.
+- Given a QN number, draft a write-up in the In Company QN format.
 </tasks>
 
 <instructions>
@@ -108,7 +108,7 @@ When a question names an identifier:
 
 Each task now gives a happy-path case: *"What's the status of work order `100004521`?"*, expecting its
 status and its current operation; *"Latest released revision of `DU700001042`?"*, expecting the revision
-and the ECN behind it; *"Write up QN `300001211`"*, expecting Technik's format. The step about guessed
+and the ECN behind it; *"Write up QN `300001211`"*, expecting In Company's format. The step about guessed
 numbers gives a different kind of case — the one where the tool comes back empty.
 
 ## Design guidance

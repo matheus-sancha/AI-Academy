@@ -47,7 +47,7 @@ The error states what is wrong and what to do next, and forbids the tempting wro
 Everything about errors is undocumented here. The pages do not say what the agent receives when a flow fails or times out, whether **Respond to the agent** can run from a catch scope after a failure, what types an input or output may have, how many there can be, whose credentials the flow's connections use when an agent calls it, or how to test a flow as a tool. The design above is a position that follows from the one channel the pages do name.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 An inspector asks the assistant whether heat `0417731` is accepted. A flow, *Get certificate status*, reads the *Certificate register* ({{topic:docproc}}).
 

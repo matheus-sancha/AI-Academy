@@ -83,9 +83,9 @@ explains **layering**, the roadmap's other promise here: what a managed componen
 edits it downstream. The one case on the pages is the value, an unmanaged layer over a managed definition.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-The *Technik Production Assistant* solution from {{topic:solutions}} holds three variables.
+The *In Company Production Assistant* solution from {{topic:solutions}} holds three variables.
 
 | Variable | Type | Why it is a variable |
 |---|---|---|
@@ -93,16 +93,16 @@ The *Technik Production Assistant* solution from {{topic:solutions}} holds three
 | `tke_ApprovalsSite` | Data source | The SharePoint site the approval flow writes to |
 | `tke_ApprovalsList` | Data source | The list on that site |
 
-The first import into *Technik Agents Test* went wrong in a way no error reported. The engineer had
+The first import into *In Company Agents Test* went wrong in a way no error reported. The engineer had
 exported with the current values still in. The prompt prefilled both approval variables with a label
 reading *solution value*, nobody read the label, and test approvals landed in the development site's list.
 The fix was upstream: remove the two values before export, so the prompt is empty. The second problem was
 the test list itself, which someone had rebuilt by hand. Its internal names differed, and the flow failed
 until the site was duplicated and copied instead.
 
-Then the checklist. After every deployment to *Technik Agents*, the engineer works through five items.
+Then the checklist. After every deployment to *In Company Agents*, the engineer works through five items.
 
-| Item | At Technik |
+| Item | At In Company |
 |---|---|
 | Application Insights | Connect it, since {{topic:tracing}} depends on it |
 | Authentication | Set Microsoft Entra sign-in again |

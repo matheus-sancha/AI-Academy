@@ -48,7 +48,7 @@ Use the second and third. They turn Copilot into a way of finding a slide, and t
 it or doesn't. The same habit served you in Word
 ({{topic:wordask}}): ask for the quote, not the gist.
 
-## In practice at Technik
+## In practice at In Company
 
 A new supervisor is sent the quality team's training deck on handling quality notifications, 38 slides
 long, and wants one thing: who decides what happens to a nonconforming part.

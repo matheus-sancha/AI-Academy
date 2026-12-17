@@ -145,7 +145,7 @@ repository variable `EVALS_LIVE` is `true`, runs the same command against the Fo
 variables and its one secret are listed in the capstone's README, and the sign-in is covered with the release workflow
 in {{topic:cicd}}. A workflow only produces a result. Making it block a merge is a repository setting no file contains.
 
-## In practice at Technik
+## In practice at In Company
 
 You finish holding the report above, a baseline file you have read case by case, and a workflow that ran on your pull
 request. Then do the check that proves the gate is real. In your copy of `replay.jsonl`, change `rev-01` to an answer

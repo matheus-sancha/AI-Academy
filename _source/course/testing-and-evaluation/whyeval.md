@@ -84,7 +84,7 @@ The standard harness does not charge for this: its test panel and its evaluation
 Credits.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant has two near-twin tools, `Get operation efficiency` and
 `Get work order lead time`, separated by their descriptions ({{topic:tooldesc}}). A planner reports that

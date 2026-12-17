@@ -69,7 +69,7 @@ lesson.
 The pages never compare the routes, and neither company mentions the other's AI features. The two Microsoft pages do not
 mention Cortex or MCP, and no Microsoft client is named among the clients on the Snowflake page.
 
-## In practice at Technik
+## In practice at In Company
 
 Three questions from the Production Assistant's users go to three different routes.
 
@@ -92,7 +92,7 @@ caller decides before the question does. If callers have no Snowflake users, kno
 designed.
 
 <!-- unknown since=2026-11 -->
-Nobody ran any route against a Technik account. The pages do not say whether the GitHub Copilot harness offers Snowflake as
+Nobody ran any route against an In Company account. The pages do not say whether the GitHub Copilot harness offers Snowflake as
 knowledge, whether the generated SQL can be seen, what a knowledge query costs the Snowflake account, or how a Copilot
 Studio connection to a managed MCP server is set up. The last question includes the dynamic client registration that
 {{topic:mcpcs}} showed Snowflake does not support. The ordering of questions above is this course's position.

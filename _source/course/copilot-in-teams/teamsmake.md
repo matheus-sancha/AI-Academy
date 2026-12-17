@@ -50,7 +50,7 @@ A rewrite keeps your facts most of the time. The risk is in the words that carry
 against *will*, *about* against *by*, a condition against a statement. Read the new version against
 your own before you select **Replace**.
 
-## In practice at Technik
+## In practice at In Company
 
 Revision C of `SWI70000318`, *Cladding Preparation and Inspection*, is nearly ready, and
 `ECN70000042` is waiting on it. A quality engineer types a quick note to the manufacturing engineering

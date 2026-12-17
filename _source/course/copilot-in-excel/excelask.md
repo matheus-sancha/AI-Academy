@@ -48,7 +48,7 @@ naming them gives more accurate results. Start broad, then refine with follow-up
 | **Compare:** *"Average tensile strength by supplier"* | A summary or PivotTable | Filter one supplier and look at the status bar |
 | **Judge:** *"Are any of these unacceptable?"* | A verdict | Weakest. Ask it to list the rows, then decide against the requirement yourself |
 
-## In practice at Technik
+## In practice at In Company
 
 A sheet holds one row for each of ten supplier material certificates. The columns are *Certificate*,
 *Heat number*, *Grade*, *Yield strength (MPa)*, *Tensile strength (MPa)* and *Hardness (HBW)*. The

@@ -84,9 +84,9 @@ cannot. An agent with no brief, no instructions or no tests is not finished.
 
 The release's seventh file, `script-probe`, is a tenant diagnostic, not part of the route.
 
-## In practice at Technik
+## In practice at In Company
 
-What each owner produces for the Technik Production Assistant:
+What each owner produces for the In Company Production Assistant:
 
 - **The interview** fills the thirteen slots, including the refusal (dispositioning a nonconformance is not
   the assistant's decision) and the escalation to the document's owner. The brief keeps the supervisors' own

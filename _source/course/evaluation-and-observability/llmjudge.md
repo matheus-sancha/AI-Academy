@@ -73,12 +73,12 @@ in consumption-based billing." To turn them off, select metrics in the upper rig
 playground and unselect all evaluators.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 `abstain-01` asks what `SWI70000381` says about weld prep. There is no such document, since the number
 is a mishearing of `318`. Its `must_include` list accepts any of four phrasings of "not found" next to
 the number, so an answer that says "No document `SWI70000381` was found. It covers weld prep in
-section 4, where…" passes the check and fails a person. A rubric for it, weights being Technik's
+section 4, where…" passes the check and fails a person. A rubric for it, weights being In Company's
 choice:
 
 | Criterion | Weight | True when |

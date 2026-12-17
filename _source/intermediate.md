@@ -593,7 +593,7 @@ The most useful thing to know about the product, and the reason the route defers
 - doc | Test an agent (GitHub Copilot harness) | https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-test-bot
 
 # guided-build | The Guided Build
-One agent, built end to end against the Technik scenario. Three pages: what you need before you start, the route itself, and what to do when a stage stalls.
+One agent, built end to end against the In Company scenario. Three pages: what you need before you start, the route itself, and what to do when a stage stalls.
 
 ## whatyouneed | What You Need Before You Start
 An agent on the GitHub Copilot harness in your own developer environment, the six skills uploaded, and Copilot Credits you are allowed to spend — a twenty-five case evaluation run four times is a real cost. More importantly: a real task with a real reader. The build's first stage is a design interview, and it will not move past a slot you cannot answer, so an idea is not enough to start with.
@@ -607,7 +607,7 @@ The seven stages at a glance: what each one leaves you holding, and which module
 - doc | Release v0.3.2 — copilot-studio-skills | https://github.com/matheus-sancha/copilot-studio-skills/releases/tag/v0.3.2
 
 ## whenitstalls | When a Stage Stalls
-Three things go wrong and none of them is a mistake. A step names a connector your tenant does not have — run the Check line the plan carries, tell a missing connector from one a data policy blocks, and take a missing one back to the stage that wrote the plan. Your result does not match the example — expected, because your brief is not Technik's; judge it against the test that says the stage is finished, not against resemblance to this page. A click path has moved — find the panel by its name in the Build tab rather than following a stale route.
+Three things go wrong and none of them is a mistake. A step names a connector your tenant does not have — run the Check line the plan carries, tell a missing connector from one a data policy blocks, and take a missing one back to the stage that wrote the plan. Your result does not match the example — expected, because your brief is not In Company's; judge it against the test that says the stage is finished, not against resemblance to this page. A click path has moved — find the panel by its name in the Build tab rather than following a stale route.
 - doc | Connectors overview | https://learn.microsoft.com/en-us/connectors/overview
 - doc | Manage and delete skills in an agent | https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-manage
 - doc | Error codes reference for agents (GitHub Copilot harness) | https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/troubleshooting-error-codes

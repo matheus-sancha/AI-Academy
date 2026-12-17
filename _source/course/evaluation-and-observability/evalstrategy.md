@@ -85,7 +85,7 @@ elsewhere for setup, so this lesson does not teach it. {{topic:prodfeedback}} an
 carry what the course can source.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's set has eight cases. Sorted by the checklist's categories ({{topic:stageevals}}):
 

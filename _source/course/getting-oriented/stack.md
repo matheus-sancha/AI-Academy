@@ -29,7 +29,7 @@ than after.
 | **Microsoft Foundry** | Engineers writing code | Your own models, your own orchestration, your own hosting | Everything is yours, including compliance and operations |
 | **GitHub Copilot and VS Code** | Engineers | Your own tooling — and a second place the same Agent Skills run ({{topic:openformat}}) | Not where you publish an agent to colleagues |
 | **Power Platform** (Power Automate, Power Apps, Dataverse) | Makers | Deterministic automation and data underneath an agent | No judgement: it runs what you designed ({{module:automation-and-workflows}}) |
-| **Snowflake** | Data engineers | The governed data an agent queries — Technik's model lives here | Not a Microsoft product; reached through a connector |
+| **Snowflake** | Data engineers | The governed data an agent queries — In Company's model lives here | Not a Microsoft product; reached through a connector |
 <!-- /volatile -->
 
 ### The one distinction that explains the shape
@@ -80,7 +80,7 @@ configuration and instructions come across intact. That makes Agent Builder a sa
 something you suspect will outgrow it. Note the direction: the documented path runs upward. Nothing
 copies a Copilot Studio agent back down.
 
-## In practice at Technik
+## In practice at In Company
 
 Where does the Production Assistant belong? Take its requirements one at a time and let the hardest
 one decide.

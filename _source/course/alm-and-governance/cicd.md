@@ -122,7 +122,7 @@ The Azure step is written for a federated credential and has never signed in, si
 tested offline only ({{module:capstone-build}}).
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 | Change | Gate | Who decides |
 |---|---|---|

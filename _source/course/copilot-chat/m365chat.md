@@ -9,7 +9,7 @@ for questions that span more than one file, and check which of those an answer c
 Copilot in Word knows the document you have open. Chat is where you go when you don't know which
 document holds the answer, or when it's spread across several.
 
-It's also where the source matters most. The same question can come back grounded in Technik's own
+It's also where the source matters most. The same question can come back grounded in the In Company
 procedures, or as a fluent summary of what the internet says. Only one is about your company, and the
 citations tell you which you got.
 
@@ -59,7 +59,7 @@ Questions that aren't about one open file: *which document covers…?*, *what's 
 week?*, *what did I miss in…?*, or a draft from several sources. Everything in {{module:prompting}}
 applies unchanged.
 
-## In practice at Technik
+## In practice at In Company
 
 ### Which document covers weld prep inspection?
 
@@ -76,7 +76,7 @@ Now **check the citations**, the step that makes the answer usable. Open `SWI700
 released revision, and do sections 4 and 5 say what the answer claims? Open the Standards page: it says
 the work instruction governs where the two differ, so it's a summary. Use the work instruction.
 
-If the answer names no Technik document at all, it came from the web, however much it sounds like a
+If the answer names no In Company document at all, it came from the web, however much it sounds like a
 procedure. Attach `SWI70000318` and ask about the file.
 
 ### Pulling a job together
@@ -99,7 +99,7 @@ cites before acting on any of them.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| A polished answer that never mentions Technik's documents | It answered from the web | Attach the document, or ask again naming it |
+| A polished answer that never mentions In Company's documents | It answered from the web | Attach the document, or ask again naming it |
 | "I can't access your files" | Work grounding off, or a personal account | See *Is yours searching your work?* |
 | The answer cites a summary page, not the procedure | Both were found; the summary ranked well | Ask again naming the governing document |
 

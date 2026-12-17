@@ -75,7 +75,7 @@ searches with owner's rights, the same security model as other Snowflake objects
 The consequence is direct. A caller does not need `SELECT` on the source, since it is the service that reads it.
 Whatever the source query selects, any role with `USAGE` can retrieve.
 
-## In practice at Technik
+## In practice at In Company
 
 Quality notifications are data that already lives in Snowflake, and *has this porosity been seen before?* is a question a
 keyword search misses when the earlier QN says "gas pits" ({{topic:embeddings}}). The scenario's `300001234`,

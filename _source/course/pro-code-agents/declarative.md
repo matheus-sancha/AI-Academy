@@ -89,7 +89,7 @@ in a source", and large tool payloads can be truncated. The documented fix is on
 line: "design APIs to filter, aggregate, or return the relevant subset rather than sending all
 records into a conversation" ({{topic:toolshaping}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The standards agent from {{topic:lowvspro}} is the case where a declarative agent fits. A
 manufacturing engineer drafting revision C of `SWI70000318` in Word asks whether the tightened

@@ -73,9 +73,9 @@ the components panel are part of that configuration. Three consequences follow:
 Every Microsoft skills page also repeats that using, building, testing and evaluating agents on this harness may
 consume Copilot Credits, so a skill that fires on the wrong requests costs money as well as accuracy.
 
-## In practice at Technik
+## In practice at In Company
 
-At publish time the Technik Production Assistant has five tools and two skills:
+At publish time the In Company Production Assistant has five tools and two skills:
 
 | Skill | Way in | Source | Owner |
 |---|---|---|---|

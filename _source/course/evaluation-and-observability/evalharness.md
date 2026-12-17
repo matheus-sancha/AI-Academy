@@ -76,7 +76,7 @@ still 0.875 and an 0.8 gate stays green. A per-case baseline sees a case that pa
 Use the pass rate for the standard you hold the agent to, and the baseline for what moved. It
 automates the case-by-case read {{topic:runeval}} taught by eye.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone writes its own comparison because its set holds a case that fails on purpose.
 
@@ -92,7 +92,7 @@ def compare(found, baseline):
 report and blocks nothing. The runner exits 1 only when this function returns a case. It also writes
 the table to the run summary, which is the Action's job done by hand. Agent Framework supplies the
 runner and most of the graders ({{topic:mafeval}}). The dataset, the baseline and this comparison
-are Technik's.
+are In Company's.
 
 The release workflow then uses the Action the way the page's inputs invite: the version being
 replaced against the new one.

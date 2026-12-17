@@ -51,7 +51,7 @@ copies from a PDF as unchecked.
 Ask for a few documents per prompt, so a bad batch is small enough to see. Without the Work source,
 use Copilot Chat ({{topic:m365chat}}): one certificate at a time, each value quoted, and you type them in.
 
-## In practice at Technik
+## In practice at In Company
 
 You have ten supplier material certificates as PDFs, one per heat of bar for XT valve bodies.
 

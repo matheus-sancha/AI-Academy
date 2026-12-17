@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One agent, the Technik Production Assistant, on its way to its users.
+One agent, the In Company Production Assistant, on its way to its users.
 
 {{topic:envs}} lays out its three environments and finds, in test, that the agent's Snowflake role was missing a
 grant the engineer's own login had hidden. {{topic:solutions}} creates a publisher and a custom solution before

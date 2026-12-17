@@ -73,7 +73,7 @@ kind, and because the pages that explain them give no cost per conversation.
 ## Self-check
 
 <details>
-<summary>1. A solution imports cleanly into *Technik Agents*, but nobody can open the Production Assistant and its traces never reach Application Insights. What did the deployment leave behind, and where is the list?</summary>
+<summary>1. A solution imports cleanly into *In Company Agents*, but nobody can open the Production Assistant and its traces never reach Application Insights. What did the deployment leave behind, and where is the list?</summary>
 
 Parts of a Copilot Studio agent are not solution-aware: Application Insights settings, authentication,
 channels and sharing. Each needs a step by hand after the import, and the deployment's checklist is the other
@@ -85,7 +85,7 @@ The pipelines do not do these steps, and neither the pipelines nor the Git pages
 </details>
 
 <details>
-<summary>2. A deployment into *Technik Agents Test* is refused, and in January an engineer's developer environment has been deleted. Are those two problems or one?</summary>
+<summary>2. A deployment into *In Company Agents Test* is refused, and in January an engineer's developer environment has been deleted. Are those two problems or one?</summary>
 
 One cause, two routes. A pipeline's target environments must be managed and have a Dataverse database. Microsoft also
 deprecates unmanaged developer environments: creation ends on 15 November 2026, suspension starts on

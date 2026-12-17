@@ -26,7 +26,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 The lesson walks through one week of work: a QN summary, a question to Chat about weld prep inspection,
@@ -46,7 +46,7 @@ roadmap's link at the foot of the page.
 These cover the whole level. Each answer explains the reasoning, not just the verdict.
 
 <details>
-<summary>1. A month from now, Copilot gives you a fluent answer about a Technik procedure with no citation. What's the first thing you do?</summary>
+<summary>1. A month from now, Copilot gives you a fluent answer about an In Company procedure with no citation. What's the first thing you do?</summary>
 
 Treat it as a guess until you know where it came from. A fluent answer with nothing to open is either
 from the web, from the model's training, or from a search that found nothing useful. Ask again naming

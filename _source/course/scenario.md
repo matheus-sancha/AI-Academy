@@ -1,15 +1,18 @@
-# Reference scenario: Technik
+# Reference scenario: In Company
 
 > The single reference behind every worked example in all three levels. It is a set of **shapes** —
 > systems, identifiers, documents and data — not a story. No example depends on an earlier module.
 >
-> Technik is a **fictional company**. All projects, clients, fields, part/drawing/program numbers and
+> In Company is a **fictional company**. All projects, clients, fields, part/drawing/program numbers and
 > data values are invented, and any resemblance to real companies or projects is coincidental. Don't
 > add real client names, field names, drawings, procedures or data exports.
+>
+> Code names keep the scenario's earlier name: the `TECHNIK_*` Snowflake objects, the `technik-*`
+> packages and agents, and the `technik-capstone` repository all belong to In Company.
 
-## What Technik makes
+## What In Company makes
 
-Technik is a fictional manufacturer of engineered-to-order equipment. Two product types appear in the
+In Company is a fictional manufacturer of engineered-to-order equipment. Two product types appear in the
 data:
 
 - **Subsea tree (`XT`)** — a valve assembly that controls flow from a well.
@@ -25,7 +28,7 @@ operation.
 
 ## Systems
 
-Technik runs engineering in Teamcenter and manufacturing in SAP. Both are replicated nightly into
+In Company runs engineering in Teamcenter and manufacturing in SAP. Both are replicated nightly into
 **Snowflake**, which is where the agent reads them. Standards and supporting documents live in
 SharePoint.
 
@@ -69,7 +72,7 @@ sequence.
 
 ## The agent
 
-The **Technik Production Assistant** is an internal agent in Microsoft Teams, and the target of both
+The **In Company Production Assistant** is an internal agent in Microsoft Teams, and the target of both
 guided builds. It is built on Copilot Studio's **GitHub Copilot harness**, because the guided build
 packages a capability as a skill, so it has no topics. It covers seven capability areas:
 
@@ -92,17 +95,17 @@ What the Intermediate examples give the assistant:
 | Part | What it is |
 |---|---|
 | Users | Four groups, all internal, each asking as an individual in Teams: **production planners** (fluent in SAP codes), **quality engineers** (own QNs and their disposition), **manufacturing engineers** (drawings, programs, revisions), **supervisors** (need every code spelled out). Shared through one security group per user group |
-| Knowledge | Two SharePoint sources: the **Controlled Documents** library, where released Teamcenter documents are published as PDFs, and the Technik **Standards** site |
+| Knowledge | Two SharePoint sources: the **Controlled Documents** library, where released Teamcenter documents are published as PDFs, and the In Company **Standards** site |
 | Tools | `Get work order status`, `Find quality notifications`, `Get released revision`, `Get operation efficiency`, `Get work order lead time` — each a fixed query over Snowflake |
-| Skills | `qn-write-up`, which drafts a QN write-up in Technik's format; `agent-skills` adds `wo-delay-note`, a five-line delay note on one work order; Advanced's `authoring-skills` adds `document-revision`, which drafts a revision of a controlled document from an ECN |
-| Environments | Each engineer's own developer environment, then *Technik Agents Test* (a sandbox, where the four user groups test) and *Technik Agents* (production). Advanced's pipeline runs from a separate production environment, *Technik Pipelines Host*. The solution lives in the `technik-agents` repository |
+| Skills | `qn-write-up`, which drafts a QN write-up in the In Company format; `agent-skills` adds `wo-delay-note`, a five-line delay note on one work order; Advanced's `authoring-skills` adds `document-revision`, which drafts a revision of a controlled document from an ECN |
+| Environments | Each engineer's own developer environment, then *In Company Agents Test* (a sandbox, where the four user groups test) and *In Company Agents* (production). Advanced's pipeline runs from a separate production environment, *In Company Pipelines Host*. The solution lives in the `technik-agents` repository |
 | Will not | Disposition a nonconformance (the assigned quality engineer decides); write anything to SAP or Teamcenter. Its description in Teams tells users both |
 | Escalates to | The document's owner, from `TC_DOCUMENTS.OWNER` |
 
 One more agent appears: a small **FAT checklist helper** that tells a test lead which tests a unit still
 needs before its project's `FAT_DUE_DATE`. It exists to be the reader's *other* agent, built carelessly
 (`publishing-and-environments`, `next-steps`). Standard-harness designs such as a *Work order status*
-topic are illustrations of what Technik would build on that harness, not parts of either agent.
+topic are illustrations of what In Company would build on that harness, not parts of either agent.
 
 Two records the automation lessons share across levels. The ***Certificate register*** holds one row per
 supplier heat of material, with text columns `HeatNo` and `CertificateNo`, and a status of **Needs review**,
@@ -157,7 +160,7 @@ not yet written. Basic's rows describe what was written.
 | `writing-instructions` | The assistant's instructions; an XML-tagged QN summary prompt |
 | `knowledge-and-rag` | Grounding in SOPs and work instructions plus Snowflake work-order data |
 | `tools-connectors-mcp` | A connector tool over Teamcenter revision data in Snowflake; adding an existing MCP server |
-| `agent-skills` | A *QN write-up* skill that drafts QNs in Technik's format |
+| `agent-skills` | A *QN write-up* skill that drafts QNs in the In Company format |
 | `safety-and-moderation` | Moderation settings; prompt injection hidden in a QN description |
 | `designing-an-agent` | The thirteen slots, filled in for the Production Assistant |
 | `testing-and-evaluation` | An evaluation set across the seven capabilities |
@@ -172,17 +175,17 @@ not yet written. Basic's rows describe what was written.
 
 | Module | Worked examples |
 |---|---|
-| `what-you-can-already-do` | Eight Technik questions over autonomy, triage, success criteria, tool descriptions, connection identity, the sandbox, grading and views, each naming the Intermediate topic to reread |
+| `what-you-can-already-do` | Eight In Company questions over autonomy, triage, success criteria, tool descriptions, connection identity, the sandbox, grading and views, each naming the Intermediate topic to reread |
 | `developer-tooling` | The capstone repository as a VS Code workspace: a pinned Python, two dependency projects, a gitignored `.env`, one MCP server in `.vscode/mcp.json`, and the approvals its first agent-mode session needs |
 | `agent-harness` | The capstone's agent loop on *which drawing does work order `100004510` use, and is that revision still released?*, its permissions and tool errors, and the Production Assistant built twice |
 | `context-engineering` | The capstone's per-turn context: a six-layer instruction file, three tool definitions, no history, and QN `300001267`'s injected instruction met at three places |
 | `authoring-skills` | A `document-revision` skill package that drafts revision C of `SWI70000318` from `ECN70000042`: template, change-summary script, ECN cross-check, and its trigger table |
 | `building-mcp-servers` | The capstone's Teamcenter server, three tools over stdio and HTTP, graded against six attack classes; beside Snowflake's managed `PRODUCTION_MCP` and a Copilot Studio hand-over |
 | `advanced-tools-and-multi-agent` | A production/SAP and engineering/Teamcenter split that proves the wrong first move, because `100004510` on a superseded drawing needs both in one join; a REST tool, A2A and an Entra Agent ID |
-| `pro-code-agents` | Technik's assets sorted onto routes (a declarative standards agent, the capstone as a hosted agent, a custom engine for Teams); one `build_agent` with three callers; an ECN sweep as the only workflow |
+| `pro-code-agents` | In Company's assets sorted onto routes (a declarative standards agent, the capstone as a hosted agent, a custom engine for Teams); one `build_agent` with three callers; an ECN sweep as the only workflow |
 | `evaluation-and-observability` | The capstone's eight-case set, `rev-03` failing on purpose, a regression baseline, the `SWI70000381` abstain case, and the trace of a question about `100004510` |
 | `security-advanced` | Threat-modelling the capstone, which reads three views and a table and writes nothing; injected QNs `300001267` and `300001270`; one server behind two doors; Purview |
-| `alm-and-governance` | One pipeline from *Technik Pipelines Host* through *Technik Agents Test* to *Technik Agents*, two repositories, environment variables, managed environments, and CI/CD gates |
+| `alm-and-governance` | One pipeline from *In Company Pipelines Host* through *In Company Agents Test* to *In Company Agents*, two repositories, environment variables, managed environments, and CI/CD gates |
 | `capstone-build` | Seed, scaffold, MCP server over Teamcenter data, agent with a refusal guard, evals, ship: six stage pages at tag `v1.0.0` |
 | `llm-internals` *(reference)* | The capstone's `gpt-4.1-mini` deployment, up to six model calls per question, `get_revision_status` as a function definition, and the supplier certificate as the one place a schema is needed |
 | `advanced-rag` *(reference)* | `SWI70000318` chunked by section; `ECN70000042` as a hybrid query; Cortex Search over QNs; Cortex Analyst over welding efficiency; routing for the blocked `100004521`; an eval set |
@@ -192,7 +195,7 @@ not yet written. Basic's rows describe what was written.
 
 ## Data model (Snowflake)
 
-Technik's replicated data lives in `TECHNIK_DW.OPS`. It exists on paper: lessons quote rows from it,
+In Company's replicated data lives in `TECHNIK_DW.OPS`. It exists on paper: lessons quote rows from it,
 and the course provides no database to run against, with one exception. The Advanced capstone seeds
 all 13 tables into the reader's own Snowflake from `technik-capstone` (see *The capstone's seed*
 below). It is small — two plants, four projects and about three months of manufacturing history.
@@ -264,7 +267,7 @@ Two states that are not defects, and that many examples lean on:
   porosity limit (section 5). It is the change drafted in `automation-and-workflows` and
   `authoring-skills`.
 
-**Agent identity.** Technik's agents and MCP servers read Snowflake as `TECHNIK_AGENT_RO`, a read-only
+**Agent identity.** In Company's agents and MCP servers read Snowflake as `TECHNIK_AGENT_RO`, a read-only
 role, on warehouse `TECHNIK_AGENT_WH`. The Production Assistant connects through a service principal as
 the service user `TECHNIK_AGENT_SVC`, which holds that one role and nothing else. The role reads a view
 wherever a rule lives: `V_WORK_ORDER_OPERATIONS` (one row per operation, duplicates removed) and
@@ -303,10 +306,10 @@ can read. A Word copy someone saved shows only the revision letter printed in it
 | `SWI70000318` Cladding Preparation and Inspection. Section 4, preparation; section 5, inspection: finished overlay on XT valve body bores not less than 3.0 mm at every measurement point. Section 5.2, visual and dye-penetrant inspection of clad surfaces: indications up to 0.8 mm on sealing surfaces, 1.5 mm on non-sealing surfaces, in two tables. No appendix B. Revision B released, and past its review date; revision C is in draft (see below) | SWI | `how-copilot-works`, `how-copilot-sees-your-work`, `copilot-chat`, `copilot-in-word`, `copilot-in-outlook`, `copilot-in-teams`, `using-agents-others-built`, `knowledge-and-rag`, `automation-and-workflows`, `authoring-skills`, and most Intermediate modules |
 | `SWI70000402` Hydrostatic Test During Assembly & Testing. Gives the test's hold time | SWI | `how-copilot-sees-your-work`, `copilot-chat`, `knowledge-and-rag` citations, `advanced-rag` |
 | `GWI70000027` Controlled Document Authoring Template. Headings *Purpose, Scope, References, Safety, Procedure, Records, Revision history* | GWI | `copilot-in-word`, `agent-skills`, `authoring-skills` |
-| `TDS70000044`, a technical datasheet for a coating Technik no longer buys. Past its review date, and cited in the cladding supplier's purchase specification | TDS | `copilot-in-outlook`, `automation-and-workflows` |
+| `TDS70000044`, a technical datasheet for a coating In Company no longer buys. Past its review date, and cited in the cladding supplier's purchase specification | TDS | `copilot-in-outlook`, `automation-and-workflows` |
 | `DGL70000009` Cladding Design Guidelines. Section 3 explains the 3.0 mm: 0.5 mm dilution + 1.0 mm machining + 1.5 mm service. It explains, it does not set the requirement | DGL (Teamcenter) | Engineering questions, `knowledge-and-rag`, `advanced-rag` |
-| *Weld Overlay Acceptance Criteria*, on the Technik Standards site: a summary table, which says the work instruction governs where the two differ | SharePoint | `how-copilot-sees-your-work`, `copilot-chat`, `using-agents-others-built`, `knowledge-and-rag`, `testing-and-evaluation` |
-| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered like `MC-0413`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. Technik's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
+| *Weld Overlay Acceptance Criteria*, on the In Company Standards site: a summary table, which says the work instruction governs where the two differ | SharePoint | `how-copilot-sees-your-work`, `copilot-chat`, `using-agents-others-built`, `knowledge-and-rag`, `testing-and-evaluation` |
+| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered like `MC-0413`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. In Company's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
 | The customer specification for `PRJ-2031`, labelled *Confidential* | Customer document | `how-copilot-sees-your-work` |
 | Plant safety and PPE rules | Web page (SharePoint) | `copilot-chat`, `knowledge-and-rag` |
 | Quality notification text, as a user pastes it or the assistant returns it (see below) | QN | `prompting`, `using-agents-others-built`, `safety-and-moderation`, `snowflake-cortex` |
@@ -333,7 +336,7 @@ already in the queue stay on revision B. Lessons catch revision C at different p
 release, from early draft to ready for release. None has it released. **There is no `SWI70000381`.** A
 lesson uses that number as a mishearing of `318`, so it must not become a real document.
 
-**The documents past their review date.** Technik's document controller runs a reply-all thread of
+**The documents past their review date.** In Company's document controller runs a reply-all thread of
 twenty-three messages about `SOP70000114`, `SWI70000318` and `TDS70000044`. In message 4, purchasing
 says the datasheet is cited in the cladding supplier's purchase specification. In message 6, everyone
 agrees to re-review all three. Message 14 asks whether `SOP70000114` needs a full review or only a
@@ -346,7 +349,7 @@ planner, the NDT lead and the cladding supervisor.
 
 **Places.** The Controlled Documents library and the Standards site are indexed and open to everyone.
 The manufacturing engineering team's site isn't open to production. The plant's shared mailbox and the
-*Document Control* shared mailbox are shared mailboxes, so Copilot reaches neither. Technik's
+*Document Control* shared mailbox are shared mailboxes, so Copilot reaches neither. In Company's
 sensitivity labels include *General* (work instructions) and *Confidential* (customer documents).
 
 > Industry standards may be **referenced by title and number** only. Never copy their text into the

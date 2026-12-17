@@ -1,6 +1,6 @@
 ## What this module is for
 
-Excel is where Technik's lists live: readings, certificates, schedules, anything with one row per thing.
+Excel is where In Company's lists live: readings, certificates, schedules, anything with one row per thing.
 It's also where Copilot's answers are easiest to check, because the data is on the screen. Sort a
 column and you know whether Copilot found the right row.
 
@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 One set of documents carries the module: **ten supplier material certificates**, one per heat of bar for

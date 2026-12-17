@@ -65,7 +65,7 @@ way).
 
 **Basic is written for one reader**
 ([#64](https://github.com/matheus-sancha/AI-Academy/issues/64), revised by
-[#77](https://github.com/matheus-sancha/AI-Academy/issues/77)). At Technik every reader has Copilot in
+[#77](https://github.com/matheus-sancha/AI-Academy/issues/77)). At In Company every reader has Copilot in
 Word, Excel, PowerPoint and the Copilot app, and it answers from their work content. The add-on licence
 (Microsoft 365 Copilot Premium) adds only a choice of models beyond **Auto**. Basic teaches nothing that
 depends on the model, so the prose doesn't split readers: no licence paragraph in overviews, and no
@@ -78,7 +78,7 @@ account: work grounding is on by default in Chat for every employee, and the fea
 harder are all available too (meeting recap, mail Prioritize, Teams rewrite, and PowerPoint's
 Designer-gated features). So no lesson carries a `[!NOTE]`, and every UI claim in Basic is
 `verified tenant`. Lessons never state who holds which licence. This is a fact about the real readers, not about
-Technik, so it lives here and not in `scenario.md`.
+In Company, so it lives here and not in `scenario.md`.
 
 ## Pedagogy
 
@@ -92,7 +92,7 @@ Technik, so it lives here and not in `scenario.md`.
 | Self-checks | **Five questions per module**, in `overview.md`, answers hidden in `<details>` and explaining the reasoning rather than stating a verdict. A printed page shows the answers: **every `<details>` opens on `beforeprint`** and closes again on `afterprint`, so this covers more than self-checks. ([#81](https://github.com/matheus-sancha/AI-Academy/issues/81); built by [#86](https://github.com/matheus-sancha/AI-Academy/issues/86)) |
 | Assumed-knowledge overview | A **readiness gate**, not a lesson page: no outcomes, a short *how to use this page*, then **6–8** self-check questions whose answers each end by naming the lower-level topic to reread. The build appends the linked list of assumed topics, and the page opens the level's reading sequence. Applies to Intermediate and Advanced; Basic has no assumed module. ([#51](https://github.com/matheus-sancha/AI-Academy/issues/51)) |
 | Product name | **Microsoft Copilot** (following Microsoft's own docs), except where a licence name or a link label says otherwise. ([#21](https://github.com/matheus-sancha/AI-Academy/issues/21)) |
-| Languages | **English first. Basic is also translated into pt-BR; Intermediate and Advanced stay English-only.** The translation is goodwill, not need, since Technik's readers manage English. See *Translation* below. ([#80](https://github.com/matheus-sancha/AI-Academy/issues/80)) |
+| Languages | **English first. Basic is also translated into pt-BR; Intermediate and Advanced stay English-only.** The translation is goodwill, not need, since In Company's readers manage English. See *Translation* below. ([#80](https://github.com/matheus-sancha/AI-Academy/issues/80)) |
 
 ### The lesson skeleton
 
@@ -100,8 +100,8 @@ Both variants end in *Go deeper*, auto-filled from the roadmap's links.
 
 | Level | Skeleton |
 |---|---|
-| Intermediate, Advanced | TL;DR → Why it matters → How it works → In practice at Technik → **Design guidance** → Pitfalls (*symptom → cause → fix*) → Key terms |
-| Basic | TL;DR → Why it matters → How it works → In practice at Technik → **Using it well** → Pitfalls → Key terms |
+| Intermediate, Advanced | TL;DR → Why it matters → How it works → In practice at In Company → **Design guidance** → Pitfalls (*symptom → cause → fix*) → Key terms |
+| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → Pitfalls → Key terms |
 
 Basic renames the fifth slot because its reader designs nothing (settled here, raised by
 [#25](https://github.com/matheus-sancha/AI-Academy/issues/25)); the slot's job is unchanged and the
@@ -123,7 +123,7 @@ asymmetric** ([#12](https://github.com/matheus-sancha/AI-Academy/issues/12),
   the reader to it rather than re-narrating it, so it cannot drift. No new page type: the skeleton
   above carries all three, with the stage table in `theroute` doing the *what you should be holding
   when a stage ends* job the skeleton has no slot for.
-- **Advanced — `capstone-build`, six pages written in full** (scaffold → MCP server over Technik's
+- **Advanced — `capstone-build`, six pages written in full** (scaffold → MCP server over In Company's
   Teamcenter data → agent → evals → ship, with `buildsetup` first because a missing grant surfaces
   three stages later as an empty result set). There is no upstream route here, so there is nothing to
   drift from, and Advanced uses the stage-page treatment Intermediate rejected. **No new Agent Skills
@@ -225,7 +225,7 @@ JSON and Markdown excerpts. The conventions ([#90](https://github.com/matheus-sa
 **One scenario for all three levels, as a technical reference rather than a story**
 ([#11](https://github.com/matheus-sancha/AI-Academy/issues/11),
 [#18](https://github.com/matheus-sancha/AI-Academy/issues/18)). `_source/course/scenario.md` holds
-Technik's operation chain, systems, identifier formats, the 13-table model, five deliberate data
+In Company's operation chain, systems, identifier formats, the 13-table model, five deliberate data
 flaws, the Production Assistant's seven capabilities and the document set. Personas, the business
 narrative and the industry intro were **deleted** — no lesson may reintroduce a persona name.
 
@@ -364,7 +364,7 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 
 - **Repository:** source lives in the **public** GitHub repo `matheus-sancha/AI-Academy`: `_source/`,
   `_build/`, `docs/`. Built HTML and PDFs are **not** committed.
-- **Public-repo rule:** only the fictional company Technik (identifier formats and document codes
+- **Public-repo rule:** only the fictional company In Company (identifier formats and document codes
   follow the maintainer's conventions, but every value is invented) and placeholders
   (`<your-account>`). No real organization names, tenant or account identifiers, internal URLs or
   tenant screenshots, and never credentials or `.env` files.
@@ -386,7 +386,7 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 _source/
   basic.md  intermediate.md  advanced.md     roadmaps: ids, titles, flags, links, front matter
   course/
-    scenario.md                              Technik: systems, identifiers, data model, flaws
+    scenario.md                              In Company: systems, identifiers, data model, flaws
     how-copilot-works/
       overview.md                            outcomes, assumed knowledge, self-check
       llm.md  context.md  hallucination.md   lessons (file name = topic id)
@@ -521,7 +521,7 @@ clause, so the lesson follows the current page and the synthetic-data page besid
 1. ✅ `build.py`: Markdown library, lesson pages, inlined search, marker handling, macros, derived
    badges, `--strict`. Syntax documented in `_build/README.md`.
 2. ✅ `scenario.md` as a technical reference.
-3. ✅ **Pilot slice** (2026-09-14, reviewed and approved): lesson length, tone, depth, the Technik
+3. ✅ **Pilot slice** (2026-09-14, reviewed and approved): lesson length, tone, depth, the In Company
    examples and the self-checks all kept. See *Pilot outcomes*.
 4. ✅ **Three-level re-cut** (2026-09-27): `basic.md`, `intermediate.md`, `advanced.md` written and
    live, the pilot's two modules migrated and re-pitched, `--strict` passing.

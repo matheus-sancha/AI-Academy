@@ -10,7 +10,7 @@ get a model, how a workflow is shaped around agent nodes, what makes a flow usab
 production prompt must choose, what a document pipeline's limits are, how a failure is handled, and what to do when a wait
 outlives a run.
 
-Technik's supplier material certificate is the running example. Nothing in this module was run. Its sources are two curated
+In Company's supplier material certificate is the running example. Nothing in this module was run. Its sources are two curated
 pages per lesson, several of them short overviews or community articles, so every lesson marks what the pages do not say in
 a visible *Not yet verified* block.
 
@@ -120,6 +120,6 @@ pending steps time out. The status does not change, because the process lived in
 
 Split it. One flow creates the approval, writes its id to the list item and ends. A second starts when the approval
 completes and finds the item by that id. Reminders and escalation are a scheduled sweeper over the persisted record, with
-thresholds Technik chooses, and a restart is safe if it marks the old id superseded and the second flow ignores a stale one.
+thresholds In Company chooses, and a restart is safe if it marks the old id superseded and the second flow ignores a stale one.
 Neither page documents those parts, nor what a timed-out approval record looks like ({{topic:longrunning}}).
 </details>

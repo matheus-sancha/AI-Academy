@@ -69,7 +69,7 @@ Use a **CTE** when a step produces rows you will join, or when you want the step
 problem {{topic:sfjoins}} warns about. Avoid scalar subqueries over data you have not checked for
 duplicates.
 
-## In practice at Technik
+## In practice at In Company
 
 **Which work orders are still running on a revision that a released ECN has replaced?** The scenario
 contains two: `100004510` and `100004513`. Finding them means joining SAP operations to Teamcenter change
@@ -111,7 +111,7 @@ why.
 `DISTINCT` is there for a reason the scenario documents: `SAP_WO_OPERATIONS` has one row per
 confirmation, so an operation can appear twice. {{topic:sfwindow}} removes those properly.
 
-**Which work orders on `PRJ-2031` are blocked?** Technik has no blocked flag. A work order is blocked when
+**Which work orders on `PRJ-2031` are blocked?** In Company has no blocked flag. A work order is blocked when
 its current operation is `INPROC` and an open notification names that work order. *Whether one exists* is
 exactly what `EXISTS` asks:
 

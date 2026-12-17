@@ -16,7 +16,7 @@ sloppy signature is not a style problem; it is a published contract that the mod
 and act on wrongly.
 
 The second reason is the shape of the mistake people make. The tutorial's tools catch every exception
-and return a sentence. That works for a weather demo and fails for Technik, where "Unable to fetch
+and return a sentence. That works for a weather demo and fails for In Company, where "Unable to fetch
 alerts" is indistinguishable from "there are none" — and a model that cannot tell those apart will
 confidently report an empty result as a fact ({{topic:hallucination}}).
 
@@ -79,9 +79,9 @@ protocol failing. It also says nothing about how narrow a tool should be or how 
 exercise, not as something the documentation has settled.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-The Teamcenter server takes the typing further than the tutorial does, and the reason is Technik's
+The Teamcenter server takes the typing further than the tutorial does, and the reason is In Company's
 identifier formats. Every Teamcenter number is eleven characters with a fixed shape, so that shape
 belongs in the schema rather than in a sentence asking for it:
 

@@ -2,7 +2,7 @@
 
 Retrieval-augmented generation (RAG) is two steps. **Retrieve**: find the passages of your content most
 likely to answer the question. **Generate**: put those passages into the request and have the model answer
-from them. That is how an agent answers from Technik's documents without the model ever being trained on
+from them. That is how an agent answers from In Company's documents without the model ever being trained on
 them, and it is what happens behind every knowledge source in Copilot Studio. RAG makes a right answer far
 more likely. It does not guarantee one: whatever was retrieved, and whatever wasn't, shapes the answer.
 
@@ -71,9 +71,9 @@ only the retrieve step has become smarter.
 - **It does not make bad content good.** A procedure with no headings and vague titles retrieves badly and
   answers badly.
 
-## In practice at Technik
+## In practice at In Company
 
-A quality engineer asks the Technik Production Assistant:
+A quality engineer asks the In Company Production Assistant:
 
 > *"What is the minimum overlay thickness on an XT valve body bore, and why that figure?"*
 

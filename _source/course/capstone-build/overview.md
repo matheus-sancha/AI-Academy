@@ -1,6 +1,6 @@
 ## What this module is for
 
-Every earlier module taught a piece. This one is the whole thing, built by you: an MCP server over Technik's
+Every earlier module taught a piece. This one is the whole thing, built by you: an MCP server over In Company's
 Teamcenter data in Snowflake, an agent that answers from it and refuses what it cannot, an evaluation that gates both,
 and a deployment with an identity of its own and a trace to read. It is the Production Assistant from Intermediate,
 rebuilt as code. There is no route elsewhere to follow, so each page is written in full: what you need, what to do,

@@ -74,9 +74,9 @@ a skill, and skills are a GitHub Copilot harness feature ({{topic:whatyouneed}})
 None is fatal — but each workaround is a design you will live with, so choose the capability you would
 rather rebuild by hand.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is built on the **GitHub Copilot harness**. The reasoning, recorded in its
+The In Company Production Assistant is built on the **GitHub Copilot harness**. The reasoning, recorded in its
 brief:
 
 > Built on the GitHub Copilot harness because the QN write-up has to ship as a skill, and because answering
@@ -96,7 +96,7 @@ Working through the questions above:
 
 So: the GitHub Copilot harness, knowingly, with one thing given up and a plan for it.
 
-By {{module:advanced-tools-and-multi-agent}} Technik runs a mixed estate — the assistant split into a
+By {{module:advanced-tools-and-multi-agent}} In Company runs a mixed estate — the assistant split into a
 production agent and an engineering agent with handoff. That is a normal end state, not a mistake, and it
 starts with this decision being made on purpose.
 

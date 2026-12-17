@@ -30,7 +30,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 The worked example is one question: *which document covers weld preparation and inspection for
@@ -52,7 +52,7 @@ Word. Reread {{topic:m365chat}}.
 </details>
 
 <details>
-<summary>2. Chat gives you a clear, well-structured answer about weld preparation that never mentions a Technik document. What are the two likely explanations, and how do you tell them apart?</summary>
+<summary>2. Chat gives you a clear, well-structured answer about weld preparation that never mentions an In Company document. What are the two likely explanations, and how do you tell them apart?</summary>
 
 Either it didn't search your work content at all and answered from the web (work grounding is off, or
 you're signed in with a personal account), or it searched and found nothing useful. The PRJ-2031 test

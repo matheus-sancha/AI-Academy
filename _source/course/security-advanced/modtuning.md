@@ -10,7 +10,7 @@ answer is modest: reinforce guidelines with users, then optionally adjust the th
 
 ## Why it matters
 
-A moderation setting made once, at the default, is a decision nobody made. Technik's records are
+A moderation setting made once, at the default, is a decision nobody made. In Company's records are
 full of words that sit near a classifier's edge: a seal that "blew out", a technician "struck" by a
 fitting, a test that "failed catastrophically". The same level that is right for a chat answer can be
 wrong for a prompt that summarises an incident note. A record of why each setting is what it is
@@ -80,11 +80,11 @@ The generative answers FAQ says the system "doesn't perform an accuracy check" a
 "aren't foolproof". Tuning moves a threshold. It does not turn a filter into a fact-checker, and it
 does not replace the controls in {{topic:threats}}.
 
-## In practice at Technik
+## In practice at In Company
 
 Suppose a quality lead wants a prompt that turns a hydrostatic test incident note into the first
 draft of a QN write-up. A typical note reads: *Seal on test fixture failed at hold, fitting struck
-the operator's glove, no injury, area isolated.* Technik runs three surfaces, and the decision
+the operator's glove, no injury, area isolated.* In Company runs three surfaces, and the decision
 record states each one.
 
 | Surface | Setting | Reason and evidence | Re-test when |

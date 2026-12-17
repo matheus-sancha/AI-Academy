@@ -16,11 +16,11 @@ Neither page describes the procedure: collecting teacher answers, how many to ke
 
 A distilled model is still a fine-tuned model, with its training and hosting costs, its base's retirement clock ({{topic:modellifecycle}}) and the baseline test ({{topic:decide}}). Distillation changes only who wrote the answers.
 
-## In practice at Technik
+## In practice at In Company
 
-The classifier from {{topic:decide}} failed on volume: about 40 quality notifications a week, too few for a shorter prompt to repay hosting. Distillation replaces the labeller and not the volume, and Technik already has about 520 closed notifications labelled by engineers, so a teacher adds nothing those labels lack. The answer stays *not yet*. The figures are invented.
+The classifier from {{topic:decide}} failed on volume: about 40 quality notifications a week, too few for a shorter prompt to repay hosting. Distillation replaces the labeller and not the volume, and In Company already has about 520 closed notifications labelled by engineers, so a teacher adds nothing those labels lack. The answer stays *not yet*. The figures are invented.
 
-It would be worth pricing with plentiful inputs and scarce labels. Suppose Technik wanted a defect type on every operator note from both plants, thousands a month and none labelled. A large model could label them, engineers could relabel a 100-note sample, and a `gpt-4.1-mini` student could carry the volume. The score that counts is then the student's agreement with the engineers' sample. Agreement with the teacher says only that it copied it.
+It would be worth pricing with plentiful inputs and scarce labels. Suppose In Company wanted a defect type on every operator note from both plants, thousands a month and none labelled. A large model could label them, engineers could relabel a 100-note sample, and a `gpt-4.1-mini` student could carry the volume. The score that counts is then the student's agreement with the engineers' sample. Agreement with the teacher says only that it copied it.
 
 ## Key terms
 

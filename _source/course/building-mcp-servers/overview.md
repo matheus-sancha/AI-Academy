@@ -116,16 +116,16 @@ gives you a server that works perfectly and that nobody can use ({{topic:mcpcs}}
 </details>
 
 <details>
-<summary>3. Technik's data is already in Snowflake. Why write an MCP server at all, rather than declaring a Snowflake-managed one?</summary>
+<summary>3. In Company's data is already in Snowflake. Why write an MCP server at all, rather than declaring a Snowflake-managed one?</summary>
 
 Because the two answer *who is asking* differently, and that is a governance decision rather than a
 preference. A managed server authenticates over OAuth and "the OAuth session uses the connecting
-user's `DEFAULT_ROLE` as the primary role" — so tools run as each engineer. Technik's own server runs
+user's `DEFAULT_ROLE` as the primary role" — so tools run as each engineer. In Company's own server runs
 as one service user holding one read-only role, which a browser OAuth flow cannot represent at all.
 Exposing `SYSTEM_EXECUTE_SQL` would also hand the model arbitrary SQL under that role, where three
 narrow tools hand it three statements it cannot rewrite.
 
-But the honest answer is *both*. A managed server does the half Technik's cannot: Cortex Search over
+But the honest answer is *both*. A managed server does the half In Company's cannot: Cortex Search over
 the controlled documents and Cortex Analyst over the semantic model. Two servers, two roles, two
 audiences ({{topic:sfmcp}}, {{topic:connauth}}).
 </details>

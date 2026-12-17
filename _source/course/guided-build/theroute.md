@@ -89,7 +89,7 @@ Your files tell you where you are. The latest one you hold names the last stage 
 In a new conversation, re-upload `agent-brief.md` and name the stages you finished. With no brief, start at
 stage 1.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant build, as the files arrive:
 

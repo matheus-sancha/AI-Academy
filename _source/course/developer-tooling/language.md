@@ -107,9 +107,9 @@ If your organisation is a .NET shop, the C# path exists and the C# guide in *Go 
 reference for the language itself. What you lose by taking it is this course's worked examples;
 what you keep is your team's existing review capacity, which may well be the better trade.
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's capstone is Python end to end, and the most instructive thing about it is not the code
+In Company's capstone is Python end to end, and the most instructive thing about it is not the code
 but a dependency constraint ({{topic:localenv}}): Agent Framework requires an MCP SDK older than the
 one the server uses, so the repository holds **two** projects — the server on the current MCP SDK,
 the agent on the older one. They talk over the protocol, so the mismatch is invisible at runtime.

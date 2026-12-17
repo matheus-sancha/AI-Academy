@@ -38,9 +38,9 @@ It also states what it will not accept, including instructions designed to "bypa
 exploit vulnerabilities, or weaken system security".
 <!-- /volatile -->
 
-## At Technik
+## At In Company
 
-Six rules, and none of them needs a tool Technik does not have. Skills live in `.github/skills/` with
+Six rules, and none of them needs a tool In Company does not have. Skills live in `.github/skills/` with
 a `CODEOWNERS` entry per skill, so a change has a reviewer by default. Anything bundling a script goes
 to a code review, not a documentation review ({{topic:bundling}}). `skills-ref validate` runs in CI
 ({{topic:skilltest}}). Third-party skills are previewed before install and pinned to a tag or SHA.

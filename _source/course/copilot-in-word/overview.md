@@ -1,6 +1,6 @@
 ## What this module is for
 
-Word is where Technik's long documents live: work instructions, SOPs, reports, the notes people write
+Word is where In Company's long documents live: work instructions, SOPs, reports, the notes people write
 about them. It's also where Copilot's summarising is worth the most, because the cost of reading twenty
 pages to find one step is real.
 
@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 Two documents carry the module. Work instruction `SWI70000318`, *Cladding Preparation and Inspection*,
@@ -68,7 +68,7 @@ Reread {{topic:wordask}}.
 <details>
 <summary>3. A colleague drafted a note for new operators with "write a note about cladding inspection", and it gives a minimum thickness of 2.5 mm. What went wrong, and what's the better prompt?</summary>
 
-Nothing grounded the draft, so the model wrote a likely number rather than Technik's. Draft from the
+Nothing grounded the draft, so the model wrote a likely number rather than In Company's. Draft from the
 source instead: reference `SWI70000318` with **/**, name the sections, and say *keep every number as
 written and add no requirements*. Then check each number against the document anyway. Reworking text
 you supplied is stronger still, because the content is already yours. Reread {{topic:wordmake}}.

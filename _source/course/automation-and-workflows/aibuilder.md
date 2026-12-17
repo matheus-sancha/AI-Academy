@@ -66,11 +66,11 @@ Two licensing side-effects are documented too. An AI Builder action in a Power A
 the flow premium. In a Power Apps app it makes the app premium, and so does a flow with an AI Builder action
 called from the app.
 
-## In practice at Technik
+## In practice at In Company
 
 Supplier material certificates arrive as PDFs, one per heat of material, in each supplier's own layout.
 Quality checks a few values against the order, such as material grade, heat number and a handful of
-mechanical properties. The ten sample certificates Technik keeps show the problem: the fields are the same
+mechanical properties. The ten sample certificates In Company keeps show the problem: the fields are the same
 and their positions are not.
 
 That places the model on the shelf:
@@ -91,7 +91,7 @@ pages each, processed in an agent flow:
 | Plus | The flow's own actions ({{topic:agentflows}}) and any test runs, which are charged |
 
 Built as a Power Automate cloud flow instead, the same work would draw on AI Builder credits while
-Technik has any allocated, and on Copilot Credits after that. After 1 November 2026 only add-on credits
+In Company has any allocated, and on Copilot Credits after that. After 1 November 2026 only add-on credits
 remain, so the two paths cost the same currency sooner than most plans assume.
 
 <!-- unknown since=2026-10 -->

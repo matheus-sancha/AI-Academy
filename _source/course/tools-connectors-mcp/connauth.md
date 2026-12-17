@@ -70,9 +70,9 @@ Entra ID sign-in, or, on the standard harness only, manual. An internal agent ov
 view. The two settings only make sense together, and {{module:safety-and-moderation}} covers the
 agent-side half.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant reads Snowflake with a **service account** pattern:
+The In Company Production Assistant reads Snowflake with a **service account** pattern:
 `TECHNIK_AGENT_RO`, read-only, on one schema.
 
 Why not end-user authentication, when Snowflake has perfectly good role-based access control? Three
@@ -80,7 +80,7 @@ reasons, and the third is the real one:
 
 1. Every user would need their own Snowflake credentials and their own connection in Copilot Studio,
    which is a lot of friction for a read-only lookup.
-2. The manufacturing data everyone at Technik may read is the same data. There is no per-user slice
+2. The manufacturing data everyone at In Company may read is the same data. There is no per-user slice
    to respect.
 3. **The agent must not be able to write, whoever is asking.** A read-only identity is the one
    guarantee that survives a prompt injection. If the agent held an engineer's credentials, and that engineer
@@ -90,7 +90,7 @@ reasons, and the third is the real one:
 That third point is worth sitting with, because it inverts the usual intuition. End-user
 authentication is *more* faithful to who is asking and *less* safe when the agent's inputs are
 untrusted — and a quality notification description is about as untrusted as an input gets. The
-Technik data contains notifications that attempt exactly this attack; you will meet them in {{module:safety-and-moderation}}.
+In Company data contains notifications that attempt exactly this attack; you will meet them in {{module:safety-and-moderation}}.
 
 The document side of the assistant is the opposite case. SharePoint knowledge ({{module:knowledge-and-rag}}) runs with each
 user's own permissions, because there the per-user slice is real: not everyone may read every

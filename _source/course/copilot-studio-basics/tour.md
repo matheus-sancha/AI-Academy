@@ -67,9 +67,9 @@ Two harnesses, two names for the same idea, is a pattern you will meet repeatedl
 | Start again from a clean state | **New chat** | **Reset** |
 | Designed conversation paths | Do not exist | **Topics** |
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness ({{topic:chooseharness}}), so the course
+The In Company Production Assistant is on the GitHub Copilot harness ({{topic:chooseharness}}), so the course
 describes its screens that way. A typical session of work on it touches three tabs, in this order:
 
 1. **Build** — the QN handling instructions say to quote a QN's `DEFECT_TYPE` in the answer. You tighten

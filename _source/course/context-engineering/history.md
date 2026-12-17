@@ -96,7 +96,7 @@ keeps, whether compaction runs when nothing is configured, and whether that toke
 the runtime protects you; check what your configuration produced.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's history budget is zero, by decision rather than omission:
 

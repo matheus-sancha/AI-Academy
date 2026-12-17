@@ -9,7 +9,7 @@ front of the model and ask it to answer only from that, with citations.
 
 An assistant that is right 95% of the time and visibly unsure the other 5% is useful. One that is right
 95% of the time and *equally confident* the other 5% is dangerous, because nothing in the answer tells
-the two apart. Fluency is not a sign of accuracy. At Technik, an invented acceptance criterion gets a
+the two apart. Fluency is not a sign of accuracy. At In Company, an invented acceptance criterion gets a
 weld signed off that should have been rejected, and "Copilot said so" is no defence.
 
 ## How it works
@@ -41,7 +41,7 @@ Grounding works because it changes what is likely: with the real text in front o
 more likely to reproduce it than invent. It is no guarantee. Citations let you check in seconds, and a
 missing one is itself a warning.
 
-## In practice at Technik
+## In practice at In Company
 
 ### Auditing an answer claim by claim
 
@@ -73,12 +73,12 @@ The answer you wanted:
 > cover page.*
 
 > [!IMPORTANT]
-> The most valuable sentence is the warning nobody asked for. Some Technik documents are past their
+> The most valuable sentence is the warning nobody asked for. Some In Company documents are past their
 > review date; an answer that misses that gives a true answer to the wrong question.
 
 ## Using it well
 
-- **Give it the source** for anything specific to Technik: document numbers, procedures, limits, dates.
+- **Give it the source** for anything specific to In Company: document numbers, procedures, limits, dates.
 - **Ask it to answer only from that source**, and to say so when the source doesn't cover the question.
   "I couldn't find that" is a good answer.
 - **Ask for citations, and follow them** for anything you will act on.
@@ -89,7 +89,7 @@ The answer you wanted:
 | Symptom | Cause | Fix |
 |---|---|---|
 | A confident answer about a document Copilot never saw | Filling a gap | Give it the document |
-| Plausible but wrong technical criteria | Blending general knowledge | Point it at Technik's own standard; ask for citations |
+| Plausible but wrong technical criteria | Blending general knowledge | Point it at In Company's own standard; ask for citations |
 | Right document, wrong value | Misreading, often between similar values | Ask it to quote the passage, then check it |
 | It never says "I don't know" | It is built to answer | Ask it to say when the source doesn't cover the question |
 

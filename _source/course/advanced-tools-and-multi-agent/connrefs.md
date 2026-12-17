@@ -91,22 +91,22 @@ connection references on custom connectors" and need the connection removed and 
 import. A custom connector you build therefore carries an ALM cost that a prebuilt one does not
 ({{topic:solutionsdeep}}, {{topic:pipelines}}).
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's Production Assistant reads Snowflake through the connector in {{topic:sfconnector}}, and
+In Company's Production Assistant reads Snowflake through the connector in {{topic:sfconnector}}, and
 the scenario fixes the identity: one read-only role, `TECHNIK_AGENT_RO`, held by the service user
 `TECHNIK_AGENT_SVC`. Three environments mean three sets of credentials,
-and exactly one solution component should know that: a `Technik Snowflake (Agent)` connection
+and exactly one solution component should know that: a `In Company Snowflake (Agent)` connection
 reference, bound per environment at import.
 
 The credential itself belongs in Key Vault, with a different secret per environment — and a separate
 vault for production, so that reading the test secret is not an accident away from reading the live
-one. Technik's engineers never own that connection: it is created by the service principal and shared
+one. In Company's engineers never own that connection: it is created by the service principal and shared
 to whoever activates, which is the one combination the page supports.
 
 Two consequences follow. {{topic:testidentity}}'s question gains a new answer — the test runs as
 `TECHNIK_AGENT_SVC` in *that* environment, so a pass in dev proves nothing about production's grants.
-And the `Technik Teamcenter Live` connector from {{topic:customconn}} inherits the rules above: ship
+And the `In Company Teamcenter Live` connector from {{topic:customconn}} inherits the rules above: ship
 it in its own solution, ahead of everything that references it.
 
 ## Design guidance

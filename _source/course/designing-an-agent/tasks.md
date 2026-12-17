@@ -59,7 +59,7 @@ what does not. A well-formed task hands you all three:
 
 A task that cannot be turned into a case this way is not finished. Fix the task, not the case.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's capability areas from the scenario are areas, not tasks. *Work order information*
 names a subject. The tasks slot turned each area into one or more jobs:

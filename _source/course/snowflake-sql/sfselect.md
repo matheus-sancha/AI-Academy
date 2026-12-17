@@ -68,7 +68,7 @@ Then compare it with something you know: the planners' count, last month's, the 
 the project. A count of zero is a filter problem until proven otherwise. A count far above what you expected
 is the sign of a duplicating join ({{topic:sfjoins}}) or a table whose grain you have misread.
 
-## In practice at Technik
+## In practice at In Company
 
 The welding-efficiency question starts here: *which welding operations were confirmed in September?*
 

@@ -68,9 +68,9 @@ documented.
 - **A data policy can take the choice away.** If your administrator blocks *Chat without Microsoft Entra ID
   authentication in Copilot Studio*, **No authentication** is not offered ({{topic:dlp}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is an internal agent in Teams on the GitHub Copilot harness. The choice
+The In Company Production Assistant is an internal agent in Teams on the GitHub Copilot harness. The choice
 almost makes itself: **Authenticate with Microsoft**, the only option Teams supports, and one the harness
 offers.
 
@@ -81,16 +81,16 @@ What matters is how it combines with the identities inside the agent:
 | SharePoint knowledge (two sources) | The asking user | The user to run as. Without sign-in, these sources have no one |
 | Snowflake tools | `TECHNIK_AGENT_RO`, the same for everyone | The only control over who reaches that view |
 
-The second row is why authentication is not optional here. `TECHNIK_AGENT_RO` sees all of Technik's work-order,
+The second row is why authentication is not optional here. `TECHNIK_AGENT_RO` sees all of In Company's work-order,
 QN and revision data, deliberately, because there is no per-user slice to respect ({{topic:connauth}}). That
-decision is safe only because the door is shut: people must sign in with a Technik account, and the assistant
+decision is safe only because the door is shut: people must sign in with an In Company account, and the assistant
 is shared with four security groups, one per user group in its brief, not the whole tenant.
 
 Now the cell to avoid. Put the same agent on **No authentication** and nothing in it errors. The SharePoint
 sources return nothing, because there is no user. The Snowflake tools carry on as `TECHNIK_AGENT_RO` for anyone
 with the link. That is the quiet failure from {{topic:connauth}}, one level up.
 
-Suppose Technik later wants the assistant on a supplier portal outside Teams, with the supplier's own identity
+Suppose In Company later wants the assistant on a supplier portal outside Teams, with the supplier's own identity
 provider. That needs **Authenticate manually**, which the GitHub Copilot harness does not offer. So it is a
 standard-harness design: a second agent, its own authentication, and certainly not `TECHNIK_AGENT_RO` behind it.
 Matthew Devaney's video in *Go deeper* walks through manual authentication with single sign-on on a website.

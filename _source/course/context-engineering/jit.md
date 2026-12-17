@@ -82,7 +82,7 @@ The hybrid approach suits "contexts with less dynamic content, such as legal or 
 as models improve, "the level of autonomy of agents can scale" — so the boundary you set today is a
 property of your current model, not a permanent design.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone is just-in-time by construction, and the clearest evidence is what its MCP server
 refuses to carry. The server's own description tells the model: "It holds metadata, not document
@@ -110,7 +110,7 @@ every revision of each, which is how work order `100004510` sitting on a superse
 dozens of rows instead of two. The agent also cannot explore indefinitely: the loop caps
 function calls at six, bounding the one real risk of runtime exploration ({{topic:loop}}).
 
-Compare the SAP side, which the capstone deliberately does not expose. Technik's operation history
+Compare the SAP side, which the capstone deliberately does not expose. In Company's operation history
 holds one row per confirmation, not per operation, so *"show me this work order's operations"* has a
 result set nobody can predict from the question — the case for a narrow tool over a view, and for
 leaving the aggregation in Snowflake, where it costs no context at all ({{topic:sfviews}}).

@@ -75,9 +75,9 @@ are redacted.
 
 The page's note is plain: the accuracy of the model's responses, and of the citations it gives, "is not guaranteed".
 
-## In practice at Technik
+## In practice at In Company
 
-Say Technik wants a Snowflake-side agent for governed questions, the `PRODUCTION_AGENT` that {{topic:sfmcp}} exposed through
+Say In Company wants a Snowflake-side agent for governed questions, the `PRODUCTION_AGENT` that {{topic:sfmcp}} exposed through
 MCP. The specification below sets the two rules this lesson is about.
 
 *Adapted from the specification example on the manage-agents page, with the tool blocks elided:*
@@ -114,7 +114,7 @@ and `USAGE` on the agent to the role that engineers use, and test as that role w
 Nobody ran this. The pages do not say how an agent behaves when two people with different roles share a thread, or what
 makes `IS_AGENT_ACTIVATED()` true, which the row access page uses. They do not say how a user's spend is attributed to a
 run or how to pin the model version. Whether a warning survives the MCP layer into a Microsoft client's tool result is also
-untested. The specification's analyst and search blocks, and its budget numbers, are Technik's design, not tested values.
+untested. The specification's analyst and search blocks, and its budget numbers, are In Company's design, not tested values.
 <!-- /unknown -->
 
 ## Design guidance

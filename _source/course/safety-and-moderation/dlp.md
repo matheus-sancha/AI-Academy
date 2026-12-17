@@ -77,9 +77,9 @@ On the GitHub Copilot harness, a request the residency settings forbid fails wit
 the documented fix is an administrator setting or a model deployed in your region. For SharePoint knowledge,
 users see the highest sensitivity label among the sources an answer used.
 
-## In practice at Technik
+## In practice at In Company
 
-Before building anything, write the Technik Production Assistant's **policy footprint**: every connector its
+Before building anything, write the In Company Production Assistant's **policy footprint**: every connector its
 design touches, and the group each must be in. Then hand it to the administrator.
 
 | Part of the design | Connector in the policy | Must be |
@@ -92,11 +92,11 @@ design touches, and the group each must be in. Then hand it to the administrator
 | Sign-in required | Chat without Microsoft Entra ID authentication in Copilot Studio | **Blocked**, and that is what you want |
 
 The last row is the one to ask for. A policy that blocks unauthenticated chat stops anyone, you included, from
-publishing a Technik agent that needs no sign-in ({{topic:agentauth}}).
+publishing an In Company agent that needs no sign-in ({{topic:agentauth}}).
 
 Then the data-movement question, in one paragraph: the agent reads replicated SAP and Teamcenter data from
 Snowflake as `TECHNIK_AGENT_RO`, and controlled documents from SharePoint as the asking user. Both reach the
-model's context and then a Teams chat. Nothing is written back. The model must be deployed somewhere Technik's
+model's context and then a Teams chat. Nothing is written back. The model must be deployed somewhere In Company's
 residency settings allow. If the administrator can read that paragraph and the table and say yes, the
 conversation took ten minutes instead of a failed publish.
 

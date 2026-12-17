@@ -9,7 +9,7 @@ than one job.
 
 ## Why it matters
 
-Agents grow. The Technik Production Assistant starts with one tool and ends this level with
+Agents grow. The In Company Production Assistant starts with one tool and ends this level with
 seven capabilities, a skill, a flow and a knowledge base. Somewhere along that path two things start
 happening: the orchestrator picks the wrong tool more often, and every change risks breaking an
 unrelated capability.
@@ -30,7 +30,7 @@ agents are independently deployable.
 
 ```mermaid
 flowchart TB
-  U[User in Teams] --> M["Technik Production Assistant<br/>routes, keeps the conversation"]
+  U[User in Teams] --> M["In Company Production Assistant<br/>routes, keeps the conversation"]
   M --> P["Production agent<br/>work orders, efficiency,<br/>lead time, notifications<br/>SAP_* tables"]
   M --> E["Engineering agent<br/>revisions, ECNs, documents,<br/>standards<br/>TC_* tables, SharePoint"]
   P --> S[("Snowflake SAP_*")]
@@ -70,7 +70,7 @@ A user's "only Plant 1" from two turns ago is exactly the kind of thing that get
 handoff to carry the constraints, and test multi-turn conversations across it rather than single
 questions.
 
-## In practice at Technik
+## In practice at In Company
 
 This level keeps one agent. It is the right call: seven capabilities over one company's data,
 one owner, one release. Splitting early would be architecture for its own sake.

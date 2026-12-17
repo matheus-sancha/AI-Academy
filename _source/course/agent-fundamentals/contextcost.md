@@ -88,7 +88,7 @@ Error codes surface in the **Preview** tab, in preview history, in the activity 
 results — the activity trace being the GitHub Copilot harness's window into a turn, the counterpart of the
 standard harness's activity map ({{topic:test}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant covers seven capability areas, and a naive build gives each one its own tool:
 work order status, efficiency, lead time, notifications, revisions, document lookup, document drafting.
@@ -105,7 +105,7 @@ The fix is not to delete capabilities. It is to notice which of them are not too
 |---|---|---|
 | Document lookup as a tool | A knowledge source | Retrieval over documents is what knowledge does, and its description costs less than a tool's ({{topic:sources}}) |
 | Document drafting as a tool | A skill | It is a procedure with bundled reference material, loaded only when it fires ({{topic:skillsvs}}) |
-| The Technik document conventions pasted into the instructions | The same text inside that skill | Re-sent every turn versus loaded on demand |
+| The In Company document conventions pasted into the instructions | The same text inside that skill | Re-sent every turn versus loaded on demand |
 
 That last row is the whole lesson in one line. The document-authoring conventions are several hundred words
 that matter on the rare turn someone drafts a revision, and are dead weight on every other turn.
