@@ -45,7 +45,6 @@ all six, including the one with the limit in it. Check what changed before you k
 ### Other limits worth knowing
 
 - **Length.** Copilot can process only so many words per prompt. Microsoft doesn't give the figure.
-- **One file.** A deck is built from a single source file.
 - **Overflow.** Generated text isn't shrunk to fit its box ({{topic:pptbrand}}).
 - **Language.** Microsoft says quality is highest in English and varies in other languages. A
   Portuguese source document may give a weaker draft.
@@ -56,11 +55,10 @@ The `SOP70000101` briefing for shift supervisors is built and on-brand ({{topic:
 {{topic:pptbrand}}). Before anyone presents it, the quality lead edits it down.
 
 **Find the one slide.** The briefing exists to say who decides a disposition. That slide has six
-bullets, like every other. Cut it to one sentence, the SOP's own: the disposition belongs to the
-quality engineer assigned to the QN. Make it the slide people remember.
+bullets, like every other. Cut it to one sentence, the SOP's own, and make it the slide people remember.
 
 **Cut the words.** *Condense* on slide 2, *When to raise a QN*, shortens all five bullets, and *"not later than the end of the
-shift"* becomes *"promptly"*. That's the same softening a Word rewrite can do. Undo, and cut by hand,
+shift"* becomes *"promptly"*. Undo, and cut by hand,
 keeping the SOP's wording for the deadline.
 
 **Read across slides.** Slide 3 lists three priority levels. The flowchart on slide 5, drawn in shapes,
@@ -72,10 +70,54 @@ reading the deck end to end catches it.
 ## Using it well
 
 - **Decide what the deck is for** before you edit it, and give that slide the weight.
-- **Cut, don't shrink.** Fewer words, not a smaller font.
 - **Check what a rewrite changed**, especially limits, deadlines and names.
 - **Read the deck end to end** for slides, diagrams and notes that disagree.
 - **Edit diagrams yourself.** Copilot's rewrite tools skip shapes.
+
+## Prompts to try
+
+Each starts from the `SOP70000101` briefing.
+
+<!-- unknown since=2026-12 -->
+That Copilot edits a slide you name by number, when you ask in the pane. If it doesn't, edit that
+slide yourself.
+<!-- /unknown -->
+
+### A rewrite softens the deadline (before and after)
+
+**Weak prompt:**
+
+```text
+Make slide 2 shorter.
+```
+
+**What came back:** three bullets, and *"not later than the end of the shift"* had become
+*"promptly"*.
+
+**Improved prompt:**
+
+```text
+Shorten slide 2 to three bullets. Keep "not later than the end of the shift" word for word, and don't change any deadline, role or number.
+```
+
+**Check:** the deadline against the SOP.
+
+### Nothing cross-checks the slides
+
+```text
+In a table, list every number and every role named on each slide, with its slide number.
+```
+
+**Check:** the table against the SOP. Then read the diagrams yourself: slide 5's flowchart is drawn in
+shapes, and the table may miss it.
+
+### Even weight: you pick the slide
+
+```text
+Make slide 4 a single sentence: "The disposition belongs to the quality engineer assigned to the QN." Remove its other bullets and keep the title.
+```
+
+**Check:** slide 4 says exactly that, and nothing else changed.
 
 ## Pitfalls
 

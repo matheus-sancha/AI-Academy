@@ -77,7 +77,7 @@ Microsoft's docs draw the line elsewhere (Basic tier: Chat grounded in the web o
 account: work grounding is on by default in Chat for every employee, and the features Microsoft gates
 harder are all available too (meeting recap, mail Prioritize, Teams rewrite, and PowerPoint's
 Designer-gated features). So no lesson carries a `[!NOTE]`, and every UI claim in Basic is
-`verified tenant`. Lessons never state who holds which licence. This is a fact about the real readers, not about
+`verified tenant` or an open `unknown`. Lessons never state who holds which licence. This is a fact about the real readers, not about
 In Company, so it lives here and not in `scenario.md`.
 
 ## Pedagogy
@@ -87,7 +87,7 @@ In Company, so it lives here and not in `scenario.md`.
 | Delivery | **Purely self-paced documentation.** No facilitator, labs, exercises or environment to provision. Every lesson has to make sense on its own. |
 | Practice | **One guided build per engineer level, and no other hands-on.** Worked examples live inside lessons (*In practice*, *Pitfalls*). The scenario's data model exists on paper only, **except** for the slice Advanced's capstone seeds into the reader's own Snowflake (see *The guided builds*). |
 | Lesson depth | **Full original textbook** for stable content; short guidance plus a curated link where content moves (Copilot Studio click-paths, preview features, pricing). The course has to hold up as reference documentation. |
-| Lesson length | **Basic 600–900 words. Intermediate and Advanced 1,000–1,450** — the pilot's approved band. `opt` / `prev` lessons **390–520** anywhere. ([#13](https://github.com/matheus-sancha/AI-Academy/issues/13)) Advanced counts **prose only**, with fenced code stripped (see *Code in lessons*). |
+| Lesson length | **Basic 600–900 words. Intermediate and Advanced 1,000–1,450** — the pilot's approved band. `opt` / `prev` lessons **390–520** anywhere. ([#13](https://github.com/matheus-sancha/AI-Academy/issues/13)) Advanced counts **prose only**, with fenced code stripped (see *Code in lessons*). Basic's fenced prompt blocks don't count either. |
 | Curated links | **2–3 per topic**, each label quoting the target page's **real current title**. Labels inherited from the old roadmaps have been wrong 24 times in one level; compare the label head against the title prefix, not word overlap. ([#21](https://github.com/matheus-sancha/AI-Academy/issues/21), [#23](https://github.com/matheus-sancha/AI-Academy/issues/23)) |
 | Self-checks | **Five questions per module**, in `overview.md`, answers hidden in `<details>` and explaining the reasoning rather than stating a verdict. A printed page shows the answers: **every `<details>` opens on `beforeprint`** and closes again on `afterprint`, so this covers more than self-checks. ([#81](https://github.com/matheus-sancha/AI-Academy/issues/81); built by [#86](https://github.com/matheus-sancha/AI-Academy/issues/86)) |
 | Assumed-knowledge overview | A **readiness gate**, not a lesson page: no outcomes, a short *how to use this page*, then **6–8** self-check questions whose answers each end by naming the lower-level topic to reread. The build appends the linked list of assumed topics, and the page opens the level's reading sequence. Applies to Intermediate and Advanced; Basic has no assumed module. ([#51](https://github.com/matheus-sancha/AI-Academy/issues/51)) |
@@ -101,11 +101,16 @@ Both variants end in *Go deeper*, auto-filled from the roadmap's links.
 | Level | Skeleton |
 |---|---|
 | Intermediate, Advanced | TL;DR → Why it matters → How it works → In practice at In Company → **Design guidance** → Pitfalls (*symptom → cause → fix*) → Key terms |
-| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → Pitfalls → Key terms |
+| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → *Prompts to try* (lessons of Microsoft Copilot Chat, Copilot in Word, Excel, PowerPoint, Outlook and Teams only) → Pitfalls → Key terms |
 
 Basic renames the fifth slot because its reader designs nothing (settled here, raised by
 [#25](https://github.com/matheus-sancha/AI-Academy/issues/25)); the slot's job is unchanged and the
 three written Basic lessons already use the new heading.
+
+The six app modules' lessons add *Prompts to try*, practical prompts to copy
+([#129](https://github.com/matheus-sancha/AI-Academy/issues/129)): at least three, each with what to
+start from, the prompt in a fenced `text` block and what to check, and one of them a worked
+before/after. The other Basic modules keep the seven slots.
 
 **Pitfalls is the load-bearing section**, not a footnote. It is where a tenant-dependent step, a
 result that differs with nothing to grade it against, and a click-path that has moved all get said
@@ -454,7 +459,7 @@ blocks, marked every item *Holds* with no notes, and the 87 `volatile` blocks on
 for them (which A2A card path is right, what a blocked prompt returns, whether `PRECEDING` works). The other
 192 blocks keep their tags: 146 Azure and Foundry claims for which no account exists, 43 that are docs-only
 or about the course's own structure, and 3 code samples covered by the capstone's offline tests, which has
-never run live. `build.py --strict` passes with 190 unknowns open, the oldest since 2026-09.
+never run live. `build.py --strict` passed then with 190 unknowns open, the oldest since 2026-09.
 
 Module counts include each level's assumed-knowledge module; the 42 assumed pointers are not topics.
 Measured on the finished pages, Advanced's 121 topics come to **184,684 words**: 108 full lessons 151,598,
