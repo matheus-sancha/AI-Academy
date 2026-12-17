@@ -11,7 +11,7 @@ ler vinte páginas para encontrar uma etapa é real.
 
 Este módulo trata de usar o Copilot *dentro* do documento que você tem aberto. O Copilot Chat ajuda quando
 você não sabe qual documento tem a resposta. O Copilot no Word ajuda quando você já sabe: perguntando sobre
-ele, redigindo a partir dele, reformulando-o e começando um novo documento controlado pelo modelo.
+ele, redigindo a partir dele, reformulando-o e começando pelo modelo um novo documento controlado.
 
 Os cinco módulos de aplicativos têm a mesma forma (perguntar, criar, uma especialidade, limites). A
 especialidade do Word é o modelo controlado, onde uma estrutura obrigatória encontra um rascunho gerado.

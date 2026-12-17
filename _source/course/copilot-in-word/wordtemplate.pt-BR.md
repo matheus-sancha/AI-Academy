@@ -106,7 +106,7 @@ prompt dela.
 Escreva a seção Scope.
 ```
 
-**Resultado:** um escopo para todo o revestimento em todos os sites da In Company.
+**Resultado:** um escopo para todo o revestimento em todas as unidades da In Company.
 
 **Prompt melhorado:**
 

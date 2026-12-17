@@ -83,8 +83,10 @@ trabalho.
 - **Diga o que não acrescentar.** *"Não acrescente requisitos"* e *"mantenha cada número como está"* são
   restrições de que um rascunho precisa ({{topic:clarity}}).
 - **Prefira reformular a redigir.** Escreva você mesmo o conteúdo bruto e deixe o Copilot ajeitar a forma.
-- **Insira a nova versão abaixo do original quando a redação importar**, e compare antes de apagar qualquer
+<!-- unknown since=2026-12 -->
+- **Use Inserir abaixo** (*Insert below*) **quando a redação importar**, e compare antes de apagar qualquer
   coisa.
+<!-- /unknown -->
 - **Confira cada número, nome e referência de documento** contra a fonte. As próprias orientações da
   Microsoft dizem o mesmo: é você quem decide o que manter, revisar ou remover.
 - **Itere com continuações** em vez de gerar de novo e torcer ({{topic:iterate}}).

@@ -13,8 +13,8 @@ perfeitamente certa num gráfico.
 
 Uma fórmula errada está errada em todas as linhas que preenche, inclusive nas acrescentadas depois, e
 resultados arrumados parecem mais confiáveis do que um texto. A maioria dos erros de fórmula não gera erro
-nenhum; eles respondem a outra pergunta: `>` onde você precisava de `>=`, a coluna do limite de resistência no
-lugar da coluna do limite de escoamento, um limite digitado na fórmula que ninguém atualiza.
+nenhum; eles respondem a outra pergunta: `>` onde você precisava de `>=`, a coluna do limite de resistência à
+tração no lugar da coluna do limite de escoamento, um limite digitado na fórmula que ninguém atualiza.
 
 ## Como funciona
 
@@ -52,11 +52,6 @@ células ou colunas, **constantes** (`485`) e **operadores** (`>=`). Confira tr�
 2. **Os operadores.** *"No mínimo"* aparece como `>=`, e não como `>`?
 3. **As constantes.** O limite está certo, e ele deveria mesmo estar na fórmula?
 
-<!-- unknown since=2026-12 -->
-No Excel em português, os nomes das funções também são traduzidos: `IF` aparece como `SE`, `SUM` como `SOMA`
-e `XLOOKUP` como `PROCX`.
-<!-- /unknown -->
-
 A Microsoft recomenda colocar uma constante numa célula própria e fazer referência a ela, para que um limite
 tenha um único lugar onde é lido e alterado.
 
@@ -84,7 +79,7 @@ ao mínimo da célula J1, e VERIFICAR se não atender ou se a célula estiver em
 A célula J1 tem `485`, com o rótulo *Minimum yield (MPa)*. O Copilot acrescenta a coluna. Leia a fórmula.
 Suponha que uma parte dela seja `[@[Yield strength (MPa)]]>J1`. *Atender ao mínimo* significa `>=`, então um
 certificado com exatamente 485 MPa recebe VERIFICAR. Esse erro é cauteloso. Ler a coluna do limite de
-resistência no lugar dela marcaria como OK corridas fracas.
+resistência à tração no lugar dela marcaria como OK corridas fracas.
 
 Depois teste-a. Digite `485` numa linha de sobra: OK? Apague: VERIFICAR? Experimente um valor que você sabe
 que reprova. Depois exclua a linha de teste. *OK* significa que um número atende a um limite, não que o

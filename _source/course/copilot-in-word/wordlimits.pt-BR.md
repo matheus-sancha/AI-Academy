@@ -27,7 +27,7 @@ quanto mais longo o documento, mais você pergunta sobre uma seção pelo nome.
 ### Idioma
 
 O Copilot no Word aceita menos idiomas do que o próprio Word, e a Microsoft diz que a qualidade é **maior em
-inglês**. Uma resposta em outro idioma pode ser igualmente fluente, então a fluência não diz nada a você.
+inglês**. Uma resposta em outro idioma pode continuar fluente, então a fluência não diz nada a você.
 
 ### O que não é texto simples
 

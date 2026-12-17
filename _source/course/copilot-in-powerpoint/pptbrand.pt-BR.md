@@ -5,8 +5,8 @@ source: b0609ba4
 ## TL;DR
 
 Uma apresentação gerada tira o visual do **modelo** sobre o qual foi montada, então o modelo por onde você
-começa decide a maior parte do seu retrabalho. O Copilot usa os **slides de exemplo, os espaços reservados, as
-cores do tema e as fontes do tema** do modelo. Ele não usa formatação avulsa, e não redimensiona um texto que
+começa decide o quanto você vai ter de reformular. O Copilot usa os **slides de exemplo, os espaços
+reservados, as cores do tema e as fontes do tema** do modelo. Ele não usa formatação avulsa, e não redimensiona um texto que
 transborda. Comece pelo modelo ou pelo kit de marca da In Company, e depois confira o que a geração não
 resolve: texto transbordando, imagens e adequação do layout.
 

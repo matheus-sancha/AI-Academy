@@ -124,7 +124,7 @@ Para cada valor da coluna Grade, dê o número de certificados e a média de Ten
 curta no painel.
 ```
 
-*Confira:* filtre uma classe, selecione as células de limite de resistência dela e compare a contagem e a
+*Confira:* filtre uma classe, selecione as células de limite de resistência à tração dela e compare a contagem e a
 média na barra de status.
 
 **Antes e depois: uma pergunta ampla.** *Ponto de partida:* a mesma tabela.

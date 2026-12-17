@@ -12,7 +12,7 @@ cite literalmente o trecho e diga a seção, e leia você mesmo esse trecho ante
 ## Por que isso importa
 
 Documentos controlados são longos, e você normalmente precisa de uma etapa deles. O Copilot no Word leva você
-rapidamente à página certa. Ele é menos bom em dizer exatamente o que essa página diz. Um resumo que tira *"em
+rapidamente à página certa. Ele não é tão bom em dizer exatamente o que essa página diz. Um resumo que tira *"em
 todos os pontos de medição"* de um critério de aceitação continua se lendo perfeitamente bem, e muda o que é
 aceito.
 
@@ -132,7 +132,10 @@ documento.
 
 ## Termos-chave
 
-**Resumo**: a visão geral curta do Copilot sobre o documento aberto, mostrada no topo ou gerada a pedido.
+<!-- unknown since=2026-12 -->
+**Resumo** (*Summary*): a visão geral curta do Copilot sobre o documento aberto, mostrada no topo ou
+gerada a pedido.
+<!-- /unknown -->
 
 <!-- unknown since=2026-12 -->
 **Somente chat** (*Chat only*): um modo do painel do Copilot no Word que responde sem editar o documento.
