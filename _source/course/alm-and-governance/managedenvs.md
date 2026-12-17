@@ -112,7 +112,7 @@ lesson reads give no date for it.
 
 Read the licence question first. The Production Assistant's users reach it through Teams, and the Copilot Studio
 licence is an entitlement for managed environments. The page covers flows in the context of agents. A
-manufacturing engineer who also opens a canvas app in *In Company Agents* is a Power Apps user and needs a premium
+manufacturing engineer who also opens a canvas app in the *In Company Agents* environment is a Power Apps user and needs a premium
 licence.
 
 The capstone has no Power Platform environment. Its server and agent are code on Container Apps and Foundry, so
