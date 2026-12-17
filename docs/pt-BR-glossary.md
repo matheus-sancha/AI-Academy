@@ -40,6 +40,9 @@ isn't here is added in the same PR, so the next translation finds it. How transl
   can't open or close inside a table. Keep the label, pt-BR first with the English in parentheses; don't
   describe the control in words to keep the table outside a block, or the reader can't match it to the
   button.
+- **A `<details>` whose `<summary>` holds an unchecked label** is wrapped whole, the same way: one
+  `unknown` block opens on the line before `<details>` and closes after `</details>`, since no marker can
+  go inside a `<summary>` line. Any block in its answer is dropped, since blocks can't nest.
 - **"Rework" is always *reformular / reformulação***, never *retrabalho*, which on the floor is repair work.
   That holds for a passage, a slide or a deck: *"decides most of your rework"* is *decide o quanto você vai
   ter de reformular*.
@@ -133,7 +136,7 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | workbook / deck | pasta de trabalho / apresentação | |
 | outline (PowerPoint) | roteiro | |
 | speaker notes | anotações do orador | |
-| recap (Teams) | recapitulação | |
+| recap (Teams) | recapitulação | the page, in prose; where a lesson names it as the tab or as its key term, it is the **Recapitulação** (*Recap*) label in *UI labels* |
 | thread (mail, chat, channel) | conversa (*thread*) | *channel thread*: conversa de canal; *reply-all thread*: conversa com responder a todos |
 | inbox / primary mailbox / archive mailbox | caixa de entrada / caixa de correio principal / caixa de correio de arquivo morto | |
 | compose box | caixa de redação | |
@@ -165,7 +168,7 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | co-authoring / co-authors | editar junto / quem está editando junto | `excellimits`, the Excel `overview` |
 | per-prompt limit | limite por prompt | key term in `wordlimits` |
 | overflow (text) / overflows | transbordamento / transborda | text that doesn't fit its placeholder; `pptbrand` |
-| Prioritize (the Outlook feature, in prose) | priorização | the feature noun, *a priorização*; its uses as a name in `mailtriage` (the TL;DR, the key term) sit in `unknown` blocks, and the control is the *Priorizar* label in *UI labels* |
+| Prioritize (the Outlook feature, in prose) | priorização | the feature noun, *a priorização*; its uses as a name in `mailtriage` (the TL;DR, the key term) and in the Outlook `overview` (question 3) sit in `unknown` blocks, and the control is the *Priorizar* label in *UI labels* |
 | triage | triagem | key term in `mailtriage` |
 | rule (Outlook) | regra | key term in `mailtriage`: *as suas próprias regras* |
 | chat (Teams) | chat | masculine, *o chat*; the key term in `teamsask` defines it as *uma troca de mensagens* |
@@ -184,7 +187,7 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | Edit / Chat only | Editar / Somente chat | deck (Excel) |
 | Agent Mode | Modo Agente | deck (PowerPoint) |
 | Insert below / Replace | Inserir abaixo / Substituir | deck (Word) |
-| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook), `mailmake`, the Outlook `overview` |
+| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook), `mailmake` (which also writes the short form *Aplicar todas* (*Apply all*), as the English does), the Outlook `overview` |
 | Recap | Recapitulação | deck (Teams), `teamslimits`, `teamsrecap` |
 | Summary by Copilot / Summarize / Summarize a file | Resumo do Copilot / Resumir / Resumir um arquivo | `mailask` |
 | Draft / Draft with Copilot / Generate / Keep it / Help me write / Help me reply | Rascunho / Rascunho com o Copilot / Gerar / Manter / Ajude-me a escrever / Ajude-me a responder | `mailmake` |

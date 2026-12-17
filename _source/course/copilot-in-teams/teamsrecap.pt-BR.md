@@ -156,10 +156,10 @@ literalmente o que a pessoa disse e informe o horário.
 
 ## Termos-chave
 
-**Recapitulação** (*recap*): a página depois de uma reunião do Teams que reúne a gravação, a transcrição, as
+<!-- unknown since=2026-12 -->
+**Recapitulação** (*Recap*): a página depois de uma reunião do Teams que reúne a gravação, a transcrição, as
 anotações e as tarefas dela.
 
-<!-- unknown since=2026-12 -->
 **Anotações de IA** (*AI notes*): as anotações e tarefas de acompanhamento que o Copilot gera a partir da
 transcrição.
 <!-- /unknown -->

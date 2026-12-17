@@ -81,19 +81,19 @@ num canal. Ele consegue ver que um arquivo foi publicado, mas não o que há nel
 e peça ao Copilot no Word se quiser um resumo dele. Releia {{topic:teamsask}}.
 </details>
 
+<!-- unknown since=2026-12 -->
 <details>
 <summary>3. Você digitou "deve ser liberada semana que vem se o inspetor for confirmado" e escolheu Ajustar (Adjust) > confiante (confident). A nova versão diz "será liberada semana que vem". É só o tom?</summary>
 
 Não. A condição sumiu, e *deve ser* virou *será*. Um ajuste de tom pode transformar uma esperança numa
 promessa, e uma publicação de canal é lida por pessoas que vão se planejar com base nela.
 
-<!-- unknown since=2026-12 -->
 Compare toda reescrita com as suas próprias palavras antes de selecionar **Substituir** (*Replace*),
 olhando com mais atenção para datas e condições.
-<!-- /unknown -->
 
 Releia {{topic:teamsmake}}.
 </details>
+<!-- /unknown -->
 
 <details>
 <summary>4. A recapitulação lista "Líder de END providenciar a qualificação do inspetor". Como você confere isso antes de repassar as tarefas?</summary>

@@ -90,6 +90,7 @@ gera o texto de novo.
 Releia {{topic:mailmake}}.
 </details>
 
+<!-- unknown since=2026-12 -->
 <details>
 <summary>3. Você voltou de uma semana fora. Ligou a priorização (Prioritize) na manhã em que voltou, e nenhum e-mail da semana passada está marcado. Está com defeito?</summary>
 
@@ -97,6 +98,7 @@ Não. O Copilot só prioriza os e-mails que chegam depois que o recurso é ligad
 mais antigas. Ligue-o antes de precisar dele, e ensine-o nas configurações dele com frases como *"É sobre
 um documento controlado com a data de revisão vencida"*. Releia {{topic:mailtriage}}.
 </details>
+<!-- /unknown -->
 
 <details>
 <summary>4. A equipe de controle de documentos da In Company compartilha uma caixa de correio. O botão de resumo do Copilot não aparece nela. Por quê, e o que você faz?</summary>
