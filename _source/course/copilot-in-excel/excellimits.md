@@ -2,21 +2,21 @@
 
 Copilot in Excel's default mode **changes your workbook directly**, and in a shared file others see
 the changes. Microsoft says it makes mistakes and shouldn't be used for sensitive decisions. Some files
-it won't work in at all, and how it copes with messy layouts isn't documented. Keep sheets tidy, work on
+it won't work in, and how it copes with messy layouts isn't documented. Keep sheets tidy, work on
 a copy when it matters, and decide for yourself.
 
 ## Why it matters
 
-In Word, a bad answer stays in the pane until you use it. In Excel's default mode Copilot acts first:
-it adds sheets, fills columns, reformats ranges. So a mistake can be in the file, in front of your
-colleagues, before you've read it. And results from a messy sheet aren't flagged as unreliable.
+In Excel's default mode Copilot acts first: it adds sheets, fills columns, reformats ranges. A mistake
+can be in the file, in front of colleagues, before you've read it. And results from a messy sheet aren't
+flagged as unreliable.
 
 ## How it works
 
 ### It edits the file
 
-Edit mode is the default. When you save Copilot's changes, **anyone with access to the file sees them**,
-including people co-authoring it at the same moment. You can undo, or go back to an earlier version.
+Edit mode is the default. Once Copilot's changes are saved, **anyone with access to the file sees them**,
+co-authors included. You can undo, or restore an earlier version.
 
 <!-- verified tenant=2026-10 -->
 Copilot in Excel works with AutoSave on or off. To try something without saving it into the workbook,
@@ -28,8 +28,8 @@ only** when you want no changes at all.
 
 Microsoft's FAQ says Copilot *"can sometimes make mistakes, misinterpret information, or produce
 inaccurate results"*, explains itself fluently even when wrong, and should be avoided *"for decisions in
-sensitive areas such as finance, legal, or medical topics."* Accepting material or passing an inspection
-belongs on that list. Copilot can sort, count and flag; whoever signs decides.
+sensitive areas such as finance, legal, or medical topics."* Accepting material belongs on that list.
+Copilot can sort, count and flag; whoever signs decides.
 
 ### Files it won't work in
 
@@ -49,38 +49,70 @@ the data, **several tables on one sheet**, or **numbers stored as text**. Don't
 assume it reads such a sheet the way you do.
 <!-- /verified -->
 
-Microsoft's tips say naming the columns gives better results, and a column needs a header to be named.
-A tidy sheet (one table, one header row, one kind of value per column, units in the header, no blank
-rows) keeps Copilot's work checkable, and the sheet needed it anyway.
+Naming the columns gives better results, Microsoft says, and a column needs a header to be named. A
+tidy sheet keeps Copilot's work checkable.
 
 ### Language
 
 Microsoft says Copilot in Excel was trained mostly on English sources and may do less well when the
-prompt **or the data** is in another language. Portuguese headers are data too.
+prompt **or the data** is in another language.
 
 ## In practice at In Company
 
 A supplier sends a summary spreadsheet with its material certificates. The top row is a merged title. The
 headers are on row 3. There's a blank row between heats, and the strengths read *"520 MPa"*.
 
-Before asking Copilot anything:
+Before asking anything, **copy it** and work on your copy. **Tidy it**: one header row, no title or
+blank rows, units in the headers and numbers in the cells, then **Format as Table** (the prompts below
+help). If Copilot refuses to edit, **check the calculation setting**.
 
-1. **Copy it.** Work on your own copy, not a shared file.
-2. **Tidy it.** One header row. Delete the title and the blank rows. Move the units into the headers
-   and keep only numbers in the cells. Then **Format as Table**.
-3. **Check the calculation setting** if Copilot refuses to edit.
-
-Then ask, in Chat only, *"Which heats have a yield strength below 485 MPa?"* and check by sorting. A
-flagged heat is a reason to read the certificate, not a rejection. Rejecting is the decision Microsoft
-says not to hand to Copilot.
+Then ask your question in Chat only, and check the answer by sorting. A flagged heat is a reason to read
+the certificate, not a rejection.
 
 ## Using it well
 
-- **Work on a copy** of any shared or important workbook, or turn AutoSave off first.
-- **Use Plan or Chat only** when you're not sure what you want changed.
-- **Tidy before you ask.** One header row, no blank rows, units in the header.
-- **Read every change** Copilot makes before you save it.
+- **Work on a copy** of a shared or important workbook, or turn AutoSave off first.
+- **Use Plan or Chat only** when you're unsure what should change.
+- **Tidy before you ask.**
+- **Read every change** before you save it.
 - **Keep decisions with people.** Copilot flags; someone accountable decides.
+
+## Prompts to try
+
+**Edit mode acts first.** *Start from:* your copy of the supplier's spreadsheet, with the pane in
+**Plan**.
+
+```text
+Plan how you would remove the merged title row and the blank rows from this sheet. List each step
+and the rows it touches. Don't change anything yet.
+```
+
+*Check:* each step names rows you can see, and the sheet is unchanged until you approve.
+
+**Text numbers.** *Start from:* the same copy, in Edit mode, AutoSave off.
+
+```text
+In the Yield strength and Tensile strength columns, remove the text " MPa" from every cell so only
+the number is left, and add (MPa) to each header. Don't change any other column.
+```
+
+*Check:* the columns sort as numbers; compare three cells with the original.
+
+**Before and after: a decision.** *Start from:* the tidy table, in **Chat only**.
+
+```text
+Which of these heats should we reject?
+```
+
+*What came back:* two heats listed *"to reject"*, worded as a decision. *Improved:*
+
+```text
+Which heats have a Yield strength (MPa) below 485? List each with its certificate number. Don't
+recommend accepting or rejecting any of them.
+```
+
+*Check:* sort the column, then read those certificates yourself. The decision stays with whoever signs
+off.
 
 ## Pitfalls
 

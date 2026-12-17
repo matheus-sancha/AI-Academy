@@ -309,7 +309,7 @@ can read. A Word copy someone saved shows only the revision letter printed in it
 | `TDS70000044`, a technical datasheet for a coating In Company no longer buys. Past its review date, and cited in the cladding supplier's purchase specification | TDS | `copilot-in-outlook`, `automation-and-workflows` |
 | `DGL70000009` Cladding Design Guidelines. Section 3 explains the 3.0 mm: 0.5 mm dilution + 1.0 mm machining + 1.5 mm service. It explains, it does not set the requirement | DGL (Teamcenter) | Engineering questions, `knowledge-and-rag`, `advanced-rag` |
 | *Weld Overlay Acceptance Criteria*, on the In Company Standards site: a summary table, which says the work instruction governs where the two differ | SharePoint | `how-copilot-sees-your-work`, `copilot-chat`, `using-agents-others-built`, `knowledge-and-rag`, `testing-and-evaluation` |
-| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered like `MC-0413`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. In Company's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
+| Supplier material certificates (10 samples), one per heat of bar for XT valve bodies, numbered `MC-0413` to `MC-0422`. Each gives supplier, certificate number, heat number, grade (such as `TK-A`), yield and tensile strength, elongation and hardness (HBW). One supplier reports strength in ksi. In Company's purchase specification for the bar sets a minimum yield strength of **485 MPa** | PDF | `copilot-in-excel`, `automation-and-workflows`, `automation-advanced` |
 | The customer specification for `PRJ-2031`, labelled *Confidential* | Customer document | `how-copilot-sees-your-work` |
 | Plant safety and PPE rules | Web page (SharePoint) | `copilot-chat`, `knowledge-and-rag` |
 | Quality notification text, as a user pastes it or the assistant returns it (see below) | QN | `prompting`, `using-agents-others-built`, `safety-and-moderation`, `snowflake-cortex` |
@@ -341,7 +341,7 @@ twenty-three messages about `SOP70000114`, `SWI70000318` and `TDS70000044`. In m
 says the datasheet is cited in the cladding supplier's purchase specification. In message 6, everyone
 agrees to re-review all three. Message 14 asks whether `SOP70000114` needs a full review or only a
 date change, and nobody answers. In messages 21–22, the datasheet's owner proposes withdrawing it, and
-someone agrees.
+someone agrees. The thread's subject is *Documents past their review date*.
 
 **Roles.** Basic names roles, never people: production and shift supervisors, the quality engineer
 assigned to a QN, the quality lead, the document controller, manufacturing engineers, a production
