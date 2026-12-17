@@ -1,15 +1,14 @@
 ## TL;DR
 
-Mail has two traps of its own. A summary flattens a thread, so a caveat someone raised once and nobody
-answered can disappear. And a drafted reply is fluent enough to send without reading, which is how a
-wrong commitment leaves the building with your name on it. Copilot's reach also ends at your own
+Mail has two traps. A summary flattens a thread, so a caveat raised once and never answered can
+disappear. And a fluent drafted reply gets sent unread, with a wrong commitment and your name
+on it. Copilot's reach also ends at your own
 mailbox: shared, archive and group mailboxes, and some encrypted mail, are out of its sight.
 
 ## Why it matters
 
 Microsoft says it directly: *"Review, edit, and verify anything it creates for you."* Its privacy page
-adds that generated responses *"aren't guaranteed to be 100% factual"*, and that Copilot provides drafts
-and summaries *"giving you a chance to review"* them *"rather than fully automating these tasks"*. In
+adds that generated responses *"aren't guaranteed to be 100% factual"*. In
 mail, that review is the last step before something reaches another person.
 
 ## How it works
@@ -18,15 +17,14 @@ mail, that review is the last step before something reaches another person.
 
 A summary picks the key points of a thread ({{topic:mailask}}). What makes a point look key is that
 people return to it. A warning raised once, in message 4, and never answered, looks like noise. Yet
-it may be the most important thing in the thread. You can't ask Copilot to find what it didn't think
+it may matter most. You can't ask Copilot to find what it didn't think
 mattered. Before a reply that commits anyone to anything, skim the thread for conditions, warnings
 and unanswered questions.
 
 ### A draft sounds finished
 
-A generated draft has no rough edges to make you stop and read it. That's the trap. The fix is the habit
-from {{topic:mailmake}}: write the facts yourself, and read every message in full before you send it.
-Coaching changes how it lands. Checking what it says is still your job.
+A generated draft has no rough edges to make you stop and read it. The fix is the habit from
+{{topic:mailmake}}: write the facts yourself, and read every message in full before you send it.
 
 ### What Copilot can't reach
 
@@ -37,7 +35,7 @@ also can't read mail encrypted with **S/MIME** or **Double Key Encryption**. The
 account and the new Outlook for Windows or Outlook on the web.
 <!-- /verified -->
 
-For other protected mail, Copilot honours the rights you hold. And it only ever sees what you could
+For other protected mail, Copilot honours the rights you hold. It only sees what you could
 already open ({{topic:visibility}}). Microsoft also says prompts, responses and the data Copilot reads
 *"aren't used to train foundation LLMs"*.
 
@@ -55,19 +53,19 @@ whether it reads attachment types beyond PDF, Word and PowerPoint.
 
 ## In practice at In Company
 
-The document controller is ready to close out the three overdue documents.
+The document controller closes out the three overdue documents.
 
 **The caveat that went missing.** The datasheet's owner has confirmed the withdrawal of `TDS70000044`
-({{topic:mailtriage}}). The controller drafts the reply that makes it obsolete. Before sending, they
-skim the original thread for conditions, and find message 4, from purchasing: *"TDS70000044 is cited
+({{topic:mailtriage}}). Before sending the reply that makes it obsolete, the
+controller skims the thread for conditions and finds message 4, from purchasing: *"TDS70000044 is cited
 in our cladding supplier's purchase specification. Please tell us before it's withdrawn."* Nobody
-answered it. The summary didn't include it, and the reply didn't either. The controller adds
-purchasing to the reply and asks them to update the specification first. If the reply had gone out
-as drafted, In Company's supplier would have been left citing a withdrawn datasheet.
+answered it, and neither the summary nor the reply included it. The controller adds
+purchasing to the reply and asks them to update the specification first. Sent as
+drafted, the reply would have left the supplier citing a withdrawn datasheet.
 
 **The mailbox Copilot can't see.** Owners' questions about reviews also arrive in the In Company shared
-*Document Control* mailbox. There's no summary button there. Microsoft says Copilot works only on the
-primary mailbox. So the controller reads that thread the old way. It's short, and that's fine.
+*Document Control* mailbox. There's no summary button there: Copilot works only on the primary mailbox.
+The thread is short, so the controller reads it.
 
 **The reply, read once.** The controller reads the final message top to bottom, checks the three
 document numbers against the thread, and sends it.
@@ -75,11 +73,46 @@ document numbers against the thread, and sends it.
 ## Using it well
 
 - **Skim the thread for warnings and unanswered questions** before any reply that commits someone.
-- **Read every draft in full before you send it**, however finished it sounds.
+- **Read every draft in full** before sending it.
 - **Know where Copilot can't help**: shared, delegate, group and archive mailboxes, and S/MIME or
   Double Key encrypted mail.
-- **Check names and document numbers** in the final message against their source.
 - **Expect weaker results** in languages Microsoft supports less well.
+
+## Prompts to try
+
+**Before and after: the lost caveat.** *Start from:* the owner's *"Confirmed, withdraw"* reply,
+**Help me reply**.
+
+```text
+Reply confirming that TDS70000044 will be withdrawn.
+```
+
+*What came back:* a tidy reply that never mentions purchasing. *Improved:*
+
+```text
+Reply confirming that TDS70000044 will be withdrawn once purchasing has updated the cladding
+supplier's purchase specification. Ask purchasing to confirm when that is done.
+```
+
+*Check:* add purchasing to the recipients yourself, and read the reply in full.
+
+**A shared mailbox.** *Start from:* a thread from the *Document Control* mailbox, pasted into
+Copilot Chat ({{topic:m365chat}}).
+
+```text
+Below is a mail thread. List each question an owner asks, with the message it is in. Don't answer
+them.
+```
+
+*Check:* skim the thread and count the questions yourself.
+
+**The last read.** *Start from:* your final message, pasted into Copilot Chat.
+
+```text
+List every date, commitment, name and document number in the message below, one per line.
+```
+
+*Check:* each line against the thread, then read the message once more.
 
 ## Pitfalls
 

@@ -53,12 +53,6 @@ Chat offers three modes: **Auto**, which picks for you, **Quick Response** and *
 Nothing in this course depends on which one answered: the habits are the same.
 <!-- /verified -->
 
-### What to ask it
-
-Questions that aren't about one open file: *which document covers…?*, *what's happened on… this
-week?*, *what did I miss in…?*, or a draft from several sources. Everything in {{module:prompting}}
-applies unchanged.
-
 ## In practice at In Company
 
 ### Which document covers weld prep inspection?
@@ -72,7 +66,7 @@ The answer names work instruction `SWI70000318`, *Cladding Preparation and Inspe
 preparation, section 5 for inspection. It cites the PDF in the Controlled Documents library, and also
 mentions the *Weld Overlay Acceptance Criteria* page on the Standards site.
 
-Now **check the citations**, the step that makes the answer usable. Open `SWI70000318`: is it the
+Now **check the citations**. Open `SWI70000318`: is it the
 released revision, and do sections 4 and 5 say what the answer claims? Open the Standards page: it says
 the work instruction governs where the two differ, so it's a summary. Use the work instruction.
 
@@ -84,8 +78,7 @@ procedure. Attach `SWI70000318` and ask about the file.
 > *What's happened on PRJ-2031 this week? Use my mail and Teams chats, and list open questions with who
 > raised them.*
 
-Read the answer as a map of where to look, and open the messages it
-cites before acting on any of them.
+Treat the answer as a map: open the messages it cites before acting.
 
 ## Using it well
 
@@ -93,7 +86,50 @@ cites before acting on any of them.
 - **Ask for the document number and section**, and open the citation.
 - **Attach the file when you know which one it is.** Searching is for when you don't.
 - **Start a new chat for a new topic.** Old turns stay in the context ({{topic:context}}).
-- **Treat a web-only answer to a work question as a guess**, however well written.
+
+## Prompts to try
+
+Everything in {{module:prompting}} applies to these.
+
+### Name the source you want (before and after)
+
+**Start from:** a new chat, signed in with your work account.
+
+**Weak prompt:**
+
+```text
+What PPE do I need for cladding?
+```
+
+**What came back:** a general list from the web, citing nothing from In Company.
+
+**Improved prompt:**
+
+```text
+What do In Company's plant safety and PPE rules on SharePoint require in the cladding cell? Quote the rule and cite the page. If the page doesn't cover the cladding cell, say so.
+```
+
+**Check:** the citation opens the plant safety page, and the quoted rule is on it.
+
+### Two sources side by side
+
+**Start from:** a new chat, with work grounding on.
+
+```text
+Compare what SWI70000318 section 5.2 and the Weld Overlay Acceptance Criteria page on the Standards site say about indications on sealing surfaces. Show them side by side, cite both, and say which one governs where they differ.
+```
+
+**Check:** open both citations, and act on the one that governs.
+
+### Only the file you gave it
+
+**Start from:** a new chat with the PDF of `SWI70000318` uploaded.
+
+```text
+Using only the attached file, list every limit in section 5 with its unit and the sentence it comes from, quoted exactly. Don't add any limit the file doesn't contain.
+```
+
+**Check:** find each quoted sentence in the PDF. A limit with no sentence behind it was invented.
 
 ## Pitfalls
 

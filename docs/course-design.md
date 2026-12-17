@@ -77,7 +77,7 @@ Microsoft's docs draw the line elsewhere (Basic tier: Chat grounded in the web o
 account: work grounding is on by default in Chat for every employee, and the features Microsoft gates
 harder are all available too (meeting recap, mail Prioritize, Teams rewrite, and PowerPoint's
 Designer-gated features). So no lesson carries a `[!NOTE]`, and every UI claim in Basic is
-`verified tenant`. Lessons never state who holds which licence. This is a fact about the real readers, not about
+`verified tenant` or an open `unknown`. Lessons never state who holds which licence. This is a fact about the real readers, not about
 In Company, so it lives here and not in `scenario.md`.
 
 ## Pedagogy
@@ -87,7 +87,7 @@ In Company, so it lives here and not in `scenario.md`.
 | Delivery | **Purely self-paced documentation.** No facilitator, labs, exercises or environment to provision. Every lesson has to make sense on its own. |
 | Practice | **One guided build per engineer level, and no other hands-on.** Worked examples live inside lessons (*In practice*, *Pitfalls*). The scenario's data model exists on paper only, **except** for the slice Advanced's capstone seeds into the reader's own Snowflake (see *The guided builds*). |
 | Lesson depth | **Full original textbook** for stable content; short guidance plus a curated link where content moves (Copilot Studio click-paths, preview features, pricing). The course has to hold up as reference documentation. |
-| Lesson length | **Basic 600–900 words. Intermediate and Advanced 1,000–1,450** — the pilot's approved band. `opt` / `prev` lessons **390–520** anywhere. ([#13](https://github.com/matheus-sancha/AI-Academy/issues/13)) Advanced counts **prose only**, with fenced code stripped (see *Code in lessons*). |
+| Lesson length | **Basic 600–900 words. Intermediate and Advanced 1,000–1,450** — the pilot's approved band. `opt` / `prev` lessons **390–520** anywhere. ([#13](https://github.com/matheus-sancha/AI-Academy/issues/13)) Advanced counts **prose only**, with fenced code stripped (see *Code in lessons*). Basic's fenced prompt blocks don't count either. |
 | Curated links | **2–3 per topic**, each label quoting the target page's **real current title**. Labels inherited from the old roadmaps have been wrong 24 times in one level; compare the label head against the title prefix, not word overlap. ([#21](https://github.com/matheus-sancha/AI-Academy/issues/21), [#23](https://github.com/matheus-sancha/AI-Academy/issues/23)) |
 | Self-checks | **Five questions per module**, in `overview.md`, answers hidden in `<details>` and explaining the reasoning rather than stating a verdict. A printed page shows the answers: **every `<details>` opens on `beforeprint`** and closes again on `afterprint`, so this covers more than self-checks. ([#81](https://github.com/matheus-sancha/AI-Academy/issues/81); built by [#86](https://github.com/matheus-sancha/AI-Academy/issues/86)) |
 | Assumed-knowledge overview | A **readiness gate**, not a lesson page: no outcomes, a short *how to use this page*, then **6–8** self-check questions whose answers each end by naming the lower-level topic to reread. The build appends the linked list of assumed topics, and the page opens the level's reading sequence. Applies to Intermediate and Advanced; Basic has no assumed module. ([#51](https://github.com/matheus-sancha/AI-Academy/issues/51)) |
@@ -101,11 +101,16 @@ Both variants end in *Go deeper*, auto-filled from the roadmap's links.
 | Level | Skeleton |
 |---|---|
 | Intermediate, Advanced | TL;DR → Why it matters → How it works → In practice at In Company → **Design guidance** → Pitfalls (*symptom → cause → fix*) → Key terms |
-| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → Pitfalls → Key terms |
+| Basic | TL;DR → Why it matters → How it works → In practice at In Company → **Using it well** → *Prompts to try* (lessons of Microsoft Copilot Chat, Copilot in Word, Excel, PowerPoint, Outlook and Teams only) → Pitfalls → Key terms |
 
 Basic renames the fifth slot because its reader designs nothing (settled here, raised by
 [#25](https://github.com/matheus-sancha/AI-Academy/issues/25)); the slot's job is unchanged and the
 three written Basic lessons already use the new heading.
+
+The six app modules' lessons add *Prompts to try*, practical prompts to copy
+([#129](https://github.com/matheus-sancha/AI-Academy/issues/129), [#130](https://github.com/matheus-sancha/AI-Academy/issues/130)): at least three, each with what to
+start from, the prompt in a fenced `text` block and what to check, and one of them a worked
+before/after. The other Basic modules keep the seven slots.
 
 **Pitfalls is the load-bearing section**, not a footnote. It is where a tenant-dependent step, a
 result that differs with nothing to grade it against, and a click-path that has moved all get said
@@ -264,7 +269,7 @@ target, because globally-unique ids let the build resolve it
 ## Sourcing: doc, tenant, unknown
 
 **No bare assertions** ([#15](https://github.com/matheus-sancha/AI-Academy/issues/15)). Every product
-claim is sourced one of three ways:
+claim is sourced one of three ways (a slide deck traces its claims to lessons instead, below):
 
 | Tier | For | How it is written |
 |---|---|---|
@@ -276,6 +281,11 @@ An open unknown is legitimate content; only a stale one fails `--strict`. **Sile
 — a reader told that skills don't reach a running conversation, and told nothing about tools, will
 assume tools behave the same way, so the marker goes next to the fact the wrong generalisation would
 hang off.
+
+**A slide deck sources through its lessons.** A slide has no room for a citation and no marker syntax, so
+each slide of a deck in `_source/slides/` names the topics or modules it draws on (`<!-- from: … -->`), and
+says only what those lessons say. The build fails a slide that names none, or names one outside the deck's
+level. Whether the slide matches its lessons is a review check, not a build check.
 
 **Where a claim can be marked matters.** All three markers are **lesson syntax**. The roadmap format
 has no marker mechanism, so a topic description cannot carry an unknown — keep an unverified assertion
@@ -360,6 +370,9 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 - **Staleness.** Each pt-BR file records a short hash of the English file it translates in its front
   matter (`source: <hash>`), and `build.py --strict` **fails** when the hash no longer matches or is
   missing. After updating a translation, `python _build/source_hash.py <file>` records the new hash.
+- **The slide deck.** *How to use Copilot* (`_source/slides/`) is translated whole, as
+  `copilot-intro.pt-BR.md`, and the build fails if its slides, layouts or `from:` lessons drift from the English
+  deck's. It has no `source:` hash yet.
 - **When.** The translation runs as its own effort **after Advanced is written**: build support first
   (overview translations, the source hash and its `--strict` check: done in
   [#131](https://github.com/matheus-sancha/AI-Academy/issues/131)), then one module at a time, then
@@ -368,7 +381,7 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 ## Delivery & tooling
 
 - **Repository:** source lives in the **public** GitHub repo `matheus-sancha/AI-Academy`: `_source/`,
-  `_build/`, `docs/`. Built HTML and PDFs are **not** committed.
+  `_build/`, `docs/`. Built HTML, PDFs and slide decks are **not** committed.
 - **Public-repo rule:** only the fictional company In Company (identifier formats and document codes
   follow the maintainer's conventions, but every value is invented) and placeholders
   (`<your-account>`). No real organization names, tenant or account identifiers, internal URLs or
@@ -376,8 +389,9 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 - **Working copy:** cloned **outside OneDrive** so OneDrive never syncs `.git`. `build.py` writes to
   `--out DIR`, else `AI_ACADEMY_OUT`, else `dist/`; the maintainer points `AI_ACADEMY_OUT` at the
   OneDrive share.
-- **Distribution:** files only (HTML + PDF, shared over OneDrive). Everything must work from
-  `file://` — no `fetch`, a search index inlined into the JS, relative links only.
+- **Distribution:** files only (HTML + PDF, and the slide decks as `.pptx`, shared over OneDrive).
+  Everything must work from `file://` — no `fetch`, a search index inlined into the JS, relative links
+  only.
   Both former risks here are tested: the inlined search answers in 1–2 ms over `file://` at 296
   entries ([#76](https://github.com/matheus-sancha/AI-Academy/issues/76)), and readers print lesson
   pages to PDF from their own browser
@@ -396,6 +410,9 @@ _source/
       overview.md                            outcomes, assumed knowledge, self-check
       llm.md  context.md  hallucination.md   lessons (file name = topic id)
       overview.pt-BR.md  llm.pt-BR.md        optional translations, each with `source: <hash>`
+  slides/
+    copilot-intro.md                         a slide deck: a heading per slide, notes, from: lessons
+    copilot-intro.pt-BR.md                   its translation, kept to the same slides
 ```
 
 ### What the build enforces
@@ -414,6 +431,9 @@ external links and the pin. Full syntax and flag reference:
 | Malformed markers; `volatile` / `tenant` / `unknown` blocks older than 6 months | |
 | A full lesson that does not open with `## TL;DR` | |
 | `continues: yes` on the last level; two roadmaps declaring different `skills_pin` values | |
+| A deck slide with no speaker notes, or (past the title slide) no `from:` | Whether a deck slide says only what its `from:` lessons say |
+| A deck `from:` naming a topic or module outside the deck's level | |
+| A pt-BR deck whose slides, layouts or `from:` lessons differ from the English deck's | |
 
 **Topics with no lesson are counted, never a failure** — `--strict` included. That is a deliberate
 demotion (2026-09-20): 249 unwritten topics would otherwise make the release gate unreachable for the
@@ -456,7 +476,7 @@ blocks, marked every item *Holds* with no notes, and the 87 `volatile` blocks on
 for them (which A2A card path is right, what a blocked prompt returns, whether `PRECEDING` works). The other
 192 blocks keep their tags: 146 Azure and Foundry claims for which no account exists, 43 that are docs-only
 or about the course's own structure, and 3 code samples covered by the capstone's offline tests, which has
-never run live. `build.py --strict` passes with 190 unknowns open, the oldest since 2026-09.
+never run live. `build.py --strict` passed then with 190 unknowns open, the oldest since 2026-09.
 
 Module counts include each level's assumed-knowledge module; the 42 assumed pointers are not topics.
 Measured on the finished pages, Advanced's 121 topics come to **184,684 words**: 108 full lessons 151,598,

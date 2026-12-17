@@ -1,26 +1,25 @@
 ## TL;DR
 
-In Teams, Copilot works on messages you've already written. Type your message, then select **Rewrite
-with Copilot**. **Rewrite** suggests other versions, and **Adjust** changes the length or tone. It can
-also translate. Because the facts are yours before Copilot starts, it's the safe habit from mail
-built into the compose box. What's left to check is what a rewrite changed: a tone adjustment can turn
-a hope into a promise.
+In Teams, Copilot reworks messages you've already written. Select **Rewrite with Copilot** for other
+versions or a new length or tone. It can also translate. The facts are yours before Copilot starts, so
+it's mail's safe habit built into the compose box. What's left to check is what a rewrite changed: a tone
+adjustment can turn a hope into a promise.
 
 ## Why it matters
 
-A channel post reaches a whole team at once, and people act on it. A scrappy note is a nuisance. A
-polished note that says something you didn't mean is worse, because nobody questions it.
+A channel post reaches a whole team, and people act on it. A polished note that says something you
+didn't mean is worse than a scrappy one, because nobody questions it.
 
 ## How it works
 
 ### Your words first
 
 Microsoft's page is about rewriting: *"The compose box now includes Copilot to help you rewrite and
-edit chat and channel messages, adjusting tone and length."* You write the message, and Copilot
-reworks it. That's the order {{topic:mailmake}} recommends for mail, and Teams builds it in.
+edit chat and channel messages, adjusting tone and length."* You write, Copilot reworks: the
+order {{topic:mailmake}} recommends for mail.
 
-If you need a first draft from nothing, ask Copilot Chat ({{topic:m365chat}}) and give it the facts.
-Then paste the result into Teams and read it as if a colleague wrote it.
+For a first draft from nothing, give Copilot Chat ({{topic:m365chat}}) the facts, then read the result
+as if a colleague wrote it.
 
 ### Rewrite and Adjust
 
@@ -36,8 +35,7 @@ To rework a message you've already sent, hover over it, select **Edit**, then **
 Copilot**. Select **Done** to save it.
 <!-- /verified -->
 
-You can also select part of a message and rework only that. Use it when one sentence is clumsy and the
-rest is right.
+You can also select one clumsy sentence and rework only that.
 
 <!-- verified tenant=2026-10 -->
 Microsoft's FAQ describes a **Custom Tone** option where you can *"fine-tune the tone, translate the
@@ -46,7 +44,7 @@ message, or add additional context"*.
 
 ### What to check
 
-A rewrite keeps your facts most of the time. The risk is in the words that carry weight: *should*
+The risk is in the words that carry weight: *should*
 against *will*, *about* against *by*, a condition against a statement. Read the new version against
 your own before you select **Replace**.
 
@@ -67,13 +65,12 @@ The facts are right, but the note is hard to read. The engineer selects **Rewrit
 > porosity limit. XT bores already in the queue will continue to follow revision B. This change is
 > tracked under ECN70000042.*
 
-That's better, and every fact survived. Out of curiosity, the engineer tries **confident** too:
+Every fact survived. The engineer tries **confident** too:
 
 > *Revision C of SWI70000318 will be released next week. …*
 
-The condition is gone. *Should, if* became *will*. The confident version would tell the shop floor a
-date that depends on an inspector nobody has confirmed. The engineer picks the professional version,
-reads it once more against their own note, and posts it.
+The condition is gone: *should, if* became *will*, for a date that depends on an inspector nobody has
+confirmed. The engineer posts the professional version, read once more against their own note.
 
 A colleague at the plant asks for it in Portuguese. The engineer uses the custom option to translate
 it. Before sending, they check the two document numbers and the ECN number came through unchanged.
@@ -84,10 +81,48 @@ Microsoft's pages don't say whether a translation keeps identifiers and technica
 ## Using it well
 
 - **Write the facts first**, then let Copilot change how they read.
-- **Compare the rewrite with your own**, looking hardest at dates, conditions and *should* against *will*.
-- **Rework only the clumsy sentence** by selecting it, and leave the rest alone.
+- **Compare the rewrite with your own**: dates, conditions, *should* against *will*.
+- **Rework only the clumsy sentence** by selecting it.
 - **Keep your own version** with **X** when no suggestion is better.
 - **Check numbers and names** in a translation before you send it.
+
+## Prompts to try
+
+**Tone without losing a condition.** *Start from:* your note in the compose box, and the
+**Custom Tone** option.
+
+```text
+Make it professional. Keep "should" and "if" exactly as they are, and every document number.
+```
+
+*Check:* the condition is still a condition before you select **Replace**.
+
+**A translation.** *Start from:* the same option.
+
+```text
+Translate into Brazilian Portuguese. Keep SWI70000318, ECN70000042 and the abbreviation UT exactly
+as written.
+```
+
+*Check:* each number and abbreviation, character by character.
+
+**Before and after: a post from nothing.** *Start from:* Copilot Chat ({{topic:m365chat}}).
+
+```text
+Write a Teams post saying revision C of SWI70000318 is coming.
+```
+
+*What came back:* a cheerful post promising release next week and moving every XT bore to
+revision C. *Improved:*
+
+```text
+Write a Teams post of at most four sentences, using only these facts: revision C of SWI70000318
+should be released next week if a UT inspector is confirmed; section 4 adds a UT check before
+cladding; section 5 tightens the porosity limit; XT bores already in the queue stay on revision B;
+tracked under ECN70000042.
+```
+
+*Check:* every fact against your list, and nothing added.
 
 ## Pitfalls
 
