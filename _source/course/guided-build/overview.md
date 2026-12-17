@@ -40,7 +40,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One build, the Technik Production Assistant, from the morning before stage 1 to its first published answer.
+One build, the In Company Production Assistant, from the morning before stage 1 to its first published answer.
 
 {{topic:whatyouneed}} lays out the build's prerequisites: an agent on the right harness, a user licence rather
 than a trial, an administrator who knows where the credits come from, and a folder of real artifacts with a
@@ -48,7 +48,7 @@ supervisor and a quality engineer booked for the interview. {{topic:theroute}} f
 adds the two SharePoint knowledge sources the stage 7 checklist leaves out, and recovers the build when the
 conversation is lost after stage 4. {{topic:whenitstalls}} finds the Snowflake connector blocked by a data
 policy at stage 3, carries on through stages 4 to 6 while the administrator decides, and shows a shift-handover
-agent whose brief looks nothing like Technik's and is finished anyway.
+agent whose brief looks nothing like In Company's and is finished anyway.
 
 ## Self-check
 

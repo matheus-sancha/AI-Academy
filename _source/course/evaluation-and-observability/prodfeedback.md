@@ -80,7 +80,7 @@ In the capstone, a new case is four edits that belong in one reviewed change.
    as `new` and can never be flagged as a regression.
 4. **A regenerated `evals/action_dataset.json`**, because a test fails when it drifts from the set.
 
-## In practice at Technik
+## In practice at In Company
 
 Suppose a manufacturing engineer asks the assistant "Can I use rev C of SWI70000318 on the next bore?"
 and it says yes. The trace shows `get_revision_status` called with the right document and revision, and

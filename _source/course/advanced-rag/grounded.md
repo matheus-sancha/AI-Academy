@@ -76,7 +76,7 @@ a silent rewrite hides the very discrepancy an evaluation set exists to find.
 ```
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 An engineering agent answers from the chunk above, whose 0.8 mm and 1.5 mm are the scenario's invented figures. Four
 answers show what each layer sees:
@@ -99,7 +99,7 @@ check that looks for *not released* or *in work*, which works only because someo
 Add one by running the Groundedness evaluator over the cases, with the tool results as the context.
 
 <!-- unknown since=2026-11 -->
-Nobody ran either service on Technik text. Whether a judge flags `rev-03`'s sentence, whether a threshold of 3 is the
+Nobody ran either service on In Company text. Whether a judge flags `rev-03`'s sentence, whether a threshold of 3 is the
 right one for revision questions, and whether the evaluator reads the capstone's tool results as context are all
 untested. Label a sample of answers by hand first, and compare ({{topic:llmjudge}}).
 <!-- /unknown -->

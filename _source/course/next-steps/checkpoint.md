@@ -3,7 +3,7 @@
 This level taught seven things you should now be able to do **without a guide**: fill a brief, structure
 instructions, triage a requirement, author and package a skill, add a connector and an MCP server, evaluate an
 agent, and publish it somewhere you did not build it. Each has a test below that you run on **an agent of your
-own, not the Technik one**, because recognising a worked example is not the same as producing one. Pass all
+own, not the In Company one**, because recognising a worked example is not the same as producing one. Pass all
 seven and you are ready to go on. Fail one and reread the module that taught it, not the whole level.
 
 ## Why it matters
@@ -69,7 +69,7 @@ Microsoft's *Create agents in Microsoft Copilot Studio* learning path is rated i
 modules use the classic experience, now the standard harness. It is the quickest way to see in Microsoft's own
 words what this level taught as standard-harness designs, such as topics and generative answers.
 
-## In practice at Technik
+## In practice at In Company
 
 An engineer finishes the guided build with the Production Assistant and sits the checkpoint against a
 different agent: a small FAT checklist helper they built earlier the same month, which tells a test lead which
@@ -103,7 +103,7 @@ Three rereads, of three modules, and the checkpoint again on the rebuilt helper.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Every check passes in an hour | It was sat against the Technik example | Sit it against an agent of your own |
+| Every check passes in an hour | It was sat against the In Company example | Sit it against an agent of your own |
 | The brief passes, then a colleague cannot test from it | You judged it as its author | Hand it over and let them try |
 | Check 5 is answered as "the agent" | The connection was never looked at | Open the connection; name the account |
 | The evaluation report leads with a percentage | The run was read as a score | Report flips, the account and the hand checks |

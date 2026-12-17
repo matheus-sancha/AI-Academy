@@ -57,9 +57,9 @@ tenant**, so a model a colleague used may simply not be there for you. And the *
 when you create the agent shapes what is available and cannot be changed afterwards
 ({{topic:chooseharness}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant does seven quite different jobs. If you were free to choose per
+The In Company Production Assistant does seven quite different jobs. If you were free to choose per
 capability:
 
 | Capability | Sensible choice | Why |

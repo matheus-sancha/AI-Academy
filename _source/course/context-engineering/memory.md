@@ -34,7 +34,7 @@ Note what memory is *not*. {{topic:workiq}} grounds an agent in a user's organis
 gives it persistent working storage — retrieval and scratch space, not remembered facts about a
 person. The two solve different problems, and only one of them needs a retention policy.
 
-## Where it fits at Technik
+## Where it fits at In Company
 
 The Production Assistant has one obviously good candidate and one obviously bad one.
 

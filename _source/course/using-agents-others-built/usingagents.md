@@ -46,9 +46,9 @@ Whether a published agent opens for you depends on how it was built and on your 
 settings. If one you were sent won't open, ask its publisher, not the help desk.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
-The **Technik Production Assistant** is an agent in Teams. It answers from the Controlled Documents
+The **In Company Production Assistant** is an agent in Teams. It answers from the Controlled Documents
 library and the Standards site, and looks up work orders and quality notifications. Its description says what it won't do: decide what happens to a nonconforming part,
 or change any record.
 

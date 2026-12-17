@@ -60,7 +60,7 @@ Note that the orchestration is the same machinery either way: an agent with gene
 respond to an event trigger exactly as it responds to a user, choosing tools and knowledge from their
 descriptions ({{topic:orchestration}}). What changes is not the reasoning. It is who is there to catch it.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant is conversational throughout this level, because its users are asking questions
 and a person is always present.
@@ -75,7 +75,7 @@ Designed as an autonomous agent:
 |---|---|
 | Trigger | A certificate arriving in one specific location — not "any new message", which fires on everything |
 | Extraction | AI Builder document processing, which returns named fields with confidence scores, rather than a model describing a PDF ({{topic:docproc}}) |
-| Validation | Deterministic: does the heat number match the order, is the grade one Technik uses, do the mechanical values parse |
+| Validation | Deterministic: does the heat number match the order, is the grade one In Company uses, do the mechanical values parse |
 | Low confidence or failed validation | To a review queue. A person sees it. Nothing is guessed |
 | Writing the record | Only after validation passes, and only through a flow ({{topic:agentflows}}) |
 | Monitoring | An alert if nothing has been processed in a working day |
@@ -89,7 +89,7 @@ autonomous work that survives contact with production.
 > it is how a hundred wrong material certificates end up in a system nobody re-checks. The boring version
 > above is the one that lasts.
 
-There is a second reason Technik keeps this conversational for now. AI Builder is not included in the Power
+There is a second reason In Company keeps this conversational for now. AI Builder is not included in the Power
 Apps Developer Plan, so the extraction step cannot even be built in a stock developer environment without a
 separate trial ({{topic:devenv}}) — a useful reminder that an autonomous design's dependencies are wider
 than its diagram.

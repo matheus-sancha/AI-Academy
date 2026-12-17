@@ -42,7 +42,7 @@ The model doesn't receive three tidy boxes. It receives one run of text and pred
 ({{topic:llm}}), so you make the boundaries visible yourself. Microsoft recommends clear separators, such as
 a line of `---`, between your request and the content it applies to.
 
-## In practice at Technik
+## In practice at In Company
 
 You paste the text of quality notification `300001234` into Copilot Chat and type *"Summarise this QN."*
 What's in play:

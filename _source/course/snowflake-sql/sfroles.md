@@ -1,7 +1,7 @@
 ## TL;DR
 
 Snowflake grants **privileges to roles** and **roles to users**, and every object is owned by one role. An
-agent gets a **dedicated, read-only role** of its own: Technik's is `TECHNIK_AGENT_RO`, holding usage of one
+agent gets a **dedicated, read-only role** of its own: In Company's is `TECHNIK_AGENT_RO`, holding usage of one
 warehouse, one database and one schema, and `SELECT` on exactly the objects its tools read, views wherever a
 rule lives. Never a person's
 role, never an admin role. What the agent can reach is every privilege on every role its user holds, so
@@ -65,7 +65,7 @@ the query needs `USAGE` on a warehouse, which "enables using a virtual warehouse
 executing queries on the warehouse", resuming it first if it auto-resumes. `OPERATE` is a separate
 privilege, to start, stop or suspend a warehouse, and a reader does not need it.
 
-## In practice at Technik
+## In practice at In Company
 
 The assistant's role, built by an administrator using `USERADMIN` and `SECURITYADMIN`:
 

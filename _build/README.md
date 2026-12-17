@@ -22,7 +22,7 @@ whether upstream `copilot-studio-skills` has released past `skills_pin` — live
 | Source | Built page |
 |---|---|
 | `_source/<level>.md`: one roadmap per level; these own module and topic ids, titles, flags and links (format at the top of `build.py`) | `<level>.html` |
-| `_source/course/scenario.md`: the Technik reference scenario, shared by every level | `course/scenario/index.html` |
+| `_source/course/scenario.md`: the In Company reference scenario, shared by every level | `course/scenario/index.html` |
 | `_source/course/<module>/overview.md`: module overview (optional) | `course/<module>/index.html` |
 | `_source/course/<module>/<topic-id>.md`: lesson body only; the title and "Go deeper" links come from the roadmap | `course/<module>/<topic-id>.html` |
 | `_source/course/<module>/<topic-id>.pt-BR.md`: optional translation (may start with `---` / `title: …` / `---`) | `course/<module>/<topic-id>.pt-BR.html` |

@@ -82,9 +82,9 @@ does not replicate every channel behaviour: timer and inactivity triggers may no
 debugger, not a test suite: keep a written list of questions from day one, because that list becomes your
 evaluation set ({{topic:testsets}}).
 
-## In practice at Technik
+## In practice at In Company
 
-In a new chat in Preview, ask the Technik Production Assistant:
+In a new chat in Preview, ask the In Company Production Assistant:
 
 > *What's the latest released revision of drawing `DU700001042`, and which ECN changed it?*
 

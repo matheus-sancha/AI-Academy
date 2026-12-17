@@ -1,6 +1,6 @@
 ## TL;DR
 
-A fine-tuning file is a list of examples, one per line, in the shape the method expects. For SFT each line is a `messages` conversation ending in the answer you want, and you upload a `training.jsonl` and a `validation.jsonl`. The shape is the easy part. Microsoft's guidance on the hard part is short: examples must be **accurate, consistent and representative**, duplicates, gaps, bias and sensitive information are inspected before upload, and the final test set stays out of training entirely. Most of what makes a Technik file safe, such as splitting by event, auditing labels and leaving out text that gives orders, is this course's position and is marked as one.
+A fine-tuning file is a list of examples, one per line, in the shape the method expects. For SFT each line is a `messages` conversation ending in the answer you want, and you upload a `training.jsonl` and a `validation.jsonl`. The shape is the easy part. Microsoft's guidance on the hard part is short: examples must be **accurate, consistent and representative**, duplicates, gaps, bias and sensitive information are inspected before upload, and the final test set stays out of training entirely. Most of what makes an In Company file safe, such as splitting by event, auditing labels and leaving out text that gives orders, is this course's position and is marked as one.
 
 ## Why it matters
 
@@ -35,7 +35,7 @@ Three roles follow. The **training** file is what the model learns from. The **v
 The pages stop at the checks above, so what follows is this course's position. Split by event, not by row, so near-duplicate records land on the same side. Audit the labels by having a second person relabel a sample. Remove personal data you do not need. Keep a record of where each example came from. Leave out text that is addressed to a model. The pages say nothing about whether extra fields beside `messages` are accepted, so a provenance record is safest kept in a separate file keyed by line number.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The set for the classifier in {{topic:decide}} comes from about 520 closed quality notifications, with a description and a defect type a person chose. The figure is invented. Here is what each rule does to it.
 

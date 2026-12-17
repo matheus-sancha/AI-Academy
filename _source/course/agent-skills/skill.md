@@ -8,7 +8,7 @@ hold a lot of procedure without paying for all of it on every turn.
 
 ## Why it matters
 
-Instructions are read on every turn ({{topic:instructions}}). Put Technik's QN write-up format in them and
+Instructions are read on every turn ({{topic:instructions}}). Put In Company's QN write-up format in them and
 every question carries it, including *what PPE do I need in coating?*, which has nothing to do with quality
 notifications. Do that for four or five procedures and the instructions become thousands of tokens of
 mostly irrelevant detail, re-sent with every message and competing with the rules that actually matter
@@ -30,7 +30,7 @@ file, `SKILL.md`:
 ```markdown
 ---
 name: qn-write-up
-description: Drafts a quality notification write-up in Technik's format from a described defect. Use when someone has found a defect and wants it written up as a QN.
+description: Drafts a quality notification write-up in the In Company format from a described defect. Use when someone has found a defect and wants it written up as a QN.
 ---
 
 ## Steps
@@ -85,9 +85,9 @@ from blank, or generating one with AI. Microsoft also notes that building, testi
 this harness may consume Copilot Credits.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant's one skill is `qn-write-up`. It earns its place on every count that makes
+The In Company Production Assistant's one skill is `qn-write-up`. It earns its place on every count that makes
 something a skill rather than an instruction ({{topic:skillsvs}}):
 
 | | The QN write-up |

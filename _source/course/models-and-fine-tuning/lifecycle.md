@@ -46,11 +46,11 @@ The page's limitations are operational. "An adapter isn't interchangeable across
 Neither overview says whether a Managed Training job trains all of a model's weights or an adapter. They name adapters only when describing the managed-compute and Fireworks deployment options. Neither describes pre-training or the order in which providers run their stages, so treat those as general background. The video the roadmap lists was not watched, and nothing here depends on it.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 Take three requests that all arrive as "fine-tune it".
 
-| Request | Signal Technik can produce | Verdict |
+| Request | Signal In Company can produce | Verdict |
 |---|---|---|
 | Fill the defect type on a quality notification from its description | Hundreds of descriptions with a defect type a person chose | **SFT** fits: it is a demonstration |
 | Make the QN write-up shorter | Pairs of drafts where an engineer prefers one | The shape is **DPO**, but a skill holds the template and costs nothing to change ({{module:agent-skills}}) |
@@ -58,7 +58,7 @@ Take three requests that all arrive as "fine-tune it".
 
 The first request is the one this module follows. RFT would score the label with an exact-match grader, but a task with one correct answer is already fully described by demonstrations. That reading is this course's position, not a statement on either page.
 
-The Production Assistant runs on `gpt-4.1-mini` ({{topic:deploytypes}}), which lists SFT and DPO, so a classifier could start from the same family. For the training type, Technik should pick **Standard** until someone with authority says a QN description, which can name a customer's project, may leave the region.
+The Production Assistant runs on `gpt-4.1-mini` ({{topic:deploytypes}}), which lists SFT and DPO, so a classifier could start from the same family. For the training type, In Company should pick **Standard** until someone with authority says a QN description, which can name a customer's project, may leave the region.
 
 <!-- unknown since=2026-11 -->
 Nobody has run a job, and the pages do not say what a quality notification's description may contain. The labels used across this module, `porosity`, `lack of fusion`, `crack`, `dimensional`, `undercut` and `other`, are the seed's `DEFECT_TYPE` values, lower-cased, plus a way to decline.

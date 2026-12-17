@@ -1,6 +1,6 @@
 ## What this module is for
 
-{{module:copilot-studio-basics}} built the Technik Production Assistant and kept saying *"that line belongs in
+{{module:copilot-studio-basics}} built the In Company Production Assistant and kept saying *"that line belongs in
 the instructions."* This module is about writing them: what goes in them, the format they take, how to
 make them survive real questions, and the line between what an agent produces and how it goes about it.
 
@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-The Technik Production Assistant's instructions are rewritten four times, once per lesson.
+The In Company Production Assistant's instructions are rewritten four times, once per lesson.
 
 {{topic:instructions}} sorts what it already has: a creation-time draft, plus a line added for each thing
 that went wrong — the invented Inconel thickness, the revision quoted from a printed SWI, the QN template
@@ -91,7 +91,7 @@ Copilot harness — a safety margin, not a known wall ({{topic:writinginstructio
 </details>
 
 <details>
-<summary>4. Which section does each of these belong in? (a) "Given a QN number, draft a write-up in Technik's format." (b) "If the work order tool returns nothing, say so and do not retry." (c) "95% of answers cite a document." (d) "Never state a torque value unless quoted from a released document."</summary>
+<summary>4. Which section does each of these belong in? (a) "Given a QN number, draft a write-up in the In Company format." (b) "If the work order tool returns nothing, say so and do not retry." (c) "95% of answers cite a document." (d) "Never state a torque value unless quoted from a released document."</summary>
 
 (a) is a **task**: it answers *what does it produce*, and names its input. (b) is an **instruction**: it
 answers *what does it do next*. (d) is a **rule**, and should carry its reason — a remembered value can be

@@ -89,12 +89,12 @@ An agent built in Microsoft 365 Copilot can be **copied to Copilot Studio**, pre
 configuration and instructions. So outgrowing Agent Builder costs you a copy, not a rebuild — which
 makes it a safe place to start something you suspect will grow. The documented path runs upward only.
 
-## In practice at Technik
+## In practice at In Company
 
 Build one slice of the Production Assistant here, in an hour, and let it succeed.
 
 Take the *engineering questions* capability: *"which document covers weld prep inspection, and what
-does it say about acceptance criteria?"* Attach the Technik standards in SharePoint and the controlled
+does it say about acceptance criteria?"* Attach the In Company standards in SharePoint and the controlled
 documents. Write instructions that tell it to answer only from those sources, to cite the document
 number, and to say plainly when it has nothing rather than reasoning its way to an answer. Test it.
 It works — and that is one of the assistant's seven capability areas, genuinely delivered, with no

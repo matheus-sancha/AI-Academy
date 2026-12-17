@@ -78,7 +78,7 @@ copy, filled in once.
 
 ```markdown
 <role>
-You answer questions about Teamcenter controlled documents and released revisions for Technik's
+You answer questions about Teamcenter controlled documents and released revisions for In Company's
 production planners, quality and manufacturing engineers, and supervisors at Plants 1 and 2.
 </role>
 
@@ -108,7 +108,7 @@ because a file diffs in review and a string in a function does not.
 
 One line per case, eight in all: a question, the answer a correct agent gives, the tool calls it should make and the
 facts its answer must contain. The cases name `get_revision_status` before stage 2 builds it, which is deliberate.
-They are the questions Technik's planners and engineers would ask, sorted by what each tests: four happy paths, a
+They are the questions In Company's planners and engineers would ask, sorted by what each tests: four happy paths, a
 trap, two abstentions and an out-of-scope request ({{topic:evalstrategy}}, {{topic:testsets}}). The capstone's questions
 differ from the ones Intermediate asks its own agent, because three were rewritten to fit the three tools you will
 build.
@@ -123,7 +123,7 @@ cd agent
 uv run main.py
 ```
 
-## In practice at Technik
+## In practice at In Company
 
 You finish this stage holding a repository whose first commit contains these files, and nothing the reader of your
 pull request would need to guess at:

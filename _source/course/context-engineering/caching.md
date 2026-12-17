@@ -32,7 +32,7 @@ the chat completions response". In VS Code, the Cache Explorer serves the same p
 prompt cache hit rates and token usage".
 <!-- /volatile -->
 
-## Where it fits at Technik
+## Where it fits at In Company
 
 The capstone's prefix is already in the right order: the instructions file, the three tool
 definitions, then the server's own description, with only the question varying per call. Nothing has

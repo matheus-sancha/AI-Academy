@@ -81,7 +81,7 @@ Two mechanisms bound the loop. Function invocation is "Enabled with a configurab
 iteration limit", and looping is "Optional bounded re-invocation driven by evaluators or predicates" —
 which is the maker-checker shape from {{topic:planning}}. Neither has a documented default number.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's agent is a plain Agent Framework agent rather than the packaged harness, so its loop
 controls are two lines of configuration:

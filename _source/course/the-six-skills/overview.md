@@ -37,7 +37,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One build, the Technik Production Assistant, seen through the toolchain instead of stage by stage.
+One build, the In Company Production Assistant, seen through the toolchain instead of stage by stage.
 
 {{topic:sixoverview}} sets out what each of the six produces for the assistant: a brief with the supervisors'
 words in it, a tool plan with a **Check** line on the Snowflake connector, `qn-write-up` as a package, and 25

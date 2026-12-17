@@ -33,9 +33,9 @@ Snowflake's managed server also declines DCR
 ({{topic:sfmcp}}). Three surfaces, three answers, none of them the spec's — the useful fact to carry
 out of this lesson.
 
-## At Technik
+## At In Company
 
-Technik's server is internal and Technik publishes nothing to other organizations, so it is not
+In Company's server is internal and In Company publishes nothing to other organizations, so it is not
 eligible. That is right rather than a gap: certification does not measure whether a server is good,
 only whether it is safe to list.
 

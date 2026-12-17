@@ -63,7 +63,7 @@ still run these flows by using the Test panel*. Your test passes for a reason th
 The only check that catches all three rows is a real conversation by an account like your users': same groups,
 same SharePoint access, no special roles. A tester from each user group in the brief is better.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant is shared with four security groups, one per user group in the brief: planners,
 quality engineers, manufacturing engineers and supervisors. Nobody is shared by name.
@@ -82,7 +82,7 @@ The agent did the right thing, abstaining rather than inventing ({{topic:citatio
 
 Two decisions came out of it. The quality site's owner granted planners read access to released work
 instructions, which was an access decision, not an agent one. And one person from each of the four
-user groups became a named tester in *Technik Agents Test* ({{topic:envs}}), so the next change is tried by
+user groups became a named tester in the *In Company Agents Test* environment ({{topic:envs}}), so the next change is tried by
 every group before anyone else sees it.
 
 ## Design guidance

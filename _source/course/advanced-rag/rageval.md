@@ -43,7 +43,7 @@ retrieval results for each search algorithm, `top_k` and chunk size you want to 
 scores best.
 <!-- /volatile -->
 
-*Adapted from the document retrieval example on the RAG evaluators page, for one Technik question:*
+*Adapted from the document retrieval example on the RAG evaluators page, for one In Company question:*
 
 ```python
 # Written by a person: 0 = irrelevant, 4 = the answer.
@@ -88,7 +88,7 @@ questions change. For agentic retrieval it adds tool selection accuracy, tool ca
 article this lesson does not cover. Its responsible-AI section adds content safety, protected material, indirect prompt
 injection and privacy ({{topic:ctxsecurity}}).
 
-## In practice at Technik
+## In practice at In Company
 
 Build the set in three groups: questions with a governing document, questions where near neighbours compete, and
 questions with no answer. Four rows from the scenario:

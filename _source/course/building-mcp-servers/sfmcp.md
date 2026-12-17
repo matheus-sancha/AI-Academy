@@ -10,7 +10,7 @@ needs to be granted for each tool."
 
 ## Why it matters
 
-Technik's Teamcenter and SAP data is already replicated into Snowflake ({{module:snowflake-sql}}), so
+In Company's Teamcenter and SAP data is already replicated into Snowflake ({{module:snowflake-sql}}), so
 before writing another line of server code there is a question worth asking: why write a server at
 all? The answer is not "because ours is better". It is that the two designs answer *who is asking*
 differently, and that decides which one your organization can govern.
@@ -101,7 +101,7 @@ the defaults are pessimistic rather than safe: `GENERIC` and `CORTEX_AGENT_RUN` 
 `readOnlyHint: false` and `destructiveHint: true`, so a read-only tool advertises itself as
 destructive until you say otherwise.
 
-## In practice at Technik
+## In practice at In Company
 
 Set the capstone's server beside a managed one and the trade is clear.
 
@@ -116,9 +116,9 @@ arriving in a new place, and a real decision rather than an oversight. Exposing 
 would also hand the model arbitrary SQL under that role, where the capstone hands it three
 statements it cannot rewrite.
 
-Where the managed server wins outright is the half Technik's server cannot do at all: Cortex Search
+Where the managed server wins outright is the half In Company's server cannot do at all: Cortex Search
 over the controlled documents and Cortex Analyst over the semantic model ({{module:advanced-rag}}).
-The sensible end state is both — Technik's server for the narrow, audited Teamcenter lookups, a
+The sensible end state is both — In Company's server for the narrow, audited Teamcenter lookups, a
 managed server for the governed analytical questions, each with its own role.
 
 <!-- unknown since=2026-11 -->

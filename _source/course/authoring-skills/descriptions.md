@@ -56,7 +56,7 @@ is silent on it. **Grammatical person** is unaddressed everywhere, so whether a 
 when two descriptions both match is documented nowhere: Copilot Studio describes the single-match case
 and says nothing about multiple matches or conflicts.
 
-The conventions below are therefore Technik's, chosen because they are cheap and testable — not
+The conventions below are therefore In Company's, chosen because they are cheap and testable — not
 because a vendor prescribes them. If one stops working, change it.
 <!-- /unknown -->
 
@@ -91,7 +91,7 @@ cause the skill to silently fail to load", and so does a namespace prefix like `
 A person choosing from the `/` menu reads the name too, so it carries some triggering weight — but
 write it as an identifier and put the signal in the description.
 
-## In practice at Technik
+## In practice at In Company
 
 The document-revision skill sits beside two that already exist, `qn-write-up` and `wo-delay-note`
 ({{topic:createskill}}). Its description has to beat both on a revision request and lose to both
@@ -100,7 +100,7 @@ otherwise:
 ```yaml
 name: document-revision
 description: >-
-  Drafts the next revision of a Technik controlled document (SWI, LWI, SOP, TDS)
+  Drafts the next revision of an In Company controlled document (SWI, LWI, SOP, TDS)
   from a released ECN, with the change summary and the affected sections. Use when
   someone asks to revise, re-issue or bump a work instruction or procedure, or to
   apply an ECN to a document. Not for looking up a document's current revision or

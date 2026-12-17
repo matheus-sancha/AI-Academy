@@ -28,10 +28,10 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
-The agent is the **Technik Production Assistant**, in Teams. You ask it about work order `100004521`,
+The agent is the **In Company Production Assistant**, in Teams. You ask it about work order `100004521`,
 held up by a quality notification, and about the inspection that applies. The answer cites work
 instruction `SWI70000318` for one half and has nothing to cite for the other. Then you ask it something
 it was told not to decide.

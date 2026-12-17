@@ -54,7 +54,7 @@ Neither page mentions AI Builder, prompts, content filters, malformed JSON or AI
 
 Sort those into two kinds. A **thrown** failure is a call that errors or times out. A catch handles it, perhaps after a retry. A **returned** failure is a step that succeeds with an unusable answer: an empty string, JSON that doesn't parse, a field that is blank. No scope sees it. Write the check that does, straight after the step, and send what fails it to a person.
 
-## In practice at Technik
+## In practice at In Company
 
 The certificate flow from {{topic:docproc}}, with every failure given a home:
 

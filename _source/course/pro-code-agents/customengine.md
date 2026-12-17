@@ -77,7 +77,7 @@ orchestrators, calls Agent Framework "the Agent Framework SDK (formerly Semantic
 column "Teams AI" over prose about the Teams SDK. Take the routes and constraints from it, and take
 product names from each product's own documentation.
 
-## In practice at Technik
+## In practice at In Company
 
 Getting the capstone into Teams for the four user groups runs straight into its identity design. The
 agent reaches the MCP server through a Foundry toolbox signed in as its **Entra Agent ID**, and the

@@ -73,9 +73,9 @@ When a model is blocked, the GitHub Copilot harness says so with an error code r
 failure: `MODEL_CONSENT_DENIED`, `CROSS_GEO_NOT_ALLOWED`, or `DEPLOYMENT_NOT_FOUND` for one that has been
 retired or removed ({{topic:tenantvaries}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant does seven things of quite different difficulty. It has one model, so:
+The In Company Production Assistant does seven things of quite different difficulty. It has one model, so:
 
 - the most frequent requests are lookups — *"What's the status of work order `100004521`?"* — and they are
   the most latency-sensitive;

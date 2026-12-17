@@ -97,7 +97,7 @@ Licensing is split too, which matters for planning: "Agent ID is available for a
 customers", but "Extending Microsoft Entra security features to agents requires Microsoft Agent 365"
 ({{topic:agent365}}, {{topic:costs}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's agent already has one of these. Deployed as a Foundry hosted agent, it reaches its MCP
 server through a toolbox whose connection authenticates as the agent's own Entra Agent ID
@@ -111,8 +111,8 @@ answers the other's question, and the read-only ceiling on the Snowflake side ha
 role ceiling Entra would impose anyway.
 
 Three practices follow. Name it so it reads as an agent in a log — the documented convention is
-"prefixing display names with the department or function", so `Agent-TechnikProduction`, nothing
-resembling a person. Give it a sponsor accountable for *why it exists*, which at Technik is the
+"prefixing display names with the department or function", so `Agent-InCompanyProduction`, nothing
+resembling a person. Give it a sponsor accountable for *why it exists*, which at In Company is the
 Production Assistant's owner rather than whoever deployed it. And drop client secrets, since the
 guidance is to "prefer federated identity credentials (managed identities) or certificates", which
 also removes something {{topic:connrefs}} would have to rotate.

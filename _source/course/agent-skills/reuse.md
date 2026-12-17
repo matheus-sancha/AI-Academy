@@ -78,9 +78,9 @@ The last row is the honest gap. A skill is a portable Markdown procedure. On the
 equivalents are a prompt, which the standard harness can draw from a prompt library, or a flow. Neither is the
 open format, and neither moves to VS Code ({{topic:openformat}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness and holds `qn-write-up` as a skill. Technik
+The In Company Production Assistant is on the GitHub Copilot harness and holds `qn-write-up` as a skill. In Company
 also runs a **shop-floor help desk** on the standard harness, because its *Report a defect* conversation must
 collect the serial number, the operation and a photo in that order before anything else happens.
 
@@ -92,7 +92,7 @@ The help desk now wants to offer a QN write-up at the end of that conversation. 
 | Copy the write-up procedure into an AI Builder prompt | Works today; two copies of the procedure from then on |
 | Connect the help desk to the Production Assistant | One copy; depends on the unknown above |
 
-Technik's choice: test the third. If a standard-harness agent cannot connect to a GitHub Copilot harness agent,
+In Company's choice: test the third. If a standard-harness agent cannot connect to a GitHub Copilot harness agent,
 fall back to the second, generate the prompt's text from the skill's `SKILL.md` in the repository, and record
 the duplication where the next maintainer will see it.
 

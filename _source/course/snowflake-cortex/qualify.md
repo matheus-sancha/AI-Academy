@@ -8,7 +8,7 @@ numbers. And `QUALIFY` is Snowflake's syntax, not ANSI's.
 
 ## Why it matters
 
-`V_WORK_ORDER_OPERATIONS` hides Technik's double-confirmation flaw with one `QUALIFY` clause, and the efficiency tool
+`V_WORK_ORDER_OPERATIONS` hides In Company's double-confirmation flaw with one `QUALIFY` clause, and the efficiency tool
 reads 88.9% and not 110.9% because of it. Two things follow. Something has to check that the view still hides what it
 should, because a view that quietly handles a flaw also hides when the flaw changes. And agents are often asked for more
 than one row: hours to date, a recent average, a share. Those depend on a frame and on how ties fall, and a wrong choice
@@ -55,7 +55,7 @@ partition's edge: the page's moving average over a short history has a window "o
 A partition plus a frame gives a running total that resets in each group. An empty `OVER ()` is valid and puts one
 total on every row, and `RATIO_TO_REPORT(x) OVER (PARTITION BY ...)` divides each value by its partition's sum.
 
-## In practice at Technik
+## In practice at In Company
 
 **Auditing what the view hides.** Run against the raw table, this lists every operation that was confirmed more than
 once:

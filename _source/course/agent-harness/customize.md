@@ -92,7 +92,7 @@ front matter can declare `name`, `description`, `tools`, `handoffs`, `user-invoc
 only those tools are available", and on the Copilot harness "the agent's instructions are added to your
 custom instructions and take precedence if they conflict" — the one precedence rule you are given.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone repository ships `.vscode/mcp.json` and nothing else for agents, and the gap is
 instructive. Its single most dangerous property is invisible: it is **two** uv projects, because Agent
@@ -112,7 +112,7 @@ A custom agent is the right shape for the review job nobody wants: given a chang
 which stage page and which lesson describe it. Give it `tools: ['read', 'search']` and it cannot edit
 anything while it answers, which makes the answer safe to ask for casually.
 
-What Technik should not do is reach for a prompt file for any of it. The repository is worked on from
+What In Company should not do is reach for a prompt file for any of it. The repository is worked on from
 more than one harness, and a prompt file would run for exactly one of them.
 
 ## Design guidance

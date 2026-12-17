@@ -107,7 +107,7 @@ notification is only available "from servers that declared `"listChanged": true`
 capability", and delivery is **best effort** — "There are no guarantees that every notification will
 be sent or received […] Clients should also rely on polling."
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's Teamcenter server is one `MCPServer` object with three tools and no session state at
 all. Its constructor carries the one thing a client reads before any tool:
@@ -116,7 +116,7 @@ all. Its constructor carries the one thing a client reads before any tool:
 
 ```python
 mcp = MCPServer("technik-teamcenter", instructions=(
-    "Read-only lookups in Technik's Teamcenter: controlled documents, the items each work order "
+    "Read-only lookups in the In Company Teamcenter: controlled documents, the items each work order "
     "operation uses, and whether a revision is the released one. It holds metadata, not document text."))
 ```
 

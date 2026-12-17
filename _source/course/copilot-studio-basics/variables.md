@@ -93,9 +93,9 @@ The **Reset Conversation** system topic clears global variables for the session,
 history the orchestrator reads ({{topic:conversation}}). Clearing that takes a **Clear variable values**
 node with *Conversation history for the current session*.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness and has no topics, so this is the
+The In Company Production Assistant is on the GitHub Copilot harness and has no topics, so this is the
 standard-harness design: the *Work order status* topic from {{topic:topics}}, with its variables.
 
 | Variable | Scope | Why |

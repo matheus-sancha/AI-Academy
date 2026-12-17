@@ -94,11 +94,11 @@ So come with what a slot can be tested against:
 The interview asks for artifacts just after the users slot, and reads them. If you are not the agent's user,
 the user's answers are the ones that pass, so book them for stage 1.
 
-## In practice at Technik
+## In practice at In Company
 
 Before stage 1 of the Production Assistant build, the checklist reads:
 
-- **Agent**: *Technik Production Assistant*, created on the GitHub Copilot harness in the engineer's developer
+- **Agent**: *In Company Production Assistant*, created on the GitHub Copilot harness in the engineer's developer
   environment, inside a custom solution. Nothing else is in the environment.
 - **Toolchain**: six skills from the {{skills-version}} release page, six rows in the panel, and the router
   answering in a new chat.

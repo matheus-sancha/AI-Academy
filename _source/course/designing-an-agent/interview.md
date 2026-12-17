@@ -81,7 +81,7 @@ This is the rule that is easiest to break with good intentions. Turning a rambli
 feels like doing the job. It also throws away the part that binds: the qualifier, the example, the word they
 chose instead of the obvious one. Whoever writes the instructions or the tests later cannot get it back.
 
-## In practice at Technik
+## In practice at In Company
 
 The tone question above went to a supervisor and a quality engineer together. The supervisor picked **A**. The
 quality engineer used the escape hatch:

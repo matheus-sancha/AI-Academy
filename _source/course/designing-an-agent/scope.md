@@ -80,7 +80,7 @@ connected one, and how the hand-off carries context, is {{topic:connected}}'s jo
 sure of is that the question was asked before the build, because the answer decides how the instructions and
 the evaluation set are divided.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's three slots, after the interview.
 

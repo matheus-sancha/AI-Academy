@@ -77,16 +77,16 @@ reminds you of them, or whether an agent's settings are validated before deploym
 connections are. Run one deployment to a test environment and look.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's *Production Assistant* promotes through one pipeline.
+In Company's *Production Assistant* promotes through one pipeline.
 
 | Part | Setting |
 |---|---|
-| Host | *Technik Pipelines Host*, a production environment used for nothing else |
+| Host | *In Company Pipelines Host*, a production environment used for nothing else |
 | Development | Each engineer's own developer environment, linked to the pipeline |
-| Stage 1 | *Technik Agents Test*, a sandbox, no approval |
-| Stage 2 | *Technik Agents*, with a delegated deployment approved by a manufacturing engineer other than the one deploying |
+| Stage 1 | *In Company Agents Test*, a sandbox, no approval |
+| Stage 2 | *In Company Agents*, with a delegated deployment approved by a manufacturing engineer other than the one deploying |
 | Deploying identity | A service principal, so the owner of the connection references is not a person who may leave |
 | Licensing | The test and production environments are managed |
 
@@ -99,8 +99,8 @@ The second is what the pipeline never sees. The capstone's agent and server are 
 release workflow in {{topic:stageship}}, and no pipeline here deploys them. A release of the low-code
 assistant and a release of the server behind it are two events, and someone has to decide which goes first.
 
-Technik's one manual rule: nothing is promoted to production until the evaluation set from
-{{topic:testsets}} has been run in *Technik Agents Test* by hand, because no pipeline stage runs it.
+In Company's one manual rule: nothing is promoted to production until the evaluation set from
+{{topic:testsets}} has been run in the *In Company Agents Test* environment by hand, because no pipeline stage runs it.
 
 ## Design guidance
 

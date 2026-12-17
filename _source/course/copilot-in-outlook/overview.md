@@ -39,12 +39,12 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 One job carries the module. Three controlled documents are past their review date: `SOP70000114`
 *Engineering Change Notification Process*, `SWI70000318` *Cladding Preparation and Inspection* and
-`TDS70000044`, a technical datasheet. Technik's document controller has to get each one reviewed. A
+`TDS70000044`, a technical datasheet. In Company's document controller has to get each one reviewed. A
 reply-all thread about them has run to twenty-three messages. The controller summarises it, writes to
 the owners, catches up after a week away, and finds where Copilot's reach ends. Only the documents and
 the mail about them are used. No system data is involved.
@@ -80,7 +80,7 @@ older messages. Turn it on before you need it, and teach it in its settings with
 </details>
 
 <details>
-<summary>4. Technik's document control team shares a mailbox. Copilot's summary button doesn't appear there. Why not, and what do you do?</summary>
+<summary>4. In Company's document control team shares a mailbox. Copilot's summary button doesn't appear there. Why not, and what do you do?</summary>
 
 Microsoft says Copilot in Outlook works only on your primary mailbox, not on shared, delegate, group or
 archive mailboxes. It also can't read mail encrypted with S/MIME or Double Key Encryption. Read those

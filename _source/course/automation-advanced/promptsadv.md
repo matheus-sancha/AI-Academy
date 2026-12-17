@@ -56,9 +56,9 @@ The settings panel also lists **Record retrieval**, the number of records retrie
 
 The overview adds that prompts need Copilot Credits and may face usage limits or capacity throttling, with no numbers. The settings page says prompts consume credits whatever a model's release stage, and that Power Apps and Power Automate draw AI Builder credits first, which Copilot Studio does not ({{topic:aibuilder}}). Both pages describe the standard harness.
 
-## In practice at Technik
+## In practice at In Company
 
-Technik has two prompts in its certificate and document work, and each wants different settings.
+In Company has two prompts in its certificate and document work, and each wants different settings.
 
 | | *Summarise revision change* | *Read a certificate field* |
 |---|---|---|
@@ -68,7 +68,7 @@ Technik has two prompts in its certificate and document work, and each wants dif
 | Moderation | Moderate | Moderate |
 | Output | JSON with `acceptance_criteria_changed` ({{topic:prompts}}) | JSON with value and unit |
 
-The summary prompt reads the work instruction's changes, so there is nothing for a stricter level to filter. A near-miss write-up describing an injury is the case the page's Low example points at. Technik has none in its data, so no prompt here is set to Low.
+The summary prompt reads the work instruction's changes, so there is nothing for a stricter level to filter. A near-miss write-up describing an injury is the case the page's Low example points at. In Company has none in its data, so no prompt here is set to Low.
 
 Two habits follow from the page's silence. A **regression set**, the ten sample certificates for the reading prompt and a few past revisions for the summary prompt, is run again after any model change, because the pages say models are updated and give no pin. And every model step is followed by code that checks it, as {{topic:detvsagentic}} argues, so a changed answer lands on a test.
 

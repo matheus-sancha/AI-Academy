@@ -26,9 +26,9 @@ the agent reads it and produces a new version.
 The standard harness does not list file work among its strengths; if you need a document from a
 standard-harness agent, you build it, usually in a flow.
 
-## Where it fits at Technik
+## Where it fits at In Company
 
-Someone asks the Technik Production Assistant for *every open cladding QN on `PRJ-2031`, as a
+Someone asks the In Company Production Assistant for *every open cladding QN on `PRJ-2031`, as a
 spreadsheet*. The QN tool returns rows; the harness writes the `.xlsx`. No skill, no script, no flow. The
 same applies to *"turn `SOP70000101` into a five-slide briefing"*.
 

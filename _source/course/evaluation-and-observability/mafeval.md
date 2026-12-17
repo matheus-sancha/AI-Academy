@@ -77,7 +77,7 @@ Foundry evaluator in one call give two. The arguments that matter:
 For a workflow, `evaluate_workflow` evaluates each sub-agent and the final output, with the per-agent
 counts in `sub_results`.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's graders are one custom check and two built-in ones. `facts_present` reads each case's
 `must_include` list from the dataset, where `"a|b"` accepts either wording.

@@ -67,7 +67,7 @@ The fourth criterion is the one that settles close calls. Something needed on mo
 instructions, where it is always present; something needed rarely is cheaper as a skill, where it is
 present only when asked for.
 
-## In practice at Technik
+## In practice at In Company
 
 Run the assistant's candidate behaviours through the split:
 

@@ -45,7 +45,7 @@ meant.
 **Irrelevant context hurts.** A document that does not answer the question doesn't leave the answer
 unchanged. It gives the model more plausible-looking material to be distracted by. More is not better.
 
-## In practice at Technik
+## In practice at In Company
 
 A realistic chat with work instruction `SWI70000318` attached:
 

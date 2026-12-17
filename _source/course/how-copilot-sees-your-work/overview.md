@@ -32,7 +32,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example comes from Technik, the fictional manufacturer this course is built around. See the
+Every example comes from In Company, the fictional manufacturer this course is built around. See the
 [scenario](../scenario/index.html) for the company and its documents.
 
 Most examples turn on one work instruction, `SWI70000318`, *Cladding Preparation and Inspection*. It's

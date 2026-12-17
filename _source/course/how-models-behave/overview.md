@@ -19,7 +19,7 @@ sees, and why it invents things are not repeated here. {{module:getting-oriented
 minutes first, but nothing here depends on it.
 
 Allow about 90 minutes. Nothing here needs a Copilot Studio environment or Snowflake access; the
-module is concepts, with worked examples from Technik.
+module is concepts, with worked examples from In Company.
 
 ## What you will be able to do
 
@@ -38,10 +38,10 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Every example uses Technik, the fictional manufacturer the whole course is built around. See the
+Every example uses In Company, the fictional manufacturer the whole course is built around. See the
 [scenario](../scenario/index.html) for the company, its systems, documents and data.
 
-You are not building anything yet. You are sizing the raw material the Technik Production Assistant
+You are not building anything yet. You are sizing the raw material the In Company Production Assistant
 will be made of: counting the tokens in a work instruction before it goes anywhere near a prompt, and
 watching the same one-sentence summary of a work instruction come back differently at different temperatures.
 
@@ -74,9 +74,9 @@ as reading a work order status back to a planner.
 <summary>3. When is fine-tuning the right answer to a business problem?</summary>
 
 Rarely, and almost never as a first move. Fine-tuning teaches a model a *style*, a *format* or a
-narrow *classification* — not facts, which change. If Technik wants quality notifications classified
+narrow *classification* — not facts, which change. If In Company wants quality notifications classified
 into its own defect taxonomy, thousands of times a day, with labelled history to learn from, that is
 a genuine fine-tuning candidate, and {{module:models-and-fine-tuning}} works through exactly that
-decision. If Technik wants answers about its current documents, fine-tuning is the wrong tool: the
+decision. If In Company wants answers about its current documents, fine-tuning is the wrong tool: the
 documents change, and a fine-tuned model cannot cite.
 </details>

@@ -83,7 +83,7 @@ package is code your agent runs on your users' data. Before shipping one, read i
 questions: what does it read, what does it write, and does anything in it try to reach the network? A script
 you cannot explain is not ready to ship.
 
-## In practice at Technik
+## In practice at In Company
 
 An inspector attaches the ultrasonic thickness readings for the overlay on `XT-V2-1042`, a CSV with 140
 measurement points, and asks whether the bore meets `SWI70000318`. Section 5 requires the finished overlay to be

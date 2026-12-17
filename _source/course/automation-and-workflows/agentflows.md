@@ -71,7 +71,7 @@ Copilot Credits, even from the test panel ({{topic:aibuilder}}).
 Agent flows live in solutions, which give them drafts, versions, export and import ({{topic:solutions}}).
 An existing cloud flow can be converted into one, one-way.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant runs on the GitHub Copilot harness ({{topic:chooseharness}}), so its own flows are
 workflows. The agent-flow version below is the standard-harness design, behind the *Work order status*

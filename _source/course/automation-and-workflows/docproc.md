@@ -69,7 +69,7 @@ specification. Review is a status and a named person, not an email to a shared m
 Store extracted identifiers as **text**. A number column drops leading zeros and rejects identifiers with
 letters in them.
 
-## In practice at Technik
+## In practice at In Company
 
 Supplier material certificates arrive as PDFs in a SharePoint library, one per heat of material. Quality
 inspects each one before the material is accepted. {{topic:aibuilder}} chose a custom document processing model
@@ -80,7 +80,7 @@ for them, because every supplier's layout differs. This is the cloud flow around
 | Trigger | A file is created in *Incoming certificates* |
 | Extract | Custom model returns `SupplierName`, `CertificateNo`, `HeatNo`, `Grade`, `YieldStrength`, `TensileStrength`, `Elongation` |
 | Confidence | Any field below **0.80** is added to `FlaggedFields` |
-| Validate | Required fields present. `CertificateNo` not already registered. `Grade` and the strength minimums match Technik's purchase specification for the bar. Tensile strength above yield strength |
+| Validate | Required fields present. `CertificateNo` not already registered. `Grade` and the strength minimums match In Company's purchase specification for the bar. Tensile strength above yield strength |
 | Record | A row in the *Certificate register*, status **Needs review** with the reasons, or **Ready for sign-off** |
 | Review | A quality inspector opens the certificate beside the row and signs off. Only then is the status **Accepted** |
 

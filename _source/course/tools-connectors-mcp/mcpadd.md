@@ -62,9 +62,9 @@ there. So:
 - watch for overlap — if the server offers a revision lookup and you built one, one of them has to go;
 - check the activity trace on a few real questions to see which tool is actually being chosen.
 
-## In practice at Technik
+## In practice at In Company
 
-Picture an existing MCP server added to the Technik Production Assistant alongside
+Picture an existing MCP server added to the In Company Production Assistant alongside
 `Get released revision`, the connector tool from {{topic:addconnector}}.
 The value is in the comparison.
 
@@ -80,7 +80,7 @@ for MCP — and the reason to be careful about what you point at.
 
 **The security questions are unchanged.** The server reaches a system with some identity, and that
 identity bounds what any prompt injection can achieve. {{module:building-mcp-servers}} builds
-Technik's own server and connects
+In Company's own server and connects
 it with `TECHNIK_AGENT_RO` for exactly this reason.
 
 > [!IMPORTANT]

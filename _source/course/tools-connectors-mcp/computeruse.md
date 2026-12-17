@@ -19,7 +19,7 @@ implications and its own set of supported targets. It is an area of rapid change
 documentation for current capabilities, limits and cost before planning anything around it.
 <!-- /volatile -->
 
-## Where it would fit at Technik
+## Where it would fit at In Company
 
 A supplier portal that publishes material certificates and offers no API, no feed and no export. A
 person logs in weekly and downloads PDFs. Computer use could do that, and the certificates then flow
@@ -30,7 +30,7 @@ Notice what the design does with it: computer use fetches a file, and everything
 ordinary automation. That is the pattern to aim for — use it at the edge, to get data *out* of a
 closed system, and never in the middle of a process where a misclick has consequences.
 
-What it should not do at Technik: anything in SAP or Teamcenter. Both are reachable through the
+What it should not do at In Company: anything in SAP or Teamcenter. Both are reachable through the
 Snowflake replication, and driving a screen to read data you can query is the wrong answer to a
 problem you have already solved.
 

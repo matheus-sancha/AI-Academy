@@ -48,9 +48,9 @@ risk as any rewrite: a date softened, a condition dropped. Read what changed.
 It's the same table as in Word ({{topic:wordmake}}): the more of the content is yours before Copilot
 starts, the less it can invent.
 
-## In practice at Technik
+## In practice at In Company
 
-The thread is summarised ({{topic:mailask}}), and Technik's document controller now writes to the three
+The thread is summarised ({{topic:mailask}}), and In Company's document controller now writes to the three
 owners.
 
 **The quick draft.** *"Remind the owners of SOP70000114, SWI70000318 and TDS70000044 that their review

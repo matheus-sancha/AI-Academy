@@ -55,7 +55,7 @@ not stated.
 
 Nothing in the criteria knows **your** facts. The grader can tell that an
 answer about a drawing revision is on topic, complete, and drawn from what a tool returned. It cannot tell that
-revision D is still *In Work* at Technik unless that is visible in the conversation it grades. *Correct for
+revision D is still *In Work* at In Company unless that is visible in the conversation it grades. *Correct for
 your business* is not one of the criteria.
 
 That is why the roadmap calls the question the entire lever. The grader judges the response **against the
@@ -101,7 +101,7 @@ correct *"I could not find that in my sources"* as a failure is not documented.
 
 Until that is known, read every refusal and abstention case by hand, whatever it scored.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's evaluation set includes this case:
 

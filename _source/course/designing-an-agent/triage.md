@@ -62,7 +62,7 @@ descriptions are similar. Two questions catch most unnecessary tools before they
 - **Could an existing tool return it?** A column added to a query is free on every turn that does not use it. A
   new tool is not.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's brief, triaged:
 

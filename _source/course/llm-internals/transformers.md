@@ -71,7 +71,7 @@ context has diminishing returns, and that source does not say where in the windo
 position as an empirical question for your own deployment.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 Take the question *"What is the acceptance limit for indications on sealing surfaces in `SWI70000318`?"* After
 retrieval, the sequence holds the agent's instructions, its tool definitions, the question and the passage from

@@ -122,7 +122,7 @@ the allowed values, no extra keys. It cannot guarantee that a value is true, and
 schema exactly. The supported subset has no `minimum`, so the platform cannot hold a range either, and a threshold
 such as the 485 MPa minimum is a business rule that belongs in code anyway.
 
-So the change is in the code around it. Check plausibility, since 72 MPa is far below any yield figure Technik
+So the change is in the code around it. Check plausibility, since 72 MPa is far below any yield figure In Company
 buys against. Convert ksi to MPa when the unit says so. Route a reading that fails, or that the model could not
 read, to a person. Check for a refusal or an incomplete response before reading the parsed value, and add this
 certificate to the evaluation set ({{topic:structured}}).

@@ -88,15 +88,15 @@ licensing: the overview omits it, and the blog's only statement is a four-year-o
 So write them to {{topic:tooldesc}}'s rule — what the operation is *for* — and verify by watching the
 orchestrator choose, the way {{topic:addconnector}} does.
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's agents read Teamcenter through Snowflake, where it lands overnight, and the capstone's MCP
+In Company's agents read Teamcenter through Snowflake, where it lands overnight, and the capstone's MCP
 server queries exactly that replica ({{topic:stagemcp}}). So a connector's job here is the question
 the replica cannot answer: *was this revision released today?* A drawing released this morning misses
 `V_RELEASED_REVISIONS` until tonight, and an agent answering from the replica is confidently a day
 stale.
 
-Teamcenter has a REST API and no prebuilt connector, the stated trigger for building one. A `Technik
+Teamcenter has a REST API and no prebuilt connector, the stated trigger for building one. An `In Company
 Teamcenter Live` connector with one operation — `GetItemRevisionStatus`, taking an 11-character
 Teamcenter number and returning its current release status — gives the Production Assistant a
 same-day answer beside its replica tools, and gives the document revision flow in
@@ -104,8 +104,8 @@ same-day answer beside its replica tools, and gives the document revision flow i
 That shared reach is the whole argument for a connector over a second MCP server.
 
 Secure it with Entra ID in front of the API rather than an API key, because an API key here is
-supplied per connection and Technik's agents run as one service identity ({{topic:agentid}}). And
-since Teamcenter sits on Technik's own network, this is the gateway case — with the caveat the
+supplied per connection and In Company's agents run as one service identity ({{topic:agentid}}). And
+since Teamcenter sits on In Company's own network, this is the gateway case — with the caveat the
 overview spells out: "OAuth and token requests do not transit the linked Virtual Network."
 
 ## Design guidance

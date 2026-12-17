@@ -44,7 +44,7 @@ connector named **Azure AI Foundry**, and each connected model appears as a conn
 for these models, and that you "manage that in Azure AI Foundry". The filter on this prompt is the
 one on your deployment.
 
-## At Technik
+## At In Company
 
 The submission flow's prompt, *Summarise revision change*, is the candidate. It reads a draft
 revision as a PDF and returns JSON, and its `acceptance_criteria_changed` field decides whether the

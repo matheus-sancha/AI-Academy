@@ -43,7 +43,7 @@ the run uses a signed-in person's token ({{topic:testidentity}}), but the guide 
 say whether the kit can test an agent on the GitHub Copilot harness.
 <!-- /unknown -->
 
-## At Technik
+## At In Company
 
 The Production Assistant is on the GitHub Copilot harness, so try the kit on a copy before making it the pipeline's
 pre-deployment step. The capstone's agent is code and does not use the kit. Its gate is `evals/run.py` in a

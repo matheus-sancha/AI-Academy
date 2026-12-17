@@ -37,7 +37,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-Each lesson has its own piece of Technik's operation, and the last lesson places all of them.
+Each lesson has its own piece of In Company's operation, and the last lesson places all of them.
 
 {{topic:cloudflows}} reminds the owners of `SOP70000114`, `SWI70000318` and `TDS70000044` that they are past
 their review date. That runs on a schedule with nobody in a conversation. {{topic:agentflows}} fixes a status

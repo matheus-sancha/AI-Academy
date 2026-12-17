@@ -98,9 +98,9 @@ The reason for doing it first is not room. The skills in the components panel ar
 cannot be forgotten at step 7. Delete by hand only if you stop part-way through the route, and then check the
 panel before any publish.
 
-## In practice at Technik
+## In practice at In Company
 
-You create the Technik Production Assistant on the GitHub Copilot harness in your developer environment,
+You create the In Company Production Assistant on the GitHub Copilot harness in your developer environment,
 download the six from the {{skills-version}} release page, and upload them. The components panel lists six
 skills and nothing else. You select **New chat** and say:
 

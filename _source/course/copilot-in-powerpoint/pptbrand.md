@@ -3,7 +3,7 @@
 A generated deck takes its look from the **template** it was built on, so the template you start from
 decides most of your rework. Copilot uses the template's **sample slides, placeholders, theme colours
 and theme fonts**. It doesn't use one-off formatting, and it doesn't resize text that overflows. Start
-from Technik's template or brand kit, then check what generation doesn't: overflowing text, images and
+from In Company's template or brand kit, then check what generation doesn't: overflowing text, images and
 whether the layout suits the content.
 
 ## Why it matters
@@ -16,7 +16,7 @@ ten minutes of fixing instead of slides presented with text running off the edge
 
 ### Start from the template, or pick a brand
 
-Open a new presentation from Technik's template before you ask Copilot for anything.
+Open a new presentation from In Company's template before you ask Copilot for anything.
 
 <!-- verified tenant=2026-10 -->
 If your organisation has set up a **brand kit**, you can choose it in the Copilot pane: select **+**,
@@ -53,9 +53,9 @@ Making a template that Copilot uses well is a job for whoever owns it: enough sa
 placeholders rather than text boxes, theme colours and fonts set in the Slide Master. If generated decks
 keep coming out plain, tell the template's owner.
 
-## In practice at Technik
+## In practice at In Company
 
-You open Technik's corporate template and build the `SOP70000101` briefing from it
+You open In Company's corporate template and build the `SOP70000101` briefing from it
 ({{topic:pptmake}}). The title slide, colours and fonts are right. Then check:
 
 1. **Slide 3**, *How priority is set*, has text running past the bottom of its box. Copilot didn't
@@ -66,7 +66,7 @@ You open Technik's corporate template and build the `SOP70000101` briefing from 
 3. **Slide 5** uses a plain layout unlike the rest. The template may not have a sample slide for that
    kind of content. Pick a layout from the template yourself, and mention it to the template's owner.
 
-The deck now looks like Technik's. What it *says* still needs checking against the SOP.
+The deck now looks like In Company's. What it *says* still needs checking against the SOP.
 
 ## Using it well
 

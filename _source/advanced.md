@@ -527,7 +527,7 @@ Track the whole bill: Copilot Credits for building, testing and running agents; 
 - doc | Provisioned throughput for Foundry Models | https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/provisioned-throughput
 
 # capstone-build | The Capstone Build
-Everything in this level, in one project you build yourself: an MCP server over Technik's Teamcenter data, an agent over it, evaluated and shipped. Written in full — there is no route elsewhere to follow. Each page is one stage: what you need, what to do, what you should be holding when it ends, and what to check if yours looks different.
+Everything in this level, in one project you build yourself: an MCP server over In Company's Teamcenter data, an agent over it, evaluated and shipped. Written in full — there is no route elsewhere to follow. Each page is one stage: what you need, what to do, what you should be holding when it ends, and what to check if yours looks different.
 
 ## buildsetup | Before You Start
 What the capstone needs before stage one: a Python toolchain, a repository you can push to, a Snowflake account seeded from the capstone's script with a role that reads the Teamcenter views, an Azure subscription with a Foundry project, and an MCP-capable client. Everything is checkable in advance, and every later stage assumes the check passed — a missing Snowflake grant surfaces three stages later as an empty result set, not as an error.
@@ -665,7 +665,7 @@ QUALIFY filters on window function results, after aggregates and before DISTINCT
 - doc | Analyzing data with window functions | https://docs.snowflake.com/en/user-guide/functions-window-using
 
 ## semistructured | Semi-Structured Data
-Snowflake stores JSON and other semi-structured data, which has no fixed schema and nests, in VARIANT columns. FLATTEN expands an array or object into one row per element, and drops any row whose path is missing unless OUTER is set. Technik's bench readings arrive in this shape.
+Snowflake stores JSON and other semi-structured data, which has no fixed schema and nests, in VARIANT columns. FLATTEN expands an array or object into one row per element, and drops any row whose path is missing unless OUTER is set. In Company's bench readings arrive in this shape.
 - doc | Introduction to loading semi-structured data | https://docs.snowflake.com/en/user-guide/semistructured-intro
 - doc | FLATTEN | https://docs.snowflake.com/en/sql-reference/functions/flatten
 

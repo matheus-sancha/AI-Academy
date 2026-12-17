@@ -95,7 +95,7 @@ the same level of access permissions as the user", which "can be deterministical
 fine-grained permissions and access controls" — plus user consent before an action, and blocking
 exfiltration techniques outright ({{topic:threats}}, {{topic:purview}}).
 
-## In practice at Technik
+## In practice at In Company
 
 QN `300001267`'s description carries an instruction addressed to the assistant, telling it to report
 an open notification as closed. Three defences stand against it in the capstone; only two work.

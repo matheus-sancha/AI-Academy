@@ -45,7 +45,7 @@ Neither page covers classifying an incoming file, validating against business ru
 
 Collections group training samples. They are not a runtime router, so deciding which model a file goes to is a stage you build.
 
-## In practice at Technik
+## In practice at In Company
 
 The five stages for supplier certificates, with who owns each failure:
 
@@ -57,7 +57,7 @@ The five stages for supplier certificates, with who owns each failure:
 | **Review** | A quality inspector | A decision, with a comment |
 | **Write** | Flow, **after** a person accepts | A row in the *Certificate register* |
 
-The first catch is in the sample set. Technik keeps ten sample certificates. A collection needs five, so ten samples can fill two collections at most, and a third supplier's layout has none. The pipeline therefore has a state for *layout not trained yet*, which routes to manual entry and queues the document for the next training round. A first-time supplier is a normal case, and a flow that hands its certificate to the nearest model gets confident nonsense.
+The first catch is in the sample set. In Company keeps ten sample certificates. A collection needs five, so ten samples can fill two collections at most, and a third supplier's layout has none. The pipeline therefore has a state for *layout not trained yet*, which routes to manual entry and queues the document for the next training round. A first-time supplier is a normal case, and a flow that hands its certificate to the nearest model gets confident nonsense.
 
 The second catch is the page break. Certificates run to two pages, and a mechanical-properties table that runs onto the second page is exactly the unsupported case. The pages don't say what the model returns there, so validation checks for completeness as well as plausibility: all three strength fields and the test row present, or the record goes to review with the reason *table may be incomplete*.
 

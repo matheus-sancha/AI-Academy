@@ -75,7 +75,7 @@ interactions "might require you to enable pay-as-you-go billing". The curated pa
 so check the Purview service description before promising a capability to a security team.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant reads three kinds of data, and Purview's reach differs for each.
 

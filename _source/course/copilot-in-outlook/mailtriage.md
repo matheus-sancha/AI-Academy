@@ -54,9 +54,9 @@ Microsoft lists what Prioritize leaves alone:
 The last one decides how you use it. Prioritize helps after time away only if it was on while you were
 away. Turn it on before you go, not the morning you return.
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's document controller is back after a week away. They switched Prioritize on a month ago and
+In Company's document controller is back after a week away. They switched Prioritize on a month ago and
 taught it two phrases: *"It's about a controlled document past its review date"* and *"It mentions
 SOP70000114, SWI70000318 or TDS70000044"*.
 

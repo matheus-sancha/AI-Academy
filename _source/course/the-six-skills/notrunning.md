@@ -77,7 +77,7 @@ Mid-build, the agent may tell you a skill is broken. Ask it to read a packaged s
 finds a storage pointer, not the body, and reports the package as empty ({{topic:packaging}}). It is not empty.
 Ignore the diagnosis and open a new chat: what the agent says about its own files is not a test of them.
 
-## In practice at Technik
+## In practice at In Company
 
 You are at stage 4 of the Production Assistant build. `copilot-skill-creator` has just handed back
 `qn-write-up.zip`, and you want to see it work, so you upload it and ask the build conversation to *write up the

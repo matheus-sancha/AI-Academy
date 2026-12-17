@@ -63,7 +63,7 @@ cloud flow can be converted into an agent flow one way, and never into a workflo
 | Flow → agent | A workflow's agent node, or a *call an agent* action |
 | Flow → person | An approval or a request for information ({{topic:approvals}}) |
 
-## In practice at Technik
+## In practice at In Company
 
 Six requirements, one per row:
 

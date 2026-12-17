@@ -48,7 +48,7 @@ The post says agent nodes are available now in all regions. It labels no feature
 
 Walk the process and put three questions to each step. **Can you write the rule down?** If yes, it is code. **What would a different answer on the second run cost?** If the answer is a wrong record, the step needs a check after it. **Who sees the result before it acts?** Wherever the answer is *nobody* and the action is hard to undo, put a person there ({{topic:hitl}}).
 
-## In practice at Technik
+## In practice at In Company
 
 Supplier material certificates are the module's running example. This is the intake process from {{topic:docproc}}, audited step by step:
 

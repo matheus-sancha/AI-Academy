@@ -42,7 +42,7 @@ Every drop, with its release notes and caveats: **[Releases](https://github.com/
 | **Advanced** | Engineers who finished Intermediate | Master the editor agent, then build, ship and operate **pro-code** agents: the agent harness and context engineering, authoring Skills, building MCP servers, multi-agent, the Agents SDK, Agent Framework and Foundry, evals and observability, security and ALM. It ends in a capstone you write yourself. | 17 | 121 |
 
 Every topic has a lesson and every module has an overview: 313 pages in all. Every level also shares the
-**Technik reference scenario** (the fictional company every worked example uses), cross-level **search**
+**In Company reference scenario** (the fictional company every worked example uses), cross-level **search**
 and per-topic **progress tracking**. The capstone's code lives in
 [technik-capstone](https://github.com/matheus-sancha/technik-capstone).
 
@@ -120,7 +120,7 @@ network lives in `check_links.py`.
 | `_source/<level>.md` | One roadmap per level. These own every module id, topic id, title, flag and curated link. |
 | `_source/course/<module>/<topic-id>.md` | A lesson body. Its title and "Go deeper" links come from the roadmap. |
 | `_source/course/<module>/overview.md` | A module's own page: outcomes, what it assumes, self-check. |
-| `_source/course/scenario.md` | The Technik reference scenario, shared by every level. |
+| `_source/course/scenario.md` | The In Company reference scenario, shared by every level. |
 | `_build/` | Build and link-check scripts, page templates, and the search and progress JS. See [`_build/README.md`](_build/README.md) for the full lesson syntax and every macro. |
 | `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md) and research notes. |
 
@@ -134,7 +134,7 @@ Built files are never committed.
 - Never write a module id, topic id, path or level into prose by hand. Use the `{{topic:…}}` and
   `{{module:…}}` macros, so a bad reference fails the build instead of rotting.
 - Every product claim gets a citation, a tenant verification or an `unknown` marker.
-- All scenario content uses the fictional company **Technik** (subsea equipment). Keep every client,
+- All scenario content uses the fictional company **In Company** (subsea equipment). Keep every client,
   project, site and part number invented. Never commit real organisation names, tenant or account
   details, or credentials.
 
@@ -153,7 +153,7 @@ By contributing, you agree that your contributions are licensed under the MIT Li
   dates shown in the lessons. Products, prices, licensing and click-paths change often. Check the official
   documentation before relying on anything here. Nothing in the course is legal, security, compliance or
   licensing advice for your organisation.
-- **Fictional scenario.** Technik, its plants, people, documents, part numbers and data are invented. Any
+- **Fictional scenario.** In Company, its plants, people, documents, part numbers and data are invented. Any
   resemblance to a real company or person is coincidental. No real client, project or tenant data is used.
 - **Third-party content.** Linked pages, videos and training modules belong to their owners and aren't
   covered by this repository's license.

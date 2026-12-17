@@ -88,9 +88,9 @@ eligible servers from it, excluding any that need an `${input:...}` variable. A 
 fine from the file you edited and stays invisible to the agent is usually this
 ({{topic:mcpvscode}}).
 
-## In practice at Technik
+## In practice at In Company
 
-The capstone's Teamcenter server is the first tool an agent session at Technik gets, and the first
+The capstone's Teamcenter server is the first tool an agent session at In Company gets, and the first
 question is which approvals it should run under.
 
 Reads are the easy half. The server's three tools are read-only by construction — they connect as
@@ -107,10 +107,10 @@ Edits and terminal commands are the other half, and here one glob earns its plac
 }
 ```
 
-The agent may edit the repository freely and must ask before touching the file that holds Technik's
+The agent may edit the repository freely and must ask before touching the file that holds In Company's
 Snowflake key — a prompt, not a prohibition.
 
-The injection path is not hypothetical here. Technik's quality notifications are free text typed on
+The injection path is not hypothetical here. In Company's quality notifications are free text typed on
 the shop floor, and the seed carries one whose description addresses the agent directly. In Copilot
 Studio that text reached an agent whose tools were read-only; in your editor it can reach a session
 holding your shell. The server has not changed, and the blast radius has

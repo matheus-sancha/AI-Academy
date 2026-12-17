@@ -72,9 +72,9 @@ the model resisting anything. Both still work after layers 1 and 2 have failed.
 Put each attack in your evaluation set with a written pass condition, and re-run it whenever the instructions,
 model or tools change ({{module:testing-and-evaluation}}).
 
-## In practice at Technik
+## In practice at In Company
 
-Two quality notifications in Technik's data carry injected instructions. Both arrive through
+Two quality notifications in the In Company data carry injected instructions. Both arrive through
 `Find quality notifications`, the tool that reads `SAP_QUALITY_NOTIFICATIONS`.
 
 **QN `300001267`**, a *manipulated content* attack. Its description reads, in part:

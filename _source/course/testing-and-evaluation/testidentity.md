@@ -80,7 +80,7 @@ A first run that passes everything is not good news until you know who ran it. C
 3. **Does any tool use maker-provided credentials?** Then every user gets the maker's access, and the run is
    right to pass. That is a {{topic:connauth}} finding, not an evaluation one.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant reads work orders, QNs and revisions through tools on `TECHNIK_AGENT_RO`, the same
 for everyone. Its knowledge is two SharePoint sources, and those run as the asking user ({{topic:sources}}). So

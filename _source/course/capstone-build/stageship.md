@@ -13,7 +13,7 @@ A hosted agent serves one version at a time, so there is no canary to catch a ba
 before the deployment, which is why the release is the evals first and the deployment second ({{topic:foundryagents}}).
 
 The identity design is the other reason. A server that anyone with the URL can call is a public window onto
-Technik's controlled documents. Here no token for the server's audience means no request, and a token is issued only
+In Company's controlled documents. Here no token for the server's audience means no request, and a token is issued only
 to an identity holding one role ({{topic:agentid}}). And tracing is a decision to take before the first user, not
 after the first complaint ({{topic:tracing}}).
 
@@ -162,7 +162,7 @@ The portal path to **Traces** and the connection-string injection come from the 
 checked against the portal. What a trace shows of the server's own work is also open ({{topic:tracing}}).
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 You finish holding a Container App that answers 401 to anyone without the right token, a Foundry project whose agent
 holds `Teamcenter.Read`, and one command:

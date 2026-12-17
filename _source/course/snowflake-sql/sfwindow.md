@@ -8,7 +8,7 @@ filter on their result, use **`QUALIFY`**.
 
 ## Why it matters
 
-Technik's most important data flaw is a *latest record per X* problem. `SAP_WO_OPERATIONS` holds one row
+In Company's most important data flaw is a *latest record per X* problem. `SAP_WO_OPERATIONS` holds one row
 per **confirmation**, not per operation. Where a partial posting was never reversed, an operation has two
 rows, and only the one with the higher `CONFIRMATION_NO` counts. Sum the table as it stands and welding at
 Plant 1 reads about **111%** efficiency. Keep the right row per operation and it reads about **89%**.
@@ -74,7 +74,7 @@ rows *inside the period*. If an operation's full re-posting landed in October an
 September, the September row survives as if it were final. Deduplicate first, in its own step, and filter
 afterwards.
 
-## In practice at Technik
+## In practice at In Company
 
 **Welding efficiency at Plant 1 for September.** *Efficiency %* is routing hours ÷ actual hours × 100. The
 routing hours repeat on every confirmation row. The actual hours on a partial posting are only what was

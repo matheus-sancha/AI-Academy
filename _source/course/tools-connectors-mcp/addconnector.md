@@ -49,7 +49,7 @@ The model reads the result as text, so return few columns with names a human wou
 (filter and aggregate in SQL), and the *answer* rather than the raw material for it: one released
 revision, not the whole history.
 
-## In practice at Technik
+## In practice at In Company
 
 Which CNC program revision should machining use for `P7000001042`? The tool that answers it is
 `Get released revision`, specified here.

@@ -109,10 +109,10 @@ propagation {{topic:mcpcs}} warned about, one layer up.
 "Hosted agents scale per session, not per replica." The CPU and memory you set "describe a *single
 session*", and billing covers every active one, so "oversizing multiplies cost by your concurrency".
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone is a hosted agent because of one function. Its refusal guard must run on every answer
-({{topic:loop}}), and a prompt agent has no place for code of yours. An ephemeral agent on Technik's
+({{topic:loop}}), and a prompt agent has no place for code of yours. An ephemeral agent on In Company's
 own compute would run the guard too, but it is never deployed, and the identity that holds the
 server's `Teamcenter.Read` role is created at deploy.
 
@@ -131,7 +131,7 @@ server's `Teamcenter.Read` role is created at deploy.
       - technik-tools
     kind: hosted
     name: technik-production-assistant
-    description: Answers questions about Technik's controlled documents and revisions from Teamcenter.
+    description: Answers questions about In Company's controlled documents and revisions from Teamcenter.
     protocols:
       - protocol: responses
         version: 2.0.0

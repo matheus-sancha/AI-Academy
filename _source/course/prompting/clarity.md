@@ -37,7 +37,7 @@ Two more habits come from Microsoft's prompt engineering guidance:
 - **Don't contradict yourself.** *"Brief but comprehensive"* asks for two things without saying which wins.
   The model picks, and you can't predict which.
 
-## In practice at Technik
+## In practice at In Company
 
 You have the text of quality notification `300001234` and a production meeting tomorrow morning.
 
@@ -78,7 +78,7 @@ cause, and it's true.
 - **Name the audience.** It decides vocabulary, length and what needs explaining more than anything else.
 - **Say what not to do** when it matters: don't guess a cause, don't add recommendations.
 - **Always give it an out** for anything it might not find.
-- **Spell out Technik's own shorthand** the first time. Internal acronyms are where generic knowledge is most
+- **Spell out In Company's own shorthand** the first time. Internal acronyms are where generic knowledge is most
   likely to fill in the wrong meaning.
 
 The same four elements, written once for every user, are how an agent gets its instructions:
@@ -91,7 +91,7 @@ The same four elements, written once for every user, are how an agent gets its i
 | A generic, medium-length answer | Nothing said who it's for or how long | Name the audience and a length |
 | A plausible detail the source doesn't contain | No source stated, no out | *Use only…*, plus *"write 'not stated'"* |
 | It ignored half the request | Conflicting instructions; it picked one | Remove the conflict, or say which wins |
-| The answer explains a Technik code wrongly | It filled an internal acronym with a common meaning | Spell the code out in the prompt |
+| The answer explains an In Company code wrongly | It filled an internal acronym with a common meaning | Spell the code out in the prompt |
 
 ## Key terms
 

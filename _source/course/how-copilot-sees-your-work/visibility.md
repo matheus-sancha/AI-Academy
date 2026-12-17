@@ -45,7 +45,7 @@ always was: on permissions set so the right people, and only they, have access.
 Microsoft notes that the same applies to access given to people outside the company, for example
 through a shared channel in Teams. Whatever is shared with them counts as theirs to open.
 
-## In practice at Technik
+## In practice at In Company
 
 ### The draft you can't see
 

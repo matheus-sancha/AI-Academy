@@ -48,7 +48,7 @@ Copilot's answers list **Sources**, which link to the messages a point came from
 Those links make the answer checkable, in the same way as the citations in an Outlook summary
 ({{topic:mailask}}). A point with no source is Copilot's own wording.
 
-## In practice at Technik
+## In practice at In Company
 
 `ECN70000042` is released, but it's still waiting for revision C of `SWI70000318`, *Cladding
 Preparation and Inspection*. Revision C adds an ultrasonic check before cladding (section 4) and

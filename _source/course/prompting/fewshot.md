@@ -36,7 +36,7 @@ So the rules for a good example are few and strict: **short, realistic, consiste
 want, and clearly marked as an example.** Keep examples together, rather than scattered among your
 instructions.
 
-## In practice at Technik
+## In practice at In Company
 
 You once wrote a summary of quality notification `300001211` by hand, and everyone liked it. Show that
 shape instead of describing it:

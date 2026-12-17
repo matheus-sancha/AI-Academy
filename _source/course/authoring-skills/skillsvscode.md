@@ -110,7 +110,7 @@ SHA". And before any of it: "Always inspect the content of a skill before instal
 skill preview`."
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's skills would live in the repository, not in anyone's profile:
 

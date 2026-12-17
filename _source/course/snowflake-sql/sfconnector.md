@@ -85,13 +85,13 @@ Combine the two layers and the design is clear:
 - **Letter case must match.** Warehouse, role, database and schema must be entered "in the same letter
   case as the Snowflake account".
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's Snowflake tools run on a **service principal** connection:
 
 | Setting | Value |
 |---|---|
-| Entra app (client) | *Technik Snowflake Agent Client*, single tenant |
+| Entra app (client) | *In Company Snowflake Agent Client*, single tenant |
 | Snowflake user | `TECHNIK_AGENT_SVC`, `login_name` set to the app's `sub` value |
 | Role | `TECHNIK_AGENT_RO`, read-only |
 | Warehouse, database, schema | `TECHNIK_AGENT_WH`, `TECHNIK_DW`, `OPS` |
@@ -102,7 +102,7 @@ that survives a prompt injection. Delegated authentication fails the first test 
 A planner without a Snowflake user would get an error, not an answer.
 
 The same connector serves {{topic:snowflakeknowledge}} differently. As knowledge, it always runs as the
-asking user, so Technik's design keeps work-order data in tools. One connector, two identities, each chosen
+asking user, so In Company's design keeps work-order data in tools. One connector, two identities, each chosen
 for its job.
 
 Four planning questions settled the design before anyone built a tool:

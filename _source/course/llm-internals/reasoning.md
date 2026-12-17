@@ -95,17 +95,17 @@ items back. With `store` off, reasoning items carry encrypted content that you r
 `reasoning.context`, chooses how much earlier reasoning is kept, with defaults that differ by model.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone does not use a reasoning model. Its deployment is `gpt-4.1-mini` ({{topic:tokenbudget}}), and its
 three tools are lookups: a controlled document, the documents an operation uses, a released revision. By the
 page's own table those sit with `none`, the row for fast retrieval. A reasoning model would make each of the
 up to six calls in a turn an inference that may think, so effort multiplies by the loop.
 
-Suppose Technik wanted to test one for harder questions. Here is a starting set, each a hypothesis for an
+Suppose In Company wanted to test one for harder questions. Here is a starting set, each a hypothesis for an
 evaluation to confirm, with the page's rows as the only guide:
 
-| Technik task | Starting point |
+| In Company task | Starting point |
 |---|---|
 | Status of `SWI70000318` | No reasoning |
 | Documents that cover Cladding at operation `0020` | `low` |

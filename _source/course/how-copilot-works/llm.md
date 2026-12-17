@@ -45,13 +45,13 @@ Three consequences follow.
 **It is stateless.** The model remembers nothing. A chat feels continuous only because Copilot sends
 the conversation back to it each time.
 
-**Its own knowledge is frozen and fuzzy.** It has never seen Technik's documents, and it cannot tell
+**Its own knowledge is frozen and fuzzy.** It has never seen In Company's documents, and it cannot tell
 something it knows well from something it half-absorbed from one bad web page.
 
 **There is no fact-checking step.** A confident, well-formatted, completely wrong answer costs it no
 more effort than a right one.
 
-## In practice at Technik
+## In practice at In Company
 
 Ask Copilot Chat, with nothing attached: *"Summarise quality notification 300001233."*
 
@@ -72,7 +72,7 @@ control.**
 - **Don't rely on anything carrying over.** The model remembers nothing. If Copilot needs a fact, a
   file or a preference, give it in this conversation.
 - **Treat what it "knows" as background, not a source.** It is excellent at language and structure,
-  and no source at all for a Technik document number, procedure, status or date.
+  and no source at all for an In Company document number, procedure, status or date.
 - **Separate "does it read well" from "is it right".** Copilot gives you no signal about which one you
   are looking at.
 - **Check, don't re-ask.** For anything that must be exact, compare it with the source.
@@ -81,7 +81,7 @@ control.**
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| A confident answer about a Technik document gets the details wrong | Copilot never saw the document | Open or attach it and ask Copilot to answer from it. No rewording fixes this |
+| A confident answer about an In Company document gets the details wrong | Copilot never saw the document | Open or attach it and ask Copilot to answer from it. No rewording fixes this |
 | It "forgot" what you told it yesterday | The model never remembers; any memory is a product feature built around it | Restate what matters in the chat you are in |
 | Answers get worse as a chat grows | Earlier content is dropped, or the useful part is buried | See {{topic:context}}; start a new chat for a new task |
 | The same question gives different answers | Sampling: normal behaviour, not a fault | Check against the source rather than re-asking until you like one |

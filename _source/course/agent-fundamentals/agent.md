@@ -70,9 +70,9 @@ that is re-sent on every turn, which has a cost you will meet in {{topic:context
 None of these is better. Real systems use all three, and the skill is putting each where it belongs —
 which is what {{topic:skillsvs}} and {{topic:triage}} are about.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is an agent because its users will not stay on a path.
+The In Company Production Assistant is an agent because its users will not stay on a path.
 
 Someone in production control starts with *"which work orders are late to start Coating this week?"*,
 narrows to Plant 1, points at one of them, asks what is holding it up, and asks for a note to the

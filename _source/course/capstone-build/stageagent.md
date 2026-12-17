@@ -132,7 +132,7 @@ the refusal word for word, because no tool lists documents by date. *Draft revis
 should decline and name the document's owner. A third, with an identifier that matches no document, should say it
 found nothing and stop.
 
-## In practice at Technik
+## In practice at In Company
 
 You finish holding an agent that answers the operation question by naming drawing `DU700001042` at revision B and
 revision C as the released one, with the stage 2 tools doing the work. You also hold four passing tests and two

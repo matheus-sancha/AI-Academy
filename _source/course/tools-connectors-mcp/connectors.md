@@ -67,20 +67,20 @@ before you design the tool.
 Two design points about it are stable, whatever the action list looks like:
 
 **The role in the connection is the security boundary.** Everything the agent can ever do in
-Snowflake is what that role can do. This is why Technik's agents connect as `TECHNIK_AGENT_RO`, a
+Snowflake is what that role can do. This is why In Company's agents connect as `TECHNIK_AGENT_RO`, a
 read-only role, and never as a person.
 
 **Whatever SQL you put in the tool is what runs.** A tool that accepts a whole query as a model-filled
 input is a tool that will run whatever the model can be persuaded to write. Parameterise the
 *values*; fix the *statement*.
 
-## In practice at Technik
+## In practice at In Company
 
 The question is which CNC program revision to use for `P7000001042`. The chain:
 
 ```mermaid
 flowchart LR
-  A[User] --> B[Technik Production Assistant]
+  A[User] --> B[In Company Production Assistant]
   B --> C["Tool: Get released revision"]
   C --> D[Snowflake connector action]
   D --> E["Connection<br/>role TECHNIK_AGENT_RO<br/>warehouse TECHNIK_AGENT_WH"]

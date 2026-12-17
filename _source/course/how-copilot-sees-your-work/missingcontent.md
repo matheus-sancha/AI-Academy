@@ -44,14 +44,14 @@ up immediately. A **new** document in a SharePoint site that two or more people 
 A fifth case isn't a miss: the file was found, but something else ranked higher. Naming the document
 in your prompt usually fixes it.
 
-## In practice at Technik
+## In practice at In Company
 
 You ask Copilot Chat:
 
 > *Which procedure covers the hydrostatic test during Assembly & Testing, and what does it say about
 > hold time?*
 
-The answer describes hydrostatic testing in general terms and cites nothing from Technik. You know work
+The answer describes hydrostatic testing in general terms and cites nothing from In Company. You know work
 instruction `SWI70000402` exists. Work through the shortlist:
 
 | Cause | Check | What you find |
@@ -85,7 +85,7 @@ folder**, by attaching it or pasting its link. Copilot then searches that place.
 
 | Symptom | Cause | Fix |
 |---|---|---|
-| Generic answer, no Technik citation | The search found nothing relevant | Name or attach the document |
+| Generic answer, no In Company citation | The search found nothing relevant | Name or attach the document |
 | Nothing from the plant mailbox is ever found | Shared mailboxes aren't indexed | Save the file to a library, or attach it |
 | A document published today isn't found | Not indexed yet | Attach it, or ask tomorrow |
 | A scanned certificate is never found by its contents | Nothing readable to index | Open it and ask about it directly |

@@ -1,8 +1,8 @@
 ## What this module is for
 
-{{module:copilot-studio-basics}} built the Technik Production Assistant and wrote a grounding rule into it
+{{module:copilot-studio-basics}} built the In Company Production Assistant and wrote a grounding rule into it
 on day one: answer only from your sources, cite them, say when they have nothing. Until now there were no
-sources to ground in. This module gives the assistant Technik's documents and teaches what happens when it
+sources to ground in. This module gives the assistant In Company's documents and teaches what happens when it
 answers from them.
 
 That change, from *plausible* to *grounded and citable*, is the largest single jump in usefulness anywhere
@@ -39,7 +39,7 @@ By the end of this module you should be able to:
 One question runs through it: *what is the minimum overlay thickness on an XT valve body bore?*
 
 {{topic:rag}} shows the answer assembled from three places: the requirement in `SWI70000318`, the reasoning
-in `DGL70000009`, and a summary on the Technik standards site that says the work instruction governs. It
+in `DGL70000009`, and a summary on the In Company standards site that says the work instruction governs. It
 also shows why that summary becomes a hazard once revision C of `SWI70000318` is released.
 {{topic:sources}} puts the documents where they belong, in two SharePoint sources with per-user
 permissions and proper titles, and explains why nothing is uploaded as a file.
@@ -53,7 +53,7 @@ to knowledge shared across agents.
 ## Self-check
 
 <details>
-<summary>1. Why not paste Technik's controlled documents into the agent's instructions and skip knowledge altogether?</summary>
+<summary>1. Why not paste In Company's controlled documents into the agent's instructions and skip knowledge altogether?</summary>
 
 Size first. The controlled document set would run far beyond any instruction budget, and every question
 would pay for all of it, relevant or not ({{topic:contextcost}}).

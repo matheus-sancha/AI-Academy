@@ -77,13 +77,13 @@ The second link configures Azure DevOps. Whether the GitHub connection asks for 
 been checked, and the connection page for it is not among this topic's sources.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik keeps two repositories on GitHub, because the two halves of an agent are different artifacts.
+In Company keeps two repositories on GitHub, because the two halves of an agent are different artifacts.
 
 | Repository | Holds | A change reaches `main` by |
 |---|---|---|
-| `technik-agents` | The *Technik Production Assistant* solution, unpacked under `src/` | A pull request from an engineer's branch, read by a second engineer |
+| `technik-agents` | The *In Company Production Assistant* solution, unpacked under `src/` | A pull request from an engineer's branch, read by a second engineer |
 | `technik-capstone` | The server and the agent as code | A pull request that runs the evaluation gate ({{topic:cicd}}) |
 
 Each engineer's developer environment has its own branch. Only `main` feeds the pipeline, from the primary
@@ -92,7 +92,7 @@ development environment, and a release branch is cut when a build is promoted ou
 A reviewer of the assistant reads four things: the instruction text, any tool or endpoint added, the names
 of connection references and variables, and anything widening who can reach the agent. A pull request
 titled *tidy instructions* once also deleted the sentence telling the agent to refuse questions outside
-Technik's documents. The diff showed it and the description did not. That is
+In Company's documents. The diff showed it and the description did not. That is
 {{topic:git}}'s rule about reading the diff, not the explanation, applied to an agent whose definition is
 mostly prose ({{topic:csvscode}} says to review those definitions like code).
 

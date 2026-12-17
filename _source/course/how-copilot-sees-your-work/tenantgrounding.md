@@ -14,7 +14,7 @@ the setting at the end of *How it works*.
 
 ## Why it matters
 
-A model that has never seen Technik's documents can only produce plausible text about them
+A model that has never seen In Company's documents can only produce plausible text about them
 ({{topic:hallucination}}). Grounding puts the real documents in front of it, and Copilot does that
 searching for you, every time.
 
@@ -52,14 +52,14 @@ documentation calls it **Work IQ**. If an answer that should know your documents
 answer, check that setting first.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 You ask Copilot Chat:
 
 > *What's the minimum overlay thickness on an XT valve body bore after cladding?*
 
 Copilot finds two documents you can open: work instruction `SWI70000318`, a PDF in the Controlled
-Documents library, and the *Weld Overlay Acceptance Criteria* summary table on the Technik Standards
+Documents library, and the *Weld Overlay Acceptance Criteria* summary table on the In Company Standards
 site. Both mention overlay thickness.
 
 Suppose the answer quotes the summary table and cites it correctly. Every word is real. But the

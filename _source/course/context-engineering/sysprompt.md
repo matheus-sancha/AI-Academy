@@ -79,7 +79,7 @@ Then accept the limit. A rule that must hold on every single turn is enforced in
 middleware or a post-condition, not asked for in prose ({{topic:loop}}). The prose and the code say
 the same thing; only one of them is true every time.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's instruction file is six layers in a fixed order: `<role>`, `<tone>`, `<tasks>`,
 `<instructions>`, `<rules>`, `<refusal>`. The first five are the set Intermediate established; the

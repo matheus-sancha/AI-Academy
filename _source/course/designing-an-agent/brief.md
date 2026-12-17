@@ -83,18 +83,18 @@ thin component:
 | Tasks, Rules, Out of scope, Escalation | Test cases ({{topic:testsets}}) |
 | Success criteria | The evaluation's pass mark, and nothing in the instructions |
 
-## In practice at Technik
+## In practice at In Company
 
-The top of the Technik Production Assistant's brief, as it stands after the design interview:
+The top of the In Company Production Assistant's brief, as it stands after the design interview:
 
 ```markdown
-# Agent brief: Technik Production Assistant
+# Agent brief: In Company Production Assistant
 
 > This is a design brief, not the agent's instructions.
 > Do not paste it into the Instructions field.
 
 ## Role
-Answers work order, quality notification and revision questions for Technik's
+Answers work order, quality notification and revision questions for In Company's
 manufacturing and engineering staff, from SAP and Teamcenter data in Snowflake
 and from controlled documents, and drafts document revisions for their owners.
 ```

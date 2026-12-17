@@ -86,7 +86,7 @@ criteria made those concrete for this agent ({{topic:successcriteria}}). The pas
 *9 in 10 over three runs*, is a gate. It is not the definition of done. Sample responses, passing ones
 included, and score them against the rubric before anyone says *ready*.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's fourth run after the baseline scored **92%**, up from 83%. Here is the score read
 through the five questions:

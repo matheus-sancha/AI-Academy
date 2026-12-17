@@ -1,7 +1,7 @@
 ## What this module is for
 
-By now the Technik Production Assistant has instructions, knowledge and tools. It can find things and it can call
-things. What it lacks is **know-how**: a written, reusable account of how Technik does a particular kind of task,
+By now the In Company Production Assistant has instructions, knowledge and tools. It can find things and it can call
+things. What it lacks is **know-how**: a written, reusable account of how In Company does a particular kind of task,
 such as writing up a quality notification in the format `SOP70000101` requires.
 
 A skill is that know-how as a file: a name, a description, Markdown instructions, and optionally the templates,
@@ -42,7 +42,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One skill runs through it: `qn-write-up`, which drafts a quality notification in Technik's format from a
+One skill runs through it: `qn-write-up`, which drafts a quality notification in the In Company format from a
 described defect.
 
 {{topic:skill}} and {{topic:skillsvs}} establish why it is a skill: a template, a procedure, an output format of
@@ -106,7 +106,7 @@ to be computed exactly. Usually nothing does, and the script can go ({{topic:san
 </details>
 
 <details>
-<summary>5. Technik's standard-harness help desk wants the QN write-up. Name two ways to give it the behaviour, and what each costs.</summary>
+<summary>5. In Company's standard-harness help desk wants the QN write-up. Name two ways to give it the behaviour, and what each costs.</summary>
 
 **Delegate** to the Production Assistant as a connected agent. One copy of the procedure stays in the skill;
 the cost is a hop of latency and a handoff that has to carry context. Whether a standard-harness agent can

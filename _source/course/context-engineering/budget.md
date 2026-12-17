@@ -78,7 +78,7 @@ you keep.
 Caching does not shrink any of these, but it changes what the stable ones cost — which is why the
 stable parts go first ({{topic:caching}}).
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's per-turn context is short enough to enumerate. Fixed: `agent/instructions.md` at 37
 lines and 1,836 characters; three tool definitions, each a docstring of roughly 250 characters plus

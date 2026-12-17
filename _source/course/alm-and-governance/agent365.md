@@ -92,7 +92,7 @@ servers an agent may reach is not stated by this topic's pages. Nor is whether t
 appears in the registry, although the registry does list Foundry agents.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 | Agent | How it reaches the registry | What an administrator can do to it |
 |---|---|---|

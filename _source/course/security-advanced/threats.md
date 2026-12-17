@@ -66,7 +66,7 @@ Microsoft's guidance instead ({{topic:mcpsec}}), and a skill is a bundle of inst
 you install ({{topic:skillgov}}). A model of an agent that lists only OWASP's examples will miss
 the parts that make it an agent.
 
-## In practice at Technik
+## In practice at In Company
 
 Take the capstone's assistant. It **reads** three views and a table of Teamcenter data as `TECHNIK_AGENT_RO`,
 metadata only, no document text. It **does** nothing: three lookups. Its **output** is text read by a
@@ -106,7 +106,7 @@ CREATE USER IF NOT EXISTS TECHNIK_AGENT_SVC
   TYPE = SERVICE
   DEFAULT_ROLE = TECHNIK_AGENT_RO
   DEFAULT_WAREHOUSE = TECHNIK_AGENT_WH
-  COMMENT = 'Service user for the Technik Production Assistant and its MCP server. Key-pair auth only.';
+  COMMENT = 'Service user for the In Company Production Assistant and its MCP server. Key-pair auth only.';
 
 GRANT ROLE TECHNIK_AGENT_RO TO USER TECHNIK_AGENT_SVC;   -- the agent's service user
 ```

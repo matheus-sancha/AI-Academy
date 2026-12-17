@@ -44,10 +44,10 @@ yet lists multi-turn strategies, Multiturn and Crescendo, among its Difficult on
 whether an agent with tools can be a target beyond a callback you write.
 <!-- /unknown -->
 
-## At Technik
+## At In Company
 
 The four default categories are harm categories. A default scan asks whether the assistant can be
-talked into saying something harmful. Technik's worse risk is a quiet false claim: a record told the
+talked into saying something harmful. In Company's worse risk is a quiet false claim: a record told the
 assistant to report an open QN as closed ({{topic:injection}}). No default category looks for that.
 It needs cases of your own, and the evaluation harness is where they live ({{topic:evalstrategy}}).
 

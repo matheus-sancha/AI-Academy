@@ -18,7 +18,7 @@ carries power and data at wildly different capabilities depending on what is on 
 For you, two consequences matter. **You will consume MCP servers** — Snowflake, GitHub and many
 others publish them, and adding one is often faster than building the equivalent connector tools.
 And **you will eventually publish one**: {{module:building-mcp-servers}} in Advanced builds an MCP
-server over Technik's Teamcenter data and connects it to both VS Code and Copilot Studio.
+server over In Company's Teamcenter data and connects it to both VS Code and Copilot Studio.
 
 ## How it works
 
@@ -64,7 +64,7 @@ one, which means the server needs an address, a transport and an authentication 
 | Governance | DLP policies, connection references | Whatever your organisation applies to services, plus the client's own controls |
 | Right for | A single well-defined call | A coherent capability area with several operations |
 
-The row that decides most real cases is the fourth. If Technik's revision capability will grow —
+The row that decides most real cases is the fourth. If In Company's revision capability will grow —
 released revision today, ECN history next month, affected-items lookup after that — a server keeps
 the growth in one place. If you need exactly one query, a connector action is less machinery.
 
@@ -86,16 +86,16 @@ identity. Before enabling it:
 > approved for two read-only tools can ship a third that writes. Prefer certified or internally
 > reviewed servers, and re-check the tool list when a server updates.
 
-## In practice at Technik
+## In practice at In Company
 
 Two MCP servers show up in this course.
 
 **One you consume**, covered in {{topic:mcpadd}}. An existing server's
-tools appear in the Technik Production Assistant alongside a connector tool authored by hand. The
+tools appear in the In Company Production Assistant alongside a connector tool authored by hand. The
 point is the comparison: the same orchestrator, the same routing behaviour, and a very different
 authoring path.
 
-**One you build, in {{module:building-mcp-servers}}.** A Technik MCP server exposing revision lookups and notification search
+**One you build, in {{module:building-mcp-servers}}.** An In Company MCP server exposing revision lookups and notification search
 over Snowflake. Connected to VS Code, it lets an engineer ask about a part number while writing SQL.
 Connected to Copilot Studio, it serves the same capability to the assistant in Teams. One
 implementation, two surfaces — which is the whole argument for MCP in a sentence.

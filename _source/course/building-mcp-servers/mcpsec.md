@@ -93,7 +93,7 @@ found the build tutorial equally silent. So the rule that a tool should do one t
 with validated arguments is this course's position, not a documented requirement.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 Grading the capstone against the six classes is quick.
 

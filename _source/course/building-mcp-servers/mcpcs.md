@@ -94,7 +94,7 @@ harness". Adding an MCP server as a tool on the GitHub Copilot harness shipped s
 preview, in July 2026 — so {{topic:chooseharness}} decides which set of instructions applies to you.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's server ships to Foundry, not Copilot Studio ({{topic:stageship}}), and what handing it
 over would need shows where the two models disagree.
@@ -104,10 +104,10 @@ Container Apps needed anyway. The third is where it breaks. The deployed server 
 through Entra built-in authentication and a required `Teamcenter.Read` app role, with the agent
 presenting its own Entra Agent ID — one machine identity for every question. None of the wizard's
 three options expresses that: **API key** would make the secret per-user, and **OAuth 2.0** would
-have every Technik engineer consent individually to a server whose Snowflake role is a single
+have every In Company engineer consent individually to a server whose Snowflake role is a single
 read-only service identity ({{topic:connauth}}).
 
-So Technik's server is built for one caller it trusts, and Copilot Studio expects a server built for
+So In Company's server is built for one caller it trusts, and Copilot Studio expects a server built for
 many callers it does not. The conversation to have first is with whoever owns the tenant's data
 policies — because a connector landing in **Non-business** in an organization that blocks that group
 means a server that works perfectly and is unreachable.
@@ -117,7 +117,7 @@ means a server that works perfectly and is unreachable.
 ```yaml
 swagger: '2.0'
 info:
-  title: Technik Teamcenter
+  title: In Company Teamcenter
   description: Teamcenter revisions and controlled documents
   version: 1.0.0
 host: <your-server-host>
@@ -126,7 +126,7 @@ schemes: [https]
 paths:
   /mcp:
     post:
-      summary: Technik Teamcenter MCP server
+      summary: In Company Teamcenter MCP server
       x-ms-agentic-protocol: mcp-streamable-1.0
       operationId: InvokeMCP
       responses:

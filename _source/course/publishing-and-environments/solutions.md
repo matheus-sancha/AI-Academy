@@ -76,10 +76,10 @@ created in, can be added to, and travels in a custom solution the same way has n
 your developer environment before you build an agent that has to reach production.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Before creating the Production Assistant, the engineer creates a publisher, *Technik Engineering* with the
-prefix `tke`, then a custom solution, *Technik Production Assistant*, and sets it as the preferred solution.
+Before creating the Production Assistant, the engineer creates a publisher, *In Company Engineering* with the
+prefix `tke`, then a custom solution, *In Company Production Assistant*, and sets it as the preferred solution.
 
 The solution ends up holding:
 
@@ -92,7 +92,7 @@ The solution ends up holding:
 | The document revision approval flow | Added when the drafting task got its approval ({{topic:approvals}}) |
 
 The unmanaged solution is exported to source control after every change worth keeping, and exported **as
-managed** for *Technik Agents Test*.
+managed** for *In Company Agents Test*.
 
 A second agent built the same month, a small FAT checklist helper, went the other way: built in the default
 solution as *"just a prototype"*. Moving it meant creating a solution afterwards, adding the agent, finding the

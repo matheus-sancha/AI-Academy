@@ -73,7 +73,7 @@ model" with a link. Its usage-tier table is headed per month while its text call
 per minute, and nothing here resolves the two.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's deployment is one block of `azure.yaml`:
 

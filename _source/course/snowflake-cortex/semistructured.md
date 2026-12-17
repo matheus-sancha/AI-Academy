@@ -8,7 +8,7 @@ agent should read columns, and a view should do the extracting.
 
 ## Why it matters
 
-Technik's `FAT_RESULTS` table has ordinary columns, `SERIAL_NO`, `TEST_ID` and `RESULT`, and one `VARIANT` column,
+In Company's `FAT_RESULTS` table has ordinary columns, `SERIAL_NO`, `TEST_ID` and `RESULT`, and one `VARIANT` column,
 `RAW`, holding what the test bench wrote. The tests do not write alike. The hydrostatic tests record a `readings` array of
 pressure samples, the gas seat test records bubble counts, the torque test records limits. A fixed schema would need a
 column for every key of every test, empty wherever a test never writes it. A `VARIANT` takes the keys as they come, and
@@ -50,7 +50,7 @@ the path is absent or the array is empty. With `OUTER => TRUE`, a zero-row expan
 `KEY`, `INDEX` and `VALUE`. And for nested data, chain `LATERAL FLATTEN` calls, because the second needs the first's
 output.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's seed script loads `FAT_RESULTS` from CSV and parses the JSON column on the way in:
 

@@ -59,7 +59,7 @@ The second gives a two-hour operation the same weight as a forty-hour one, so a 
 ran fast can lift it far above the true figure. It also divides by zero on any row booked with no actual
 hours.
 
-## In practice at Technik
+## In practice at In Company
 
 **Welding efficiency by plant for September**, over the rows {{topic:sfjoins}} established:
 

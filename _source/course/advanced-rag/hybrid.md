@@ -60,7 +60,7 @@ it is charged when `queryType` is `semantic` and the search string is not empty.
 expands a query into up to ten variants.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 Take a question that mixes an identifier and an idea: *what did `ECN70000042` change about preparation before
 cladding?* The code is an exact term, and the change is a concept. A vector query alone may rank a chunk about
@@ -94,7 +94,7 @@ configuration name are invented.
 <!-- /unknown -->
 
 Three of the page's limits show up at once. The semantic configuration should put `section` in the title slot and `content` after it, and the chunk has to fit the 2,000-token input, so {{topic:chunking}}'s chunks must be small enough that nothing
-is cut. The top 50 is a hard cut, and Technik has near neighbours that compete for it: `SWI70000318`, `DGL70000009`
+is cut. The top 50 is a hard cut, and In Company has near neighbours that compete for it: `SWI70000318`, `DGL70000009`
 and the Standards site's *Weld Overlay Acceptance Criteria* summary all discuss overlay limits. Document type and
 precedence are the agent's job to say aloud, because the ranker will score all three as relevant.
 

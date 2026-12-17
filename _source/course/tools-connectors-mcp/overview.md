@@ -34,7 +34,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-The Technik Production Assistant gains its first real reach. Here is a question it currently cannot
+The In Company Production Assistant gains its first real reach. Here is a question it currently cannot
 answer:
 
 > *"Which CNC program revision should machining use for `P7000001042`?"*
@@ -74,7 +74,7 @@ connection references exist ({{module:publishing-and-environments}}).
 </details>
 
 <details>
-<summary>3. Why does the Technik Production Assistant connect to Snowflake with <code>TECHNIK_AGENT_RO</code> rather than the role of the person asking?</summary>
+<summary>3. Why does the In Company Production Assistant connect to Snowflake with <code>TECHNIK_AGENT_RO</code> rather than the role of the person asking?</summary>
 
 Because a read-only role cannot be talked into writing. Everything an agent reads is potentially
 attacker-controlled — a quality notification description is free text typed by anyone on the shop
@@ -102,6 +102,6 @@ unambiguous; remove or merge tools that overlap; and, if the agent genuinely has
 jobs, split it — child agents inside the agent, or connected agents that run on their own, each
 holding only the tools its job needs. The orchestrator's choice gets harder as the list grows,
 in the same way a menu gets harder to read. {{module:advanced-tools-and-multi-agent}} in Advanced
-splits the Technik assistant
+splits the In Company assistant
 into a production agent and an engineering agent for this reason.
 </details>

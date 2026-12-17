@@ -60,7 +60,7 @@ terms about where they may be processed. Those terms are in the contract, and no
 what they say. If a document came from a customer or supplier, ask its owner before putting it into any
 AI tool.
 
-## In practice at Technik
+## In practice at In Company
 
 You're preparing for a review on project `PRJ-2031` and have three things to summarise:
 

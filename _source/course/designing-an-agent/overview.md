@@ -36,7 +36,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One brief, filled in for the Technik Production Assistant, slot by slot.
+One brief, filled in for the In Company Production Assistant, slot by slot.
 
 {{topic:brief}} writes its role and shows the brief pasted into the instructions going wrong. {{topic:users}}
 names four user groups and gets `SOP70000101` out of the quality team. {{topic:tasks}} turns the scenario's

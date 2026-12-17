@@ -43,7 +43,7 @@ join. Everyone sees a notice when a meeting is being transcribed.
 
 ### Other meetings and other content
 
-- **Meetings outside Technik.** Microsoft: *"Copilot won't work in meetings that are hosted outside
+- **Meetings outside In Company.** Microsoft: *"Copilot won't work in meetings that are hosted outside
   the participant's organization."* A supplier's meeting is outside its reach.
 - **Shared content.** In chats, Copilot can't read images, Loop components or shared files
   ({{topic:teamsask}}).
@@ -62,7 +62,7 @@ people talking at once.
 
 Assume it can get them wrong. A recap is built on the transcript, so it repeats what it misheard.
 
-## In practice at Technik
+## In practice at In Company
 
 Two meetings on the same day, both about revision C of `SWI70000318`, *Cladding Preparation and
 Inspection*.

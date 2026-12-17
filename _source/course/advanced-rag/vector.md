@@ -70,11 +70,11 @@ Some services created before 1 January 2019 do not support vector fields: adding
 Services created after 3 April 2024 have higher vector quotas.
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone has no search index. Its server declares that it "holds metadata, not document text", and
 `get_document` returns a document's title, owner and the status of each revision, and never what it says. Questions about what a
-document says need an index. Technik's engineering questions, such as *which document covers weld prep inspection,
+document says need an index. In Company's engineering questions, such as *which document covers weld prep inspection,
 and what does it say about acceptance criteria?*, are the ones that do.
 
 Suppose the controlled-documents index holds one row per chunk:

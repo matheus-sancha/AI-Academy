@@ -80,7 +80,7 @@ Microsoft's own rule of thumb: for "knowledge discovery and grounded Q&A at scal
 connectors"; for real-time grounding "without copying", use Power Platform connectors. Most organisations
 end up with both, and Microsoft says one agent can use both.
 
-## In practice at Technik
+## In practice at In Company
 
 | Content | Choice | Reasoning |
 |---|---|---|
@@ -89,7 +89,7 @@ end up with both, and Microsoft says one agent can use both.
 | Work orders and operations in Snowflake | Neither, for the Production Assistant: a connector **tool** as `TECHNIK_AGENT_RO` ({{topic:tools}}) | Live knowledge would run as each user's own Snowflake identity, and most of the assistant's users have none |
 | The plant maintenance team's ServiceNow knowledge base, if the assistant later needs it | A Copilot connector | Articles, not transactions; citations matter; an admin indexes it once |
 
-The work order row deserves a closer look. Technik's SAP data is already replicated into Snowflake
+The work order row deserves a closer look. In Company's SAP data is already replicated into Snowflake
 **nightly**, so it is up to a day old before any agent sees it. Indexing it again on top would make answers
 up to *two* days old while sounding just as confident. Staleness compounds quietly, and each layer looks
 reasonable on its own. That is why the replica is queried live, by a tool, and not indexed a second time.

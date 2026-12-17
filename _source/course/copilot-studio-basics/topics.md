@@ -74,11 +74,11 @@ If a topic is mostly conditions, it is a flow in disguise — call an agent flow
 ({{topic:topicsvsflows}}). If it is mostly messages, it is documentation; put it in knowledge. If it has to
 cope with phrasing you cannot enumerate, it is the orchestrator's job, not yours.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness, so **it has no topics**
+The In Company Production Assistant is on the GitHub Copilot harness, so **it has no topics**
 ({{topic:chooseharness}}). What follows is the standard-harness version of the one exchange it considered
-guaranteeing — the design Technik would build if the assistant, or a second agent beside it, lived on the
+guaranteeing — the design In Company would build if the assistant, or a second agent beside it, lived on the
 standard harness.
 
 A *Work order status* topic:

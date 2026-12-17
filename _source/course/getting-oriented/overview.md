@@ -39,7 +39,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One question runs through all six lessons: **where does the Technik Production Assistant belong, and
+One question runs through all six lessons: **where does the In Company Production Assistant belong, and
 what do you need before you can build it?**
 
 The assistant has to answer questions about work orders from SAP data in Snowflake, answer engineering
@@ -101,7 +101,7 @@ evidence you will ever collect ({{topic:licensing}}, {{topic:devenv}}).
 </details>
 
 <details>
-<summary>4. Why should the Technik agent read Snowflake as <code>TECHNIK_AGENT_RO</code> rather than through your own development role, which already works?</summary>
+<summary>4. Why should the In Company agent read Snowflake as <code>TECHNIK_AGENT_RO</code> rather than through your own development role, which already works?</summary>
 
 Because a read-only role cannot be talked into writing. Everything the agent reads is potentially
 attacker-controlled — a quality notification description is free text typed by anyone on the shop

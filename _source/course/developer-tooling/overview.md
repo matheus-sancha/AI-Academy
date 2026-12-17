@@ -52,7 +52,7 @@ One repository, set up once, in the order the decisions actually arrive.
 {{topic:vscode}} opens the editor and commits the first workspace file — an MCP server definition
 that works on a colleague's machine because it names no absolute path. {{topic:localenv}} pins
 Python 3.12, then finds that the agent and the server cannot share an environment because Agent
-Framework requires an older MCP SDK, and puts Technik's Snowflake key behind a path in a gitignored
+Framework requires an older MCP SDK, and puts In Company's Snowflake key behind a path in a gitignored
 file. {{topic:agentmode}} gives an agent session the server's read-only tools, writes one glob so
 that `.env` is never edited unasked, and notes that the shop-floor text which once reached a
 read-only agent can now reach a session holding your shell. {{topic:csvscode}} clones the Production

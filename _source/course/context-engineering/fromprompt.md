@@ -80,7 +80,7 @@ The same page puts the cost plainly: "More context files, larger instruction set
 agent chains all increase token usage and AI credit consumption."
 
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's agent is a small, honest example of an assembled context. Everything the model sees
 before the first question comes from three readable places:

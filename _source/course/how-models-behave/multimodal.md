@@ -2,7 +2,7 @@ Multimodal models accept or produce more than text: images, documents as images,
 video. The prompt-and-context ideas from the rest of this module carry over unchanged — an image is
 tokenised too, and a page of a scanned drawing can cost more tokens than a page of prose.
 
-## Where it fits at Technik
+## Where it fits at In Company
 
 Two realistic uses, and one trap.
 
@@ -16,7 +16,7 @@ unpredictable, and for document processing when it is a form you see a thousand 
 
 **Looking at a photograph of a defect.** A quality engineer photographs surface porosity and asks
 what it might be. The model can describe what it sees and suggest causes. It cannot measure, and it
-has no idea what Technik's acceptance criteria are unless you supply them.
+has no idea what In Company's acceptance criteria are unless you supply them.
 
 **The trap** is a drawing. Engineering drawings are dense, precise and full of small annotations,
 and a model reading one will produce a fluent, confident, partly invented description. Dimensions and

@@ -40,10 +40,10 @@ The page also offers no comparison with {{topic:customconn}} and no when-to-use 
 choice is yours to argue. And its OAuth section is headed "Auth 2.0" and reads "if your MCP server
 uses OAuth 2.0" — copied from the MCP page, which measures how settled this surface is.
 
-## At Technik
+## At In Company
 
 The Teamcenter live-status endpoint {{topic:customconn}} wraps could be added this way in minutes.
-Technik should not, and the reason is reuse rather than preview status: the document revision flow in
+In Company should not, and the reason is reuse rather than preview status: the document revision flow in
 {{module:automation-and-workflows}} needs that call too, and a tool defined inside one agent helps
 only that agent. Reach for this when exactly one agent will ever call the API.
 

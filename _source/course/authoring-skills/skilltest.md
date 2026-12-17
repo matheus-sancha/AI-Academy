@@ -96,7 +96,7 @@ So for a skill you author, the version is the commit and the review is the pull 
 ({{topic:git}}). For one you consume, pin it: an unpinned skill changes behaviour under you on the
 next update.
 
-## In practice at Technik
+## In practice at In Company
 
 `document-revision` gets a trigger table, kept beside the skill in the repository:
 

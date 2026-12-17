@@ -69,7 +69,7 @@ Criteria feed three things, and none of them is the agent:
 The checklist ends on a standard worth adopting from the start: you are done when you can answer stakeholders
 with specifics, not with *"the agent seems okay"*.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's success criteria slot, as first offered: *"It should give accurate answers and save
 people time."* Neither half is visible in an output. Two rounds later:

@@ -24,7 +24,7 @@ tiers on the Global and Data Zone Standard types, not deployment types, although
 priority processing beside them.
 <!-- /volatile -->
 
-## Where it fits at Technik
+## Where it fits at In Company
 
 The capstone's one model deployment is `gpt-4.1-mini` as `GlobalStandard` ([`azure.yaml`, lines 20–22](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/azure.yaml#L20-L22)).
 That is the page's default, and it means a prompt, with any Teamcenter lookup in it, may be processed in any Azure

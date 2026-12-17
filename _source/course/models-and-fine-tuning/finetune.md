@@ -68,7 +68,7 @@ print(job.id, job.status)
 The page validates a grader with `client.fine_tuning.alpha.graders.validate`, a name that marks the API as early. Reinforcement fine-tuning is limited to a few models, and one of them needs an invitation ({{topic:lifecycle}}).
 <!-- /volatile -->
 
-## In practice at Technik
+## In practice at In Company
 
 The classifier from {{topic:decide}} is an SFT job on a model that lists SFT, such as the one the Production Assistant runs on. A person submits it, with the Foundry User role on their own sign-in. The Production Assistant's identity reads Snowflake through one read-only role and has no part in training, and the rule that agents never borrow people's roles applies here too.
 
@@ -77,7 +77,7 @@ First job: defaults, Standard training, and the 420 training and validation noti
 An RFT version would grade with a string comparison on the label, as the page's own exact-answer example does. This course's reading is that for a single correct answer RFT adds a grader to maintain without adding signal.
 
 <!-- unknown since=2026-11 -->
-Nobody ran this job. The SFT page shows `GlobalStandard` as the API value for Global training and gives none for Standard, so the value Technik would pass is unknown. The CLI sample's `epochs: 4`, `batch_size: 8` and `learning_rate_multiplier: 0.1` are, in the page's words, "not defaults for every model". The pages do not say how long a queued job waits.
+Nobody ran this job. The SFT page shows `GlobalStandard` as the API value for Global training and gives none for Standard, so the value In Company would pass is unknown. The CLI sample's `epochs: 4`, `batch_size: 8` and `learning_rate_multiplier: 0.1` are, in the page's words, "not defaults for every model". The pages do not say how long a queued job waits.
 <!-- /unknown -->
 
 ## Design guidance

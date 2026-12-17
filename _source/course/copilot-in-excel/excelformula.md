@@ -58,7 +58,7 @@ Then test it on rows whose answer you already know:
 
 Most wrong formulas fail one of those four.
 
-## In practice at Technik
+## In practice at In Company
 
 A table holds ten supplier material certificates, with a *Yield strength (MPa)* column. The purchase
 specification calls for at least 485 MPa. You ask Copilot:

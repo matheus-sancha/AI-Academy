@@ -56,7 +56,7 @@ Neither page covers reminders, escalations, resubmission or restarting a stalled
 
 A third flow, on a schedule, reads the list for items still **Submitted** and acts on their age: a reminder to the approver at one threshold, an escalation to the next named person at another, and a flag to the document owner past the third. It is the only part that needs the clock, and it keeps no state of its own. If an approval is abandoned, the sweeper resubmits: it creates a new approval, writes the new id to the same item and marks the old id superseded, and flow two ignores a completion whose id is no longer current. That check is what makes a restart safe.
 
-## In practice at Technik
+## In practice at In Company
 
 `ECN70000042` is released and revision C of `SWI70000318` is waiting. The sequential approval in {{topic:approvals}} runs in one run. The cladding process engineer answers in a day. The quality lead is away for six weeks. At day 30 the run times out and the draft sits at **Submitted**.
 
@@ -68,7 +68,7 @@ Re-cut with the split, the submission flow creates the approval and ends. The su
 | 14 days | Ask the next named person on the *Document approvers* list to cover, and tell the owner |
 | 30 days | Replace: create a new approval, record the new id, mark the old one superseded |
 
-The thresholds are Technik's choice. Nothing in the pages sets them. The flow that records the outcome ignores any id that is not the item's current one, so a late answer to the replaced request changes nothing. The release in Teamcenter stays with the owner.
+The thresholds are In Company's choice. Nothing in the pages sets them. The flow that records the outcome ignores any id that is not the item's current one, so a late answer to the replaced request changes nothing. The release in Teamcenter stays with the owner.
 
 The sweeper itself needs watching: a flow that fails every run for 14 days is turned off, so it ends with the alert from {{topic:errors}}.
 

@@ -77,10 +77,10 @@ decision. Its documented pattern is **Start and wait for an approval of text**. 
 generated text and can accept it, edit it or reject it, and the flow continues with the **accepted** text,
 not the original ({{topic:approvals}}).
 
-## In practice at Technik
+## In practice at In Company
 
 When a document owner submits a draft revision for approval, the approvers need to know what changed before
-they read forty pages. Technik's submission flow, a cloud flow covered in {{topic:approvals}}, gets that from
+they read forty pages. In Company's submission flow, a cloud flow covered in {{topic:approvals}}, gets that from
 a prompt, *Summarise revision change*.
 
 | Input | From |

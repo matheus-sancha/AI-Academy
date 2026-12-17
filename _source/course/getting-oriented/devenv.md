@@ -93,7 +93,7 @@ Anything you want to move to a test or production environment travels in a **sol
 every agent inside a custom solution from day one. Retrofitting one later is real work, and
 {{topic:solutions}} explains why, along with what is not yet known for the GitHub Copilot harness.
 
-## In practice at Technik
+## In practice at In Company
 
 The engineer building the Production Assistant works in their own developer environment. They explore
 `SAP_WORK_ORDERS` and the `TC_*` tables in Snowflake using their own role, because understanding the
@@ -101,7 +101,7 @@ data means querying it freely. The agent they build reads the same data as `TECH
 `TECHNIK_AGENT_WH`, and never with the engineer's role.
 
 Two limits are worth predicting for this build. The 2 GB Dataverse database never bites, because
-Technik's data lives in Snowflake and the agent queries it live rather than importing it. The 750
+In Company's data lives in Snowflake and the agent queries it live rather than importing it. The 750
 monthly flow runs *do* bite, once the document-revision approval flow is being tested — a flow under
 development is run far more often than a flow in production, and each test is a run. And AI Builder is
 absent outright, so the supplier-certificate extraction in {{module:automation-and-workflows}} needs a

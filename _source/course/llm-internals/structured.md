@@ -93,12 +93,12 @@ The roadmap named JSON output in Copilot Studio as this topic's second source. T
 so that label was wrong. The Intermediate lesson {{topic:prompts}} covers the format its own sources document.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone uses none of this. Its tools return text, its answers are prose, and its checks read that prose
-({{topic:stageevals}}). The place Technik needs a schema is the supplier material certificate: ten sample PDFs,
+({{topic:stageevals}}). The place In Company needs a schema is the supplier material certificate: ten sample PDFs,
 one per heat of bar, each giving a certificate number, heat number, grade, strengths, elongation and hardness, with
-one supplier reporting strength in ksi. Technik's purchase specification sets a minimum yield strength of 485 MPa.
+one supplier reporting strength in ksi. In Company's purchase specification sets a minimum yield strength of 485 MPa.
 {{module:automation-advanced}} covers a pipeline that reads them, and the schema above would be its extraction step.
 
 It does three jobs. It forces a field for every value, with `null` where a certificate shows none. It closes the

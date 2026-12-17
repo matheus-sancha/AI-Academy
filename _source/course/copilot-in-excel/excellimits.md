@@ -58,7 +58,7 @@ rows) keeps Copilot's work checkable, and the sheet needed it anyway.
 Microsoft says Copilot in Excel was trained mostly on English sources and may do less well when the
 prompt **or the data** is in another language. Portuguese headers are data too.
 
-## In practice at Technik
+## In practice at In Company
 
 A supplier sends a summary spreadsheet with its material certificates. The top row is a merged title. The
 headers are on row 3. There's a blank row between heats, and the strengths read *"520 MPa"*.

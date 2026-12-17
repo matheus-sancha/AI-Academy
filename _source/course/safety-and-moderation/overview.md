@@ -1,6 +1,6 @@
 ## What this module is for
 
-The Technik Production Assistant can now answer, look things up and follow procedures. Before anyone else
+The In Company Production Assistant can now answer, look things up and follow procedures. Before anyone else
 uses it, four questions need an answer, and each of them is a setting or a policy rather than a feature:
 
 - **What will it refuse to say?** Content moderation, and how strict it is.
@@ -42,7 +42,7 @@ One agent, four reviews, all run before it is published.
 
 {{topic:moderation}} runs a twenty-question vocabulary set, heavy on *crack*, *failure* and *kill wing valve*,
 against the assistant's **High** moderation level, and fixes scope in the instructions before it touches the
-level. {{topic:injection}} takes the two quality notifications in Technik's data that carry injected
+level. {{topic:injection}} takes the two quality notifications in the In Company data that carry injected
 instructions, `300001267` and `300001270`, and walks each through five layers. One attack asks for something the
 agent has no way to do. Against the other, only the instruction and the test stand. {{topic:dlp}} writes the assistant's policy
 footprint, connector by connector, and asks the administrator to block unauthenticated chat. {{topic:agentauth}}
@@ -97,12 +97,12 @@ Require authentication from the start, and remember that authentication changes 
 </details>
 
 <details>
-<summary>5. Technik wants the assistant on a supplier portal, with suppliers signing in through their own identity provider. Can the existing agent do it?</summary>
+<summary>5. In Company wants the assistant on a supplier portal, with suppliers signing in through their own identity provider. Can the existing agent do it?</summary>
 
 No. A non-Microsoft identity provider needs **Authenticate manually**, and the GitHub Copilot harness offers only
 **No authentication** and **Authenticate with Microsoft**. Teams also supports only **Authenticate with
 Microsoft**, so one agent cannot serve both.
 
 It is a second agent on the standard harness. It also should not inherit `TECHNIK_AGENT_RO`, which was scoped
-for Technik's own engineers, not for suppliers ({{topic:agentauth}}, {{topic:connauth}}).
+for In Company's own engineers, not for suppliers ({{topic:agentauth}}, {{topic:connauth}}).
 </details>

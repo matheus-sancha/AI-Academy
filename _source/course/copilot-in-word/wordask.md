@@ -40,7 +40,7 @@ content**, so a point near the end can arrive without a pointer back to where it
 Asking for a quote rather than a paraphrase is the habit from {{topic:hallucination}}: a quote is
 either in the document or it isn't.
 
-## In practice at Technik
+## In practice at In Company
 
 ### Summarising `SWI70000318`
 

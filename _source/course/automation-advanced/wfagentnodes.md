@@ -54,7 +54,7 @@ The page's one caution about AI: results can vary when actions use AI or retriev
 Naming. The overview calls its harness the **Microsoft Copilot harness** and its title reads *Workflows overview (Microsoft Copilot)*, where the rest of this course says GitHub Copilot harness. Whether that is a rename or a second harness the page does not say, so check which one your agent is on ({{topic:chooseharness}}).
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 Supplier certificates, as the module's example, rebuilt as a workflow instead of the AI Builder flow in {{topic:docproc}}:
 

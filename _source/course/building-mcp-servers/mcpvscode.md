@@ -92,7 +92,7 @@ with a server, and how a `uv run --directory` launch resolves its working direct
 unverified here as they were in {{topic:agentmode}} — check both on your first real run.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Teamcenter server's whole development loop is a question, an answer and a comparison. The
 repository ships the launch definition on the compatibility path:

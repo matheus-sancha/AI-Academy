@@ -86,9 +86,9 @@ after any change, not only the case you were fixing. And re-run it when the mode
 ({{topic:model}}): Microsoft says outright that a model update can change how an agent reads its
 instructions.
 
-## In practice at Technik
+## In practice at In Company
 
-Three rules from early drafts of the Technik Production Assistant's instructions, and what they became:
+Three rules from early drafts of the In Company Production Assistant's instructions, and what they became:
 
 | Draft | Rewritten |
 |---|---|

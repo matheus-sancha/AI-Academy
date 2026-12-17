@@ -41,7 +41,7 @@ replaced outright. Session length, timeouts, concurrency and log retention are u
 everything here is standard-harness only.
 <!-- /unknown -->
 
-## At Technik
+## At In Company
 
 Supplier material certificates arrive through a portal with no API — the one case where this earns
 its place. Run it on a dedicated Cloud PC, with that portal and nothing else allow-listed, under an

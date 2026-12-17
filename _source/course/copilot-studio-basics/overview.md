@@ -1,6 +1,6 @@
 ## What this module is for
 
-{{module:agent-fundamentals}} decided what the Technik Production Assistant is and which harness it runs
+{{module:agent-fundamentals}} decided what the In Company Production Assistant is and which harness it runs
 on. This module is the build surface: where things are, what is fixed the moment you create an agent,
 what a conversation holds, and how to see what your agent actually did.
 
@@ -44,7 +44,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-The Technik Production Assistant gets built, and every lesson looks at the same agent from a different
+The In Company Production Assistant gets built, and every lesson looks at the same agent from a different
 side.
 
 {{topic:tour}} and {{topic:create}} set it up: one knowledge source, `SOP70000101`, a description that
@@ -85,7 +85,7 @@ Start a **new chat** and ask again. A skill binds when a conversation starts, so
 cannot see it whether the upload worked or not — and a skill that fails its load-time checks is skipped
 silently, so both cases look identical there.
 
-If the new chat produces Technik's format, nothing was wrong. If it does not, check whether the skill is
+If the new chat produces In Company's format, nothing was wrong. If it does not, check whether the skill is
 listed in Build; if it is missing, it failed a check. Only a skill that is listed but not used is a real
 description problem. Repackaging first wastes the afternoon on a skill that was probably fine. Note the
 contrast: saved instructions, a new tool and a model change reach a running conversation on the next turn;
@@ -127,7 +127,7 @@ Probably not. On the GitHub Copilot harness the agent creates and edits Word, Ex
 files natively and offers them for download, with nothing to configure — so the script reproduces something
 the harness already does, and adds code to maintain and a sandbox run to pay for.
 
-What the harness cannot know is Technik's rules: which columns a QN summary carries, that `DEFECT_TYPE` is
+What the harness cannot know is In Company's rules: which columns a QN summary carries, that `DEFECT_TYPE` is
 quoted verbatim, how a controlled document is laid out. Those belong in a skill's instructions or template,
 and the harness still writes the file. Two limits to design around: a created file over 10 MB is not
 returned, and files are deleted 28 days after the conversation's last activity, so anything worth keeping

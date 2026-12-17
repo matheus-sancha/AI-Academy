@@ -4,7 +4,7 @@ Copilot Studio's evaluation does more than one General quality run, in two place
 the standard harness offers seven more test methods, one of them a custom method you define with
 instructions and labels. Beside it, the Copilot Agent Kit runs richer tests: multi-turn conversations
 with critical and noncritical steps, plan validation, and attachment checks. The methods page says
-outright that it describes the standard harness, and the Technik Production Assistant is not on it.
+outright that it describes the standard harness, and the In Company Production Assistant is not on it.
 So this lesson is about choosing well when you are, and what the capstone does instead.
 
 ## Why it matters
@@ -91,7 +91,7 @@ connector. The kit page does not say which harness its tests target, or whether 
 agent on the GitHub Copilot harness. {{topic:agentkit}} covers the kit as a product.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant is on the GitHub Copilot harness, so none of the tables above reaches it.
 Take its work-order capability built as a standard-harness design, an illustration in the scenario's

@@ -99,7 +99,7 @@ descriptions, add exclusions, merge or remove overlapping entries, and finally s
 ({{topic:connected}}). Every entry also costs context on every turn, which is the other reason to keep
 the list short ({{topic:contextcost}}).
 
-## In practice at Technik
+## In practice at In Company
 
 By the end of this level the assistant's catalogue holds five tools, two knowledge sources and a skill. A single question exercises most of the decision:
 

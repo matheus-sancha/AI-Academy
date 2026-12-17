@@ -83,7 +83,7 @@ usage, and viewers need at least Reader on the Application Insights resource. An
 makers connecting at all by blocking the *Application Insights in Copilot Studio* connector in a data
 policy.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone's hosted agent gets tracing in stage 5 as a portal step, since azd's project schema has no
 Application Insights setting. `base.bicep` creates the resource, and the reader connects it under

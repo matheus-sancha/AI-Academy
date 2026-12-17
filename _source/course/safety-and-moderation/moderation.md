@@ -64,9 +64,9 @@ check": wrong content in a source can reach a user with every filter passed. It 
 foolproof". Moderation is one layer. Grounding ({{topic:genai}}), least privilege ({{topic:connauth}}) and
 testing ({{module:testing-and-evaluation}}) are others, and none of them stands in for the rest.
 
-## In practice at Technik
+## In practice at In Company
 
-The Technik Production Assistant is on the GitHub Copilot harness, so it has one moderation level to set. Its
+The In Company Production Assistant is on the GitHub Copilot harness, so it has one moderation level to set. Its
 settings review in {{topic:genai}} put it at **High**, *then tested*. This is the testing.
 
 Build a **vocabulary set**: twenty questions engineers actually ask, written in their words, and weighted
@@ -98,7 +98,7 @@ If one does fire, work in this order:
 
 > [!WARNING]
 > A filtered-content error on a QN question can also mean the *QN* tripped the filter, not the question.
-> Technik's notification text is typed by people and some of it contains injected instructions, which are
+> In Company's notification text is typed by people and some of it contains injected instructions, which are
 > exactly what the indirect-attack check looks for. {{topic:injection}} works through that case.
 
 ## Design guidance

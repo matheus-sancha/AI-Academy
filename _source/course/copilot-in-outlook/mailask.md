@@ -57,11 +57,11 @@ Microsoft's pages don't say whether the chat pane reads the thread you have open
 a long thread the summary reads.
 <!-- /verified -->
 
-## In practice at Technik
+## In practice at In Company
 
 Three controlled documents are past their review date: `SOP70000114` *Engineering Change Notification
 Process*, `SWI70000318` *Cladding Preparation and Inspection* and `TDS70000044`, a technical datasheet.
-Technik's document controller started a thread about them. It has run to twenty-three messages.
+In Company's document controller started a thread about them. It has run to twenty-three messages.
 
 The controller selects **Summary by Copilot**. It reads well:
 
@@ -72,7 +72,7 @@ The controller reads it for the three things.
 
 **Decided.** Citation [1] opens message 6, where the owners did agree to re-review all three. But
 message 21, from the datasheet's owner, proposes something else: `TDS70000044` describes a coating
-Technik no longer buys, so it should be withdrawn, not reviewed. Message 22 agrees. The summary's
+In Company no longer buys, so it should be withdrawn, not reviewed. Message 22 agrees. The summary's
 decision was true a fortnight ago.
 
 **Open.** Message 14 asked whether `SOP70000114` needs a full review or only a date change. Nobody

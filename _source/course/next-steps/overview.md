@@ -27,7 +27,7 @@ By the end of this module you should be able to:
 
 ## The thread through this module
 
-One engineer, just finished with the Technik Production Assistant, sits the checkpoint against a smaller agent
+One engineer, just finished with the In Company Production Assistant, sits the checkpoint against a smaller agent
 they built the same month: a FAT checklist helper. Its brief has a task that is really an area, its Snowflake
 connection runs as the engineer who made it, and it lives in the default solution. Each failure sends them to
 one module, and they sit the checkpoint again on the rebuilt helper.

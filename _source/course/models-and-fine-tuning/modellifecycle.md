@@ -59,7 +59,7 @@ Neither page says what happens to a fine-tuned deployment when its base model's 
 
 The page says not to wait for Microsoft's official replacement, which is declared only about 90 to 120 days before the date. It tells you to evaluate candidates against "your own application, prompts, and representative data", and to "compare quality, latency, and cost together rather than relying on public benchmarks alone". Before moving, confirm API compatibility, feature support, deployment type, region, capacity and quota. A separate *Model migration process* page covers the steps. This lesson did not read it.
 
-## In practice at Technik
+## In practice at In Company
 
 The capstone pins `version: "2025-04-14"` on `GlobalStandard` ([`azure.yaml`, lines 15–22](https://github.com/matheus-sancha/technik-capstone/blob/v1.0.0/azure.yaml#L15-L22)). The page's dates give it a retirement of 14 April 2027, and Global Standard is a type Microsoft upgrades. `azure.yaml` sets no upgrade option, so the agent could be answering from a different model on that date, with no commit behind it.
 

@@ -29,13 +29,13 @@ description to a third agent, you are hand-building what a shared knowledge base
 The questions do not change. Who may see it? How stale may it be? Which source governs? A shared layer is
 one more layer, and staleness compounds across layers ({{topic:connectorknowledge}}).
 
-## Where they would fit at Technik
+## Where they would fit at In Company
 
 **Work IQ** fits the questions the Production Assistant cannot answer because they are not about documents
 or data at all: *"Has anyone replied in Teams about the concession on `300001234`?"* That context lives in
 mail and chat, so per-user permissions are essential, and Work IQ's user scoping provides them.
 
-**Foundry IQ** fits the day Technik has more than one agent. Once the assistant is split into a production
+**Foundry IQ** fits the day In Company has more than one agent. Once the assistant is split into a production
 agent and an engineering agent ({{module:advanced-tools-and-multi-agent}}), both need the controlled
 documents. Configuring that retrieval twice is how two agents drift apart.
 

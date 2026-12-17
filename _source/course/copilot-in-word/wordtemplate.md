@@ -7,7 +7,7 @@ revision**. It has no number and no approval, and it goes through the same revie
 
 ## Why it matters
 
-At Technik, every new controlled document starts from `GWI70000027`, the *Controlled Document Authoring
+At In Company, every new controlled document starts from `GWI70000027`, the *Controlled Document Authoring
 Template*. Reviewers read a draft against that structure. Ask Copilot for *"a work instruction for
 recording overlay thickness"* and you get something that looks like a work instruction: its own
 headings, its own order, sections the template doesn't have and none of the ones it requires. Now you're
@@ -55,7 +55,7 @@ source, one prompt, checked before the next.
 Copilot can't release anything, and it doesn't know what is released. Everything it writes into the
 template is a proposal, exactly like text you typed yourself.
 
-## In practice at Technik
+## In practice at In Company
 
 ### A new Local Work Instruction
 
@@ -100,10 +100,10 @@ The finished draft goes into review like any other. Copilot doesn't shorten that
 
 ## Key terms
 
-**Controlled document**: a document whose structure, review and release are governed. At Technik,
+**Controlled document**: a document whose structure, review and release are governed. At In Company,
 work instructions, SOPs and the rest of the document set.
 
-**Template**: the document a new controlled document starts from. At Technik, `GWI70000027`.
+**Template**: the document a new controlled document starts from. At In Company, `GWI70000027`.
 
 **Released revision**: the approved version with a number and revision letter. Work is done to this,
 never to a draft.

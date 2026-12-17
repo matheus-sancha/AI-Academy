@@ -65,7 +65,7 @@ and nothing on the tables behind it.
 - **"Changes to a table are not automatically propagated to views."** Drop or rename a column in the
   replica and "the views on that table might become invalid", along with every tool that reads them.
 
-## In practice at Technik
+## In practice at In Company
 
 The Production Assistant's efficiency tool, `Get operation efficiency`, reads one view. It holds one row per work order
 operation, with the stale confirmations removed:

@@ -61,15 +61,15 @@ held.
 
 <!-- unknown since=2026-10 -->
 The curated pages do not give Snowflake's credit rates per warehouse size, or the minimum time a resumed
-warehouse is billed for. Both decide what one agent question costs. Check them with whoever owns Technik's
+warehouse is billed for. Both decide what one agent question costs. Check them with whoever owns In Company's
 Snowflake account before sizing a warehouse for an agent.
 <!-- /unknown -->
 
-## In practice at Technik
+## In practice at In Company
 
-Technik's SAP and Teamcenter data is replicated nightly into one database and one schema:
+In Company's SAP and Teamcenter data is replicated nightly into one database and one schema:
 
-| Thing | Technik's | Notes |
+| Thing | In Company's | Notes |
 |---|---|---|
 | Database | `TECHNIK_DW` | The replicated warehouse data |
 | Schema | `OPS` | All 13 tables, `SAP_*`, `TC_*` and `FAT_RESULTS` |

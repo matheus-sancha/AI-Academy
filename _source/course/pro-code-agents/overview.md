@@ -12,7 +12,7 @@ lessons keep a list: retrieval over Microsoft 365 content, a channel, evaluation
 runtime, an identity.
 
 So the choice is made **per component, by its hardest requirement**, and a working system spans
-several routes. Technik's does. The Production Assistant stays in Copilot Studio, its Teamcenter
+several routes. In Company's does. The Production Assistant stays in Copilot Studio, its Teamcenter
 server is code, and the capstone agent is Agent Framework on a Foundry hosted agent. The second half
 of the module shows the trade running the other way too. Having taken the engine, you hand the
 runtime back to Foundry, and in the last lesson you keep a configured platform and bring it one
@@ -79,7 +79,7 @@ all, one owned model inside a configured product.
 ## Self-check
 
 <details>
-<summary>1. A manager wants the revision summaries in the document approval flow to come from a model Technik has deployed in Foundry. A colleague proposes rebuilding the Production Assistant in Agent Framework to get it. What do you say?</summary>
+<summary>1. A manager wants the revision summaries in the document approval flow to come from a model In Company has deployed in Foundry. A colleague proposes rebuilding the Production Assistant in Agent Framework to get it. What do you say?</summary>
 
 That the requirement belongs to one component, and the route is chosen per component by its hardest
 requirement. The summaries come from one prompt in the submission flow. Nothing on the assistant's
@@ -110,7 +110,7 @@ because the page never says what it checks ({{topic:plugins}}, {{topic:declarati
 </details>
 
 <details>
-<summary>3. Technik wants the capstone agent in Teams by Friday, and the fastest route is to publish it from Foundry. What do you check first, and what do you check second?</summary>
+<summary>3. In Company wants the capstone agent in Teams by Friday, and the fastest route is to publish it from Foundry. What do you check first, and what do you check second?</summary>
 
 Identity first. The agent reaches its MCP server as its own Entra identity, and the server admits
 only callers holding `Teamcenter.Read`. The publish route "Automatically provisions Azure Bot
@@ -127,7 +127,7 @@ stream. The hosted server always streams, so this is the normal path and not an 
 </details>
 
 <details>
-<summary>4. After an ECN is released, Technik wants open work orders on superseded revisions found and their planners told, with a manufacturing engineer approving each notice. Agent, workflow or function?</summary>
+<summary>4. After an ECN is released, In Company wants open work orders on superseded revisions found and their planners told, with a manufacturing engineer approving each notice. Agent, workflow or function?</summary>
 
 All three, in the framework's order of preference. "If you can write a function to handle the task,
 do that instead of using an AI agent." Reading the ECN's affected items and finding the operations
