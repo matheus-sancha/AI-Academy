@@ -165,6 +165,12 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | co-authoring / co-authors | editar junto / quem está editando junto | `excellimits`, the Excel `overview` |
 | per-prompt limit | limite por prompt | key term in `wordlimits` |
 | overflow (text) / overflows | transbordamento / transborda | text that doesn't fit its placeholder; `pptbrand` |
+| Prioritize (the Outlook feature, in prose) | priorização | the feature noun, *a priorização*; its uses as a name in `mailtriage` (the TL;DR, the key term) sit in `unknown` blocks, and the control is the *Priorizar* label in *UI labels* |
+| triage | triagem | key term in `mailtriage` |
+| rule (Outlook) | regra | key term in `mailtriage`: *as suas próprias regras* |
+| chat (Teams) | chat | masculine, *o chat*; the key term in `teamsask` defines it as *uma troca de mensagens* |
+| channel / post (in a channel) | canal / publicação | *publicar* for *post*; key term *Canal* in `teamsask` |
+| meeting options | opções da reunião | key term in `teamslimits`; the menu itself is the *Opções de reunião online* label |
 
 ## UI labels
 
@@ -178,16 +184,17 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | Edit / Chat only | Editar / Somente chat | deck (Excel) |
 | Agent Mode | Modo Agente | deck (PowerPoint) |
 | Insert below / Replace | Inserir abaixo / Substituir | deck (Word) |
-| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook) |
-| Recap | Recapitulação | deck (Teams) |
+| Coaching by Copilot / Apply all suggestions | Orientação do Copilot / Aplicar todas as sugestões | deck (Outlook), `mailmake`, the Outlook `overview` |
+| Recap | Recapitulação | deck (Teams), `teamslimits`, `teamsrecap` |
 | Summary by Copilot / Summarize / Summarize a file | Resumo do Copilot / Resumir / Resumir um arquivo | `mailask` |
 | Draft / Draft with Copilot / Generate / Keep it / Help me write / Help me reply | Rascunho / Rascunho com o Copilot / Gerar / Manter / Ajude-me a escrever / Ajude-me a responder | `mailmake` |
 | tone / clarity / reader sentiment | tom / clareza / sentimento do leitor | `mailmake` |
 | Settings > Copilot > Prioritize | Configurações > Copilot > Priorizar | `mailtriage` |
+| "Can't summarise" | "Não é possível resumir" | `maillimits` |
 | Open Copilot / Show more / Send / More actions > Summarize thread / Sources | Abrir o Copilot / Mostrar mais / Enviar / Mais ações > Resumir conversa / Fontes | `teamsask` |
-| Rewrite with Copilot / Rewrite / Adjust / Make it / Make it sound / Replace / Edit / Done / Custom Tone | Reescrever com o Copilot / Reescrever / Ajustar / Deixar / Fazer soar / Substituir / Editar / Concluído / Tom personalizado | `teamsmake` |
+| Rewrite with Copilot / Rewrite / Adjust / Make it / Make it sound / Concise / confident / Replace / Edit / Done / Custom Tone | Reescrever com o Copilot / Reescrever / Ajustar / Deixar / Fazer soar / Conciso / confiante / Substituir / Editar / Concluído / Tom personalizado | `teamsmake`, the Teams `overview` |
 | View recap / Recording / Transcript / AI notes / Mentions / Speakers / Chapters | Exibir recapitulação / Gravação / Transcrição / Anotações de IA / Menções / Locutores / Capítulos | `teamsrecap` |
-| Allow Copilot and Facilitator / Online meeting options > Copilot and other AI / During and after the meeting / Only during the meeting / Off | Permitir Copilot e Facilitador / Opções de reunião online > Copilot e outras IAs / Durante e após a reunião / Somente durante a reunião / Desativado | `teamslimits` |
+| Allow Copilot and Facilitator / Online meeting options > Copilot and other AI / During and after the meeting / Only during the meeting / Off | Permitir Copilot e Facilitador / Opções de reunião online > Copilot e outras IAs / Durante e após a reunião / Somente durante a reunião / Desativado | `teamslimits`, the Teams `overview` |
 | Record and transcribe > Start transcription | Gravar e transcrever > Iniciar transcrição | `teamslimits` |
 | Built for your org / Built with Power Platform / Add / Built by your org / About / Start over | Criado para sua organização / Criado com o Power Platform / Adicionar / Criado pela sua organização / Sobre / Recomeçar | `usingagents` |
 | Auto / Quick Response / Think deeper | Automático / Resposta rápida / Pensar mais a fundo | `m365chat` |

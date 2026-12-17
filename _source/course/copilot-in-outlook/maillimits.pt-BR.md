@@ -87,8 +87,10 @@ documento na conversa e a envia.
 
 ## Prompts para experimentar
 
+<!-- unknown since=2026-12 -->
 **Antes e depois: a ressalva perdida.** *Ponto de partida:* a resposta *"Confirmado, retirar"* do responsável,
-com a opção de ajuda para responder.
+com **Ajude-me a responder** (*Help me reply*).
+<!-- /unknown -->
 
 ```text
 Responda confirmando que a TDS70000044 será retirada.
@@ -124,13 +126,15 @@ Liste todas as datas, compromissos, nomes e números de documento da mensagem ab
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
 | Falta um alerta do início da conversa | Levantado uma vez e sem resposta, então não é um ponto principal | Procure condições e perguntas antes de responder |
 | Um compromisso errado foi enviado | Um rascunho fluente foi enviado sem ser lido | Leia toda mensagem por inteiro antes de enviar |
 | Nada de Copilot numa caixa de correio compartilhada | O Copilot só funciona na sua caixa de correio principal | Leia você mesmo |
-| O Copilot avisa que não consegue resumir uma mensagem criptografada | S/MIME e a Criptografia de Chave Dupla ficam fora do alcance dele | Leia você mesmo a mensagem |
-| Um resumo genérico para preparar uma reunião | Pouca coisa foi compartilhada sobre a reunião | Acrescente você mesmo os documentos, ou prepare-se sem ele |
+| *"Não é possível resumir"* (*"Can't summarise"*) numa mensagem criptografada | S/MIME e a Criptografia de Chave Dupla ficam fora do alcance dele | Leia você mesmo a mensagem |
+| Um resumo genérico para preparar uma reunião | Pouca coisa foi compartilhada sobre a reunião | Acrescente você mesmo os documentos, ou prepare-se sem o Copilot |
+<!-- /unknown -->
 
 ## Termos-chave
 

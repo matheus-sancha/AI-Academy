@@ -135,12 +135,14 @@ quê, até quando. Indique a mensagem por trás de cada ponto.
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
 | A decisão do resumo foi revertida depois | Um resumo pondera a conversa inteira, não a mensagem mais recente | Leia as últimas mensagens antes de agir |
 | Falta uma pergunta sem resposta | Ninguém a repetiu, então ela não pareceu importante | Pergunte o que ainda está em aberto, ou procure as perguntas passando os olhos |
 | Um ponto que você não encontra em nenhuma mensagem | Sem citação, ou foi deduzido | Abra a citação; se não houver, não confie nele |
-| A decisão está no anexo, não no e-mail | O resumo da conversa cobre as mensagens | Use a opção de resumir o arquivo, ou abra o arquivo |
+| A decisão está no anexo, não no e-mail | O resumo da conversa cobre as mensagens | Use **Resumir um arquivo** (*Summarize a file*), ou abra o arquivo |
+<!-- /unknown -->
 
 ## Termos-chave
 

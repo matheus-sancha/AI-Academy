@@ -112,11 +112,13 @@ over*) para recebê-la. O caminho foi conferido na interface em inglês; os nome
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
 | Resposta fluente, sem citações, sobre um assunto que ele deveria conhecer | Fora dos documentos dele, respondida a partir de conhecimento geral | Trate-a como palpite; pergunte ao responsável pelo documento |
 | Boas respostas num chat individual, respostas fracas num canal | Sem conhecimento do SharePoint nos canais | Pergunte a ele num chat individual |
-| Quem publicou diz que corrigiu, e você recebe a resposta antiga | A sua conversa é anterior à atualização | Recomece a conversa (*Start over*) |
+| Quem publicou diz que corrigiu, e você recebe a resposta antiga | A sua conversa é anterior à atualização | Digite **Recomeçar** (*Start over*) |
+<!-- /unknown -->
 
 ## Termos-chave
 

@@ -4,11 +4,13 @@ source: 1b440e2b
 ---
 ## TL;DR
 
-O Copilot no Teams pode dizer a que ponto chegou um chat longo ou uma conversa de canal, com fontes
+<!-- unknown since=2026-12 -->
+O Copilot no Teams pode dizer a que ponto chegou um chat longo ou uma conversa de canal, com **Fontes**
 (*Sources*) que abrem as mensagens por trás de cada ponto. Pergunte o que foi decidido e o que ainda está em
 aberto, depois abra essas mensagens antes de agir. Dois limites pegam as pessoas de surpresa: por padrão, o
 Copilot só lê os últimos 30 dias, e ele não consegue ler arquivos, imagens nem componentes do Loop
 compartilhados na conversa.
+<!-- /unknown -->
 
 ## Por que isso importa
 
@@ -105,7 +107,10 @@ ultrassom antes do revestimento? Ninguém respondeu. Colocar tudo em dia levou d
 
 ## Prompts para experimentar
 
-**O que ainda está em aberto.** *Ponto de partida:* as respostas da conversa, com o Copilot aberto.
+<!-- unknown since=2026-12 -->
+**O que ainda está em aberto.** *Ponto de partida:* as respostas da conversa, com **Abrir o Copilot**
+(*Open Copilot*).
+<!-- /unknown -->
 
 ```text
 Leia esta conversa inteira desde que a ECN70000042 foi liberada. Quais perguntas ainda não têm resposta?
@@ -140,12 +145,14 @@ porosidade.
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
 | Algo "ainda em discussão" foi resolvido há muito tempo | A resposta só leu os últimos 30 dias | Informe o período no prompt |
 | A resposta menciona um arquivo, mas não o que ele diz | O Copilot não consegue ler arquivos, imagens nem componentes do Loop na conversa | Abra o arquivo |
-| Não há a opção de resumir a conversa | A conversa tem menos de 1.000 caracteres | Leia-a; ela é curta |
+| Não há a opção **Resumir conversa** (*Summarize thread*) | A conversa tem menos de 1.000 caracteres | Leia-a; ela é curta |
 | Um ponto que você não encontra em nenhuma mensagem | Ele não tem fonte | Não aja com base nele até encontrar a mensagem |
+<!-- /unknown -->
 
 ## Termos-chave
 

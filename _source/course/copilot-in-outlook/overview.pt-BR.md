@@ -35,8 +35,12 @@ Ao final deste módulo, você deve conseguir:
 
 - ler o resumo de uma conversa em busca do que foi decidido, do que ainda está em aberto e de quem deve o
   quê, e conferir cada ponto na mensagem que ele cita;
+
+<!-- unknown since=2026-12 -->
 - escrever você mesmo os fatos de uma resposta, depois usar a orientação para mudar como ela é recebida,
-  e conferir o que a opção de aplicar todas as sugestões reescreveu;
+  e conferir o que *Aplicar todas as sugestões* (*Apply all suggestions*) reescreveu;
+<!-- /unknown -->
+
 - configurar a priorização da caixa de entrada antes de precisar dela, ensinar a ela o que importa para
   você e tratar as marcações dela como ponto de partida;
 - dizer o que o Copilot no Outlook não alcança (caixas de correio compartilhadas, de arquivo morto e de
@@ -75,12 +79,19 @@ decisões, perguntas em aberto e responsáveis, não da história. Releia {{topi
 
 Nada lhe informou os fatos, então ele forneceu fatos prováveis, e uma prorrogação é um compromisso que
 você não pode assumir. Escreva você mesmo os fatos: qual documento, qual data, o que você precisa de cada
-responsável. Depois use a orientação do Copilot (*Coaching by Copilot*) para melhorar o tom e a clareza.
-Se escolher aplicar todas as sugestões, leia o que ele reescreveu, porque ele gera o texto de novo. Releia {{topic:mailmake}}.
+responsável.
+
+<!-- unknown since=2026-12 -->
+Depois use **Orientação do Copilot** (*Coaching by Copilot*) para melhorar o tom e a clareza. Se
+escolher *Aplicar todas as sugestões* (*Apply all suggestions*), leia o que ele reescreveu, porque ele
+gera o texto de novo.
+<!-- /unknown -->
+
+Releia {{topic:mailmake}}.
 </details>
 
 <details>
-<summary>3. Você voltou de uma semana fora. Ligou a priorização (*Prioritize*) na manhã em que voltou, e nenhum e-mail da semana passada está marcado. Está com defeito?</summary>
+<summary>3. Você voltou de uma semana fora. Ligou a priorização (Prioritize) na manhã em que voltou, e nenhum e-mail da semana passada está marcado. Está com defeito?</summary>
 
 Não. O Copilot só prioriza os e-mails que chegam depois que o recurso é ligado. Ele não volta às mensagens
 mais antigas. Ligue-o antes de precisar dele, e ensine-o nas configurações dele com frases como *"É sobre

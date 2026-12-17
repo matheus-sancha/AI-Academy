@@ -4,11 +4,13 @@ source: 93c9e6df
 ---
 ## TL;DR
 
-Depois de uma reunião gravada ou transcrita, a recapitulação dela (*Recap*) reúne a transcrição, anotações
-geradas por IA e tarefas de acompanhamento, além dos momentos em que o seu nome apareceu. Para a maioria das
-pessoas, é o recurso mais útil do Copilot, e o mais caro quando está errado: uma tarefa com o nome errado é
-um compromisso que aquela pessoa nunca assumiu. Confira cada tarefa na transcrição antes de repassar as
-anotações.
+<!-- unknown since=2026-12 -->
+Depois de uma reunião gravada ou transcrita, a **Recapitulação** (*Recap*) dela reúne a transcrição,
+anotações geradas por IA e tarefas de acompanhamento, além dos momentos em que o seu nome apareceu. Para a
+maioria das pessoas, é o recurso mais útil do Copilot, e o mais caro quando está errado: uma tarefa com o
+nome errado é um compromisso que aquela pessoa nunca assumiu. Confira cada tarefa na transcrição antes de
+repassar as anotações.
+<!-- /unknown -->
 
 ## Por que isso importa
 
@@ -48,16 +50,20 @@ políticas da sua organização"*. Copie as tarefas para um lugar permanente.
 
 ### Perguntando sobre a reunião
 
-Você também pode perguntar ao Copilot sobre a reunião, a partir do chat da reunião ou da guia de
-recapitulação, com as suas próprias palavras. Os exemplos da Microsoft incluem *"Que ideias foram
+<!-- unknown since=2026-12 -->
+Você também pode perguntar ao Copilot sobre a reunião, a partir do chat da reunião ou da guia
+**Recapitulação** (*Recap*), com as suas próprias palavras. Os exemplos da Microsoft incluem *"Que ideias foram
 discutidas?"* e *"Onde discordamos sobre este assunto?"* Depois da reunião, o Copilot responde a partir da
 transcrição e do chat da reunião.
+<!-- /unknown -->
 
 ### Conferindo uma tarefa
 
-Confira uma tarefa com a visualização de quem falou quando (*Speakers*) e com os nomes e registros de
-horário da transcrição. Encontre o momento em que a tarefa foi combinada. Leia quem disse *"eu faço"*, não
-só quem levantou o assunto.
+<!-- unknown since=2026-12 -->
+Confira uma tarefa com a visualização **Locutores** (*Speakers*) e com os nomes e registros de horário da
+transcrição. Encontre o momento em que a tarefa foi combinada. Leia quem disse *"eu faço"*, não só quem
+levantou o assunto.
+<!-- /unknown -->
 
 ## Na prática na In Company
 
@@ -100,7 +106,10 @@ recapitulação.
 
 ## Prompts para experimentar
 
-**Uma decisão e o responsável por ela.** *Ponto de partida:* a guia de recapitulação da reunião.
+<!-- unknown since=2026-12 -->
+**Uma decisão e o responsável por ela.** *Ponto de partida:* a guia **Recapitulação** (*Recap*) da
+reunião.
+<!-- /unknown -->
 
 ```text
 O que decidimos sobre o limite de porosidade da seção 5 da SWI70000318, e quem disse que atualizaria o
@@ -118,7 +127,9 @@ terminar?
 
 *Confira:* leia você mesmo esses trechos da transcrição.
 
-**Antes e depois: um resumo geral.** *Ponto de partida:* a guia de recapitulação.
+<!-- unknown since=2026-12 -->
+**Antes e depois: um resumo geral.** *Ponto de partida:* a guia **Recapitulação** (*Recap*).
+<!-- /unknown -->
 
 ```text
 Resuma a reunião.

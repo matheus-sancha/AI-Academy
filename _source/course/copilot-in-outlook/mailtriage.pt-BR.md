@@ -4,11 +4,13 @@ source: c183517a
 ---
 ## TL;DR
 
-Depois de um tempo fora, a pergunta útil é *"o que precisa de mim?"*. O recurso de priorização do Copilot
-(*Prioritize*) marca os e-mails recebidos como de prioridade alta, normal ou baixa e diz por quê. Você pode
-ensinar a ele o que importa para você. Duas coisas o limitam: ele só marca os e-mails que chegam depois que
-você o liga, e não tem como saber quais das suas conversas realmente importam. As marcações dele são onde
-a triagem começa, não onde ela termina.
+<!-- unknown since=2026-12 -->
+Depois de um tempo fora, a pergunta útil é *"o que precisa de mim?"*. O recurso **Priorização**
+(*Prioritize*) do Copilot marca os e-mails recebidos como de prioridade alta, normal ou baixa e diz por quê.
+Você pode ensinar a ele o que importa para você. Duas coisas o limitam: ele só marca os e-mails que chegam
+depois que você o liga, e não tem como saber quais das suas conversas realmente importam. As marcações dele
+são onde a triagem começa, não onde ela termina.
+<!-- /unknown -->
 
 ## Por que isso importa
 
@@ -32,7 +34,7 @@ Copilot mostra algumas linhas explicando por que acha que a mensagem importa par
 ordenar a lista por prioridade.
 <!-- /verified -->
 
-A explicação permite que você discorde de uma marcação em segundos, em vez de aceitá-la por confiança.
+A explicação permite que você discorde de uma marcação em segundos, em vez de aceitá-la sem questionar.
 
 ### Ensinando o que importa
 
@@ -101,7 +103,10 @@ estavam nela.
 
 ## Prompts para experimentar
 
-**Ensine a priorização.** *Ponto de partida:* a configuração de priorização do Copilot no Outlook.
+<!-- unknown since=2026-12 -->
+**Ensine a priorização.** *Ponto de partida:* **Configurações** (*Settings*) > **Copilot** > **Priorizar**
+(*Prioritize*).
+<!-- /unknown -->
 
 ```text
 Pede que eu confirme, revise ou retire um documento controlado
@@ -145,8 +150,10 @@ remetente e a data.
 
 ## Termos-chave
 
+<!-- unknown since=2026-12 -->
 **Priorização** (*Prioritize*): o recurso do Copilot que marca os e-mails recebidos como de prioridade
 alta, normal ou baixa e explica por quê.
+<!-- /unknown -->
 
 **Triagem** (*triage*): decidir o que tratar agora, o que deixar para depois e o que não tratar.
 

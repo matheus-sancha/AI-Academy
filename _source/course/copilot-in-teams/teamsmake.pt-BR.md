@@ -4,11 +4,13 @@ source: b576b7eb
 ---
 ## TL;DR
 
-No Teams, o Copilot retrabalha mensagens que você já escreveu. Use a opção de reescrever com o Copilot
+<!-- unknown since=2026-12 -->
+No Teams, o Copilot reformula mensagens que você já escreveu. Selecione **Reescrever com o Copilot**
 (*Rewrite with Copilot*) para ter outras versões ou um novo tamanho ou tom. Ele também pode traduzir. Os
 fatos são seus antes de o Copilot começar, então é o hábito seguro do e-mail embutido na caixa de redação.
 O que falta conferir é o que uma reescrita mudou: um ajuste de tom pode transformar uma esperança numa
 promessa.
+<!-- /unknown -->
 
 ## Por que isso importa
 
@@ -21,7 +23,7 @@ diz algo que você não quis dizer é pior do que uma nota mal-ajambrada, porque
 
 A página da Microsoft é sobre reescrever: *"A caixa de redação agora inclui o Copilot para ajudar você a
 reescrever e editar mensagens de chat e de canal, ajustando o tom e o tamanho."* Você escreve, o Copilot
-retrabalha: a ordem que {{topic:mailmake}} recomenda para o e-mail.
+reformula: a ordem que {{topic:mailmake}} recomenda para o e-mail.
 
 Para um primeiro rascunho a partir do nada, dê os fatos ao Copilot Chat ({{topic:m365chat}}) e depois leia
 o resultado como se um colega o tivesse escrito.
@@ -39,13 +41,13 @@ o resultado como se um colega o tivesse escrito.
 3. Selecione **Substituir** (*Replace*) para usar a nova versão, ou **X** para manter a sua. Depois
    selecione **Enviar** (*Send*).
 
-Para retrabalhar uma mensagem que você já enviou, passe o mouse sobre ela, selecione **Editar** (*Edit*) e
+Para reformular uma mensagem que você já enviou, passe o mouse sobre ela, selecione **Editar** (*Edit*) e
 depois **Reescrever com o Copilot**. Selecione **Concluído** (*Done*) para salvá-la. O caminho foi
 conferido na interface em inglês; os nomes em português, ainda não.
 <!-- /unknown -->
 <!-- /verified -->
 
-Você também pode selecionar uma única frase desajeitada e retrabalhar só ela.
+Você também pode selecionar uma única frase desajeitada e reformular só ela.
 
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
@@ -57,8 +59,10 @@ interface em inglês; os nomes em português, ainda não.
 
 ### O que conferir
 
+<!-- unknown since=2026-12 -->
 O risco está nas palavras que têm peso: *deve ser* contra *será*, *por volta de* contra *até*, uma condição
-contra uma afirmação. Leia a nova versão comparando-a com a sua antes de substituir o texto.
+contra uma afirmação. Leia a nova versão comparando-a com a sua antes de selecionar **Substituir** (*Replace*).
+<!-- /unknown -->
 
 ## Na prática na In Company
 
@@ -82,7 +86,9 @@ O engenheiro seleciona **Reescrever com o Copilot** (*Rewrite with Copilot*) > *
 > deixa mais rigoroso o limite de porosidade. Os furos XT que já estão na fila continuarão seguindo a
 > revisão B. Esta mudança é acompanhada pela ECN70000042.*
 
-Todos os fatos sobreviveram. O engenheiro experimenta também o tom confiante:
+<!-- unknown since=2026-12 -->
+Todos os fatos sobreviveram. O engenheiro experimenta também **confiante** (*confident*):
+<!-- /unknown -->
 
 > *A revisão C da SWI70000318 será liberada na próxima semana. …*
 
@@ -100,21 +106,25 @@ As páginas da Microsoft não dizem se uma tradução mantém intactos os identi
 
 - **Escreva primeiro os fatos**, depois deixe o Copilot mudar o jeito como eles soam.
 - **Compare a reescrita com a sua versão**: datas, condições, *deve ser* contra *será*.
-- **Retrabalhe só a frase desajeitada**, selecionando-a.
+- **Reformule só a frase desajeitada**, selecionando-a.
 - **Mantenha a sua própria versão**, com o **X**, quando nenhuma sugestão for melhor.
 - **Confira números e nomes** numa tradução antes de enviá-la.
 
 ## Prompts para experimentar
 
-**O tom sem perder uma condição.** *Ponto de partida:* a sua nota na caixa de redação, e a opção de tom
-personalizado.
+<!-- unknown since=2026-12 -->
+**O tom sem perder uma condição.** *Ponto de partida:* a sua nota na caixa de redação, e a opção **Tom
+personalizado** (*Custom Tone*).
+<!-- /unknown -->
 
 ```text
 Deixe o texto profissional. Mantenha "deve ser" e "se" exatamente como estão, e todos os números de
 documento.
 ```
 
-*Confira:* a condição ainda é uma condição antes de você substituir o texto.
+<!-- unknown since=2026-12 -->
+*Confira:* a condição ainda é uma condição antes de você selecionar **Substituir** (*Replace*).
+<!-- /unknown -->
 
 **Uma tradução.** *Ponto de partida:* a mesma opção.
 
@@ -145,12 +155,14 @@ XT que já estão na fila continuam na revisão B; acompanhada pela ECN70000042.
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
-| Uma condição sumiu | Um ajuste de tom a reescreveu como afirmação | Compare com a sua versão antes de substituir o texto |
-| Uma versão mais curta perdeu um fato | Deixar conciso corta o que parece menos importante | Use numa seleção, ou corte à mão |
+| Uma condição sumiu | Um ajuste de tom a reescreveu como afirmação | Compare com a sua versão antes de **Substituir** (*Replace*) |
+| Uma versão mais curta perdeu um fato | **Conciso** (*Concise*) corta o que parece menos importante | Use numa seleção, ou corte à mão |
 | Você não consegue tirar uma mensagem de uma caixa vazia | A caixa de redação reescreve o que você digitou | Digite os fatos primeiro, ou redija no Copilot Chat |
-| Uma publicação enviada agora diz outra coisa | Editar e reescrever com o Copilot mudou mais do que você queria | Leia antes de concluir a edição |
+| Uma publicação enviada agora diz outra coisa | **Editar** (*Edit*) > **Reescrever com o Copilot** (*Rewrite with Copilot*) mudou mais do que você queria | Leia antes de **Concluído** (*Done*) |
+<!-- /unknown -->
 
 ## Termos-chave
 

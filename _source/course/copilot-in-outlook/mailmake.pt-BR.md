@@ -46,16 +46,20 @@ inglês; os nomes em português, ainda não.
 <!-- /unknown -->
 <!-- /verified -->
 
-Aplicar todas as sugestões gera o seu texto de novo, com o risco de qualquer reescrita: uma data
-suavizada, uma condição descartada.
+<!-- unknown since=2026-12 -->
+**Aplicar todas as sugestões** (*Apply all suggestions*) gera o seu texto de novo, com o risco de
+qualquer reescrita: uma data suavizada, uma condição descartada.
+<!-- /unknown -->
 
 ### Qual usar
 
+<!-- unknown since=2026-12 -->
 | Você começa de | O que preenche a mensagem | Falha típica |
 |---|---|---|
 | Poucas palavras para o Copilot | A ideia que o Copilot faz do que uma mensagem assim diz | Detalhes inventados: datas, ofertas, promessas |
-| O seu próprio rascunho, com orientação | Os seus fatos, e as sugestões do Copilot sobre como eles chegam ao leitor | Uma ressalva perdida se você aplicar todas as sugestões sem ler |
+| O seu próprio rascunho, com orientação | Os seus fatos, e as sugestões do Copilot sobre como eles chegam ao leitor | Uma ressalva perdida se você usar *Aplicar todas* (*Apply all*) sem ler |
 | O seu próprio rascunho, enviado como escrito | Os seus fatos e o seu tom | Só o que você arriscaria sem o Copilot |
+<!-- /unknown -->
 
 Como no Word ({{topic:wordmake}}), quanto mais do conteúdo for seu, menos o Copilot consegue inventar.
 
@@ -76,26 +80,34 @@ prorrogação de 30 dias."* Ninguém ofereceu isso, e o controlador não pode co
   revisão, até sexta-feira.
 - `SWI70000318`: nenhuma ação até que a revisão C seja liberada sob a `ECN70000042`; a revisão estará
   então concluída.
-- `TDS70000044`: confirme, por favor, a retirada que você propôs, para que ela possa ser tornada obsoleta.
+- `TDS70000044`: confirme, por favor, a retirada que você propôs, para que ela possa ser declarada obsoleta.
 
-A orientação do Copilot diz que a abertura soa ríspida e sugere explicar por que as datas importam. Faz
-sentido: o controlador incorpora isso à mão.
+<!-- unknown since=2026-12 -->
+**Orientação do Copilot** (*Coaching by Copilot*) diz que a abertura soa ríspida e sugere explicar por
+que as datas importam. Faz sentido: o controlador incorpora isso à mão.
 
-**Aplicar tudo, ler uma vez.** Testando numa cópia a opção de aplicar todas as sugestões, o controlador
-descobre que *"até sexta-feira"* virou *"assim que possível"*. É mais suave, e significa que ninguém
-precisa responder. O controlador fica com a versão editada à mão.
+**Aplicar tudo, ler uma vez.** Testando **Aplicar todas as sugestões** (*Apply all suggestions*) numa
+cópia, o controlador descobre que *"até sexta-feira"* virou *"assim que possível"*. É mais suave, e
+significa que ninguém precisa responder. O controlador fica com a versão editada à mão.
+<!-- /unknown -->
 
 ## Como usar bem
 
 - **Escreva você mesmo os fatos**: números de documento, datas, pedidos.
 - **Use a orientação para o jeito como a mensagem chega ao leitor**, não para o que ela diz.
-- **Leia o que a aplicação de todas as sugestões mudou**: datas, nomes, condições.
+
+<!-- unknown since=2026-12 -->
+- **Leia o que *Aplicar todas as sugestões* (*Apply all suggestions*) mudou**: datas, nomes, condições.
+<!-- /unknown -->
+
 - **Nunca envie um compromisso que você não escreveu**: uma prorrogação, uma aprovação, uma data.
 - **Leia a mensagem inteira antes de enviá-la**, e confira o rótulo de confidencialidade dela.
 
 ## Prompts para experimentar
 
-**Antes e depois: um lembrete.** *Ponto de partida:* uma mensagem nova, com a opção de rascunho do Copilot.
+<!-- unknown since=2026-12 -->
+**Antes e depois: um lembrete.** *Ponto de partida:* uma mensagem nova, com **Rascunho** (*Draft*).
+<!-- /unknown -->
 
 ```text
 Lembre os responsáveis de que as revisões deles estão atrasadas.
@@ -113,8 +125,10 @@ propôs. Não ofereça mais nada.
 
 *Confira:* cada data e cada pedido como você os escreveu, e nada acrescentado.
 
-**Uma resposta.** *Ponto de partida:* a mensagem 4 da conversa, do setor de compras, com a opção de ajuda para
-responder.
+<!-- unknown since=2026-12 -->
+**Uma resposta.** *Ponto de partida:* a mensagem 4 da conversa, do setor de compras, com **Ajude-me a
+responder** (*Help me reply*).
+<!-- /unknown -->
 
 ```text
 Agradeça ao setor de compras pelo aviso sobre a TDS70000044. Diga que vamos avisá-los antes de ela ser
@@ -123,7 +137,10 @@ retirada e pergunte quem atualiza a especificação de compra do fornecedor de r
 
 *Confira:* nenhuma data ou promessa que você não escreveu.
 
-**Mude o tom, mantenha os fatos.** *Ponto de partida:* um rascunho que você gerou, antes de mantê-lo.
+<!-- unknown since=2026-12 -->
+**Mude o tom, mantenha os fatos.** *Ponto de partida:* um rascunho que você gerou, antes de **Manter**
+(*Keep it*).
+<!-- /unknown -->
 
 ```text
 Deixe isto mais caloroso, mas mantenha todas as datas, números de documento e pedidos exatamente como
@@ -134,12 +151,14 @@ estão escritos.
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
 | O rascunho oferece algo que você não pode dar | Nada lhe informou os fatos, então ele escreveu o que é provável | Descarte; escreva você mesmo os fatos, depois peça orientação |
-| *"Até sexta-feira"* virou *"assim que possível"* | Aplicar todas as sugestões gerou o texto de novo | Incorpore as sugestões à mão, ou restaure a data |
-| A opção de rascunho do Copilot não aparece | A mensagem está em texto sem formatação | Mude a mensagem para HTML |
+| *"Até sexta-feira"* virou *"assim que possível"* | *Aplicar todas as sugestões* (*Apply all suggestions*) gerou o texto de novo | Incorpore as sugestões à mão, ou restaure a data |
+| **Rascunho** (*Draft*) não aparece | A mensagem está em texto sem formatação | Mude a mensagem para HTML |
 | O rótulo de confidencialidade mudou | O conteúdo gerado pode elevá-lo | Confira o rótulo antes de enviar |
+<!-- /unknown -->
 
 ## Termos-chave
 

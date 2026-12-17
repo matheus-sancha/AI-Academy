@@ -80,15 +80,17 @@ Parta do princípio de que ela pode errar: a recapitulação repete o que a tran
 
 Duas reuniões no mesmo dia, ambas sobre a revisão C da `SWI70000318`.
 
-**A revisão de projeto da manhã** está configurada para o Copilot funcionar durante e após a reunião, e é
-transcrita. O engenheiro de qualidade confere as tarefas da recapitulação ({{topic:teamsrecap}}) e pergunta
-o que foi decidido sobre a seção 5.
+<!-- unknown since=2026-12 -->
+**A revisão de projeto da manhã** está configurada para *Durante e após a reunião* (*During and after the
+meeting*) e é transcrita. O engenheiro de qualidade confere as tarefas da recapitulação
+({{topic:teamsrecap}}) e pergunta o que foi decidido sobre a seção 5.
 
-**A chamada da tarde com a célula de revestimento** foi marcada por outra pessoa, com o Copilot configurado
-para funcionar só durante a reunião. O engenheiro usou o Copilot para se pôr em dia depois de entrar
+**A chamada da tarde com a célula de revestimento** foi marcada por outra pessoa, com o Copilot em *Somente
+durante a reunião* (*Only during the meeting*). O engenheiro usou o Copilot para se pôr em dia depois de entrar
 atrasado. Na manhã seguinte, perguntar o que a célula combinou sobre a fila de furos XT não dá em nada: sem
 transcrição, o Copilot só tem o chat da reunião. O engenheiro publica ali o que lembra e pede à célula que
 corrija.
+<!-- /unknown -->
 
 De volta à recapitulação da manhã, uma linha diz *"Revisão C da SWI70000381 a ser liberada depois da
 qualificação."* A transcrição entendeu *318* como *381*, e a recapitulação repetiu. Não existe
@@ -103,7 +105,10 @@ qualificação."* A transcrição entendeu *318* como *381*, e a recapitulação
 
 ## Prompts para experimentar
 
-**Um número entendido errado.** *Ponto de partida:* a guia de recapitulação de uma reunião transcrita.
+<!-- unknown since=2026-12 -->
+**Um número entendido errado.** *Ponto de partida:* a guia **Recapitulação** (*Recap*) de uma reunião
+transcrita.
+<!-- /unknown -->
 
 ```text
 Liste todos os números de documento, de ECN e de peça mencionados nesta reunião, com o horário em que cada
@@ -113,8 +118,10 @@ um foi dito.
 *Confira:* cada número na biblioteca Controlled Documents. Um número que não está lá, como `SWI70000381`,
 foi entendido errado.
 
-**Sem transcrição depois.** *Ponto de partida:* o Copilot durante uma reunião configurada para ele funcionar só
-durante a reunião.
+<!-- unknown since=2026-12 -->
+**Sem transcrição depois.** *Ponto de partida:* o Copilot durante uma reunião configurada para *Somente
+durante a reunião* (*Only during the meeting*).
+<!-- /unknown -->
 
 ```text
 Resuma o que foi combinado até agora sobre a fila de furos XT, e quem está fazendo o quê.
@@ -138,13 +145,15 @@ Quando a transcrição começa? Liste o que foi decidido depois disso, com os ho
 
 ## Armadilhas
 
+<!-- unknown since=2026-12 -->
 | Sintoma | Causa | Correção |
 |---|---|---|
-| O Copilot não sabe nada da reunião de ontem | Ela estava configurada para o Copilot funcionar só durante a reunião, ou não foi transcrita | Faça anotações; transcreva da próxima vez |
+| O Copilot não sabe nada da reunião de ontem | Ela estava configurada para *Somente durante a reunião* (*Only during the meeting*), ou não foi transcrita | Faça anotações; transcreva da próxima vez |
 | O Copilot cobre só a segunda metade | A transcrição começou no meio da reunião | Complete você mesmo a primeira metade |
 | Nada de Copilot na reunião de um fornecedor | Ela é hospedada fora da sua organização | Faça as suas próprias anotações |
 | Um número de documento errado na recapitulação | A transcrição o entendeu errado | Confira os identificadores na fonte |
 | Uma tarefa com a pessoa errada | Dois participantes têm o mesmo primeiro nome | Confira quem falou, na transcrição |
+<!-- /unknown -->
 
 ## Termos-chave
 

@@ -6,7 +6,7 @@ source: 8cab913a
 ## Para que serve este módulo
 
 O Teams é onde se conversa sobre o trabalho: chats, conversas de canal e reuniões. O Copilot ajuda com os
-três. Ele coloca você em dia com uma conversa, retrabalha uma mensagem que você digitou e transforma uma
+três. Ele coloca você em dia com uma conversa, reformula uma mensagem que você digitou e transforma uma
 reunião em anotações e tarefas de acompanhamento. É também o único módulo de aplicativo em que o que o
 Copilot consegue fazer depende de uma configuração que outra pessoa controla. Se você pode perguntar sobre
 uma reunião depois que ela acaba depende de ela ter sido transcrita.
@@ -36,8 +36,12 @@ Ao final deste módulo, você deve conseguir:
   ponto nas fontes dele;
 - informar o período quando uma conversa tiver mais de 30 dias, e abrir você mesmo os arquivos
   compartilhados;
-- usar as opções de reescrever (*Rewrite*) e ajustar (*Adjust*) numa mensagem que você escreveu, e notar
-  onde uma reescrita mudou o que ela quer dizer;
+
+<!-- unknown since=2026-12 -->
+- usar **Reescrever** (*Rewrite*) e **Ajustar** (*Adjust*) numa mensagem que você escreveu, e notar onde
+  uma reescrita mudou o que ela quer dizer;
+<!-- /unknown -->
+
 - conferir na transcrição cada tarefa de acompanhamento de uma recapitulação de reunião antes de
   repassá-la;
 - explicar por que o Copilot consegue responder sobre uma reunião e não sobre outra, e o que fazer antes de
@@ -78,12 +82,17 @@ e peça ao Copilot no Word se quiser um resumo dele. Releia {{topic:teamsask}}.
 </details>
 
 <details>
-<summary>3. Você digitou "deve ser liberada semana que vem se o inspetor for confirmado" e pediu para ajustar o tom para confiante. A nova versão diz "será liberada semana que vem". É só o tom?</summary>
+<summary>3. Você digitou "deve ser liberada semana que vem se o inspetor for confirmado" e escolheu Ajustar (Adjust) > confiante (confident). A nova versão diz "será liberada semana que vem". É só o tom?</summary>
 
 Não. A condição sumiu, e *deve ser* virou *será*. Um ajuste de tom pode transformar uma esperança numa
-promessa, e uma publicação de canal é lida por pessoas que vão se planejar com base nela. Compare toda
-reescrita com as suas próprias palavras antes de substituir o texto, olhando com mais atenção para datas e
-condições. Releia {{topic:teamsmake}}.
+promessa, e uma publicação de canal é lida por pessoas que vão se planejar com base nela.
+
+<!-- unknown since=2026-12 -->
+Compare toda reescrita com as suas próprias palavras antes de selecionar **Substituir** (*Replace*),
+olhando com mais atenção para datas e condições.
+<!-- /unknown -->
+
+Releia {{topic:teamsmake}}.
 </details>
 
 <details>
@@ -98,9 +107,12 @@ Corrija a tarefa, publique a lista onde os responsáveis vão vê-la e peça a c
 <details>
 <summary>5. A reunião de ontem à tarde usou o Copilot do começo ao fim. Hoje o Copilot não consegue dizer nada do que foi falado. O que aconteceu, e o que teria evitado isso?</summary>
 
-A reunião estava configurada para deixar o Copilot funcionar *só durante a reunião*, ou simplesmente não
-foi transcrita. Depois da reunião, o Copilot responde a partir da transcrição e, sem ela, só tem o chat da
+<!-- unknown since=2026-12 -->
+A reunião estava configurada para *Somente durante a reunião* (*Only during the meeting*), ou simplesmente
+não foi transcrita. Depois da reunião, o Copilot responde a partir da transcrição e, sem ela, só tem o chat da
 reunião. O organizador controla isso nas opções da reunião. Antes de uma reunião cujas decisões você vai
-precisar, garanta que ela seja transcrita, ou faça as suas próprias anotações. Releia
-{{topic:teamslimits}}.
+precisar, garanta que ela seja transcrita, ou faça as suas próprias anotações.
+<!-- /unknown -->
+
+Releia {{topic:teamslimits}}.
 </details>
