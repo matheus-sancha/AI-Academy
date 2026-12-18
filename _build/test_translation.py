@@ -1,4 +1,5 @@
-"""Translation build support: pt-BR overviews, the `source:` hash and its --strict check, source_hash.py.
+"""Translation build support: pt-BR overviews, the `source:` hash and its --strict check, source_hash.py, and the
+home page's links to the slide decks the build wrote.
 
     python -m unittest          # from _build/
 
@@ -7,7 +8,7 @@ build.py's main does, so nothing under _source/ is touched.
 """
 import contextlib, io, re, subprocess, sys, tempfile, unittest
 from pathlib import Path
-import build, course
+import build, course, slides
 
 ROADMAP = """---
 id: basic
@@ -41,6 +42,11 @@ class Course:
     def write(self, name, text):
         (self.mod / name).write_text(text, encoding="utf-8")
 
+    def write_deck(self, name, text):
+        deck = self.root / "_source" / "slides" / name
+        deck.parent.mkdir(parents=True, exist_ok=True)
+        deck.write_text(text, encoding="utf-8")
+
     def build(self):
         """Run the build as build.py's main does; returns the report (--strict fails on any warning or error)."""
         build.OUT, report = self.out, course.Report()
@@ -51,7 +57,7 @@ class Course:
         course.discover(levels, self.root, report)
         with contextlib.redirect_stdout(io.StringIO()):
             build.build_level(meta, sections, levels)
-            build.build_index(levels, metas)
+            build.build_index(levels, metas, slides.build(levels, metas, self.root, self.out, report))
         course.build(levels, metas, self.root, self.out, report)
         course.check_internal_links(self.out, report, False)
         return report
@@ -149,6 +155,47 @@ class Translation(unittest.TestCase):
         self.assertEqual(course.source_hash(self.c.mod / "alpha.md"), "edeaaff3")  # sha256("abc\n")
         (self.c.mod / "alpha.md").write_bytes(b"abc\r\n")  # a Windows checkout without .gitattributes
         self.assertEqual(course.source_hash(self.c.mod / "alpha.md"), "edeaaff3")
+
+
+DECK = """---
+title: {title}
+level: basic
+---
+# {title}
+A subtitle
+
+Notes:
+Title slide notes.
+
+## A slide
+<!-- from: alpha -->
+- A bullet
+
+Notes:
+Lesson: {{{{topic:alpha}}}}.
+"""
+
+
+class SlideDecks(unittest.TestCase):
+    def setUp(self):
+        self.c = Course()
+        self.addCleanup(self.c.tmp.cleanup)
+
+    def deck_links(self):
+        return re.findall(r'<a href="(slides/[^"]+)"', self.c.page("index.html"))
+
+    def test_home_page_links_each_deck_the_build_wrote(self):
+        self.c.write_deck("demo.md", DECK.format(title="Demo Deck"))
+        self.c.write_deck("demo.pt-BR.md", DECK.format(title="Deck de Demonstração"))
+        report = self.c.build()
+        self.assertEqual(report.errors + report.warnings, [])
+        self.assertEqual(self.deck_links(), ["slides/demo.pptx", "slides/demo.pt-BR.pptx"])
+        self.assertIn("<b>Demo Deck</b>", self.c.page("index.html"))
+
+    def test_home_page_without_decks_has_no_deck_box(self):
+        self.c.build()
+        self.assertEqual(self.deck_links(), [])
+        self.assertNotIn("Slide decks", self.c.page("index.html"))
 
 
 class SourceHashCommand(unittest.TestCase):

@@ -186,6 +186,11 @@ def plain_theme():
     return prs
 
 
+def title(meta, slides):
+    """A deck's title: its front matter's, else its title slide's."""
+    return meta.get("title", slides[0]["title"] if slides else "")
+
+
 def render(meta, slides, lang, refs, where, report):
     prs = plain_theme()
     layouts = {l.name: l for l in prs.slide_layouts}
@@ -203,13 +208,16 @@ def render(meta, slides, lang, refs, where, report):
             fill(ph[1].text_frame, [expand_here(l) for l in s["body"]], lang)
         notes(slide.notes_slide.notes_text_frame, expand_here(s["notes"]), lang)
     props = prs.core_properties
-    props.title, props.language = meta.get("title", slides[0]["title"] if slides else ""), lang
+    props.title, props.language = title(meta, slides), lang
     props.author = props.last_modified_by = "AI Academy build"
     return prs
 
 
 def build(levels, metas, root, out, report):
-    """Build every deck in _source/slides/, and its translation. Returns the paths written."""
+    """Build every deck in _source/slides/, and its translation.
+
+    Returns the decks written, in file order: [{"title", "level": the English deck's, "files": {lang: path}}].
+    """
     src = root / "_source" / "slides"
     refs = course.Refs(levels, metas)
     written = []
@@ -227,11 +235,14 @@ def build(levels, metas, root, out, report):
             if lang != "en" and "en" in parsed:
                 check_translation(parsed["en"][1], slides, where, report)
             parsed[lang] = (meta, slides, where)
+        files = {}
         for lang, (meta, slides, where) in parsed.items():
             target = out / "slides" / f"{path.stem}{course.LANGS[lang]}.pptx"
             target.parent.mkdir(parents=True, exist_ok=True)
             render(meta, slides, lang, refs, where, report).save(target)
-            written.append(target)
+            files[lang] = target
+        meta, slides, _ = parsed["en"]
+        written.append({"title": title(meta, slides), "level": meta.get("level", ""), "files": files})
     for p in sorted(src.glob("*.pt-BR.md")):
         if not (src / p.name.replace(".pt-BR.md", ".md")).exists():
             report.error(f"{p.relative_to(root).as_posix()}: translation without the English deck")
