@@ -30,6 +30,10 @@ isn't here is added in the same PR, so the next translation finds it. How transl
   (`34:10`, `XT-V2-1042`).
 - **Prompts are translated**, since a pt-BR reader types them in Portuguese. Headings a prompt asks for
   (*Encontrado*, *Onde*) are translated with it, and every later mention of them follows.
+- **A word-for-word quote in a prompt stays in English.** When a prompt asks Copilot to keep a phrase from
+  an In Company document word for word, the quoted phrase stays in the document's own English, and the rest
+  of the prompt is in Portuguese: *Mantenha "not later than the end of the shift" palavra por palavra*. The
+  scenario's documents are in English, so a word-for-word quote only works if it matches their text.
 - **Register.** *Você*, plain professional Brazilian Portuguese, imperative for instructions (*Confira*,
   *Abra*). Straight double quotes, as in the English.
 - **Kept verbatim**: `## TL;DR` (the build styles it by its id), every `{{topic:…}}` and `{{module:…}}`

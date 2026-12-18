@@ -112,7 +112,7 @@ Deixe o slide 2 mais curto.
 **Prompt melhorado:**
 
 ```text
-Encurte o slide 2 para três tópicos. Mantenha "no máximo até o fim do turno" palavra por palavra, e não mude nenhum prazo, papel ou número.
+Encurte o slide 2 para três tópicos. Mantenha "not later than the end of the shift" palavra por palavra, e não mude nenhum prazo, papel ou número.
 ```
 
 **Confira:** o prazo contra o SOP.

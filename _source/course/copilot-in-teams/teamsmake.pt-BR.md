@@ -95,9 +95,8 @@ Todos os fatos sobreviveram. O engenheiro experimenta também **confiante** (*co
 A condição sumiu: *deve ser, se* virou *será*, para uma data que depende de um inspetor que ninguém
 confirmou. O engenheiro publica a versão profissional, lida mais uma vez em comparação com a própria nota.
 
-Um colega da planta pede o texto em português (o canal escreve em inglês). O engenheiro usa a opção
-personalizada para traduzi-lo. Antes de enviar, confere se os dois números de documento e o número da ECN
-passaram sem alteração.
+Um colega da planta pede o texto em português. O engenheiro usa a opção personalizada para traduzi-lo.
+Antes de enviar, confere se os dois números de documento e o número da ECN passaram sem alteração.
 <!-- verified tenant=2026-10 -->
 As páginas da Microsoft não dizem se uma tradução mantém intactos os identificadores e os termos técnicos.
 <!-- /verified -->
