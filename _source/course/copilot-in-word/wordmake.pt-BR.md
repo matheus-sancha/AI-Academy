@@ -119,7 +119,7 @@ Transforme este texto da QN numa nota de passagem de turno de cinco linhas para 
 **Ponto de partida:** um trecho com um limite, selecionado.
 
 ```text
-Reescreva isto em linguagem simples para novos operadores. Mantenha cada número, unidade e ressalva exatamente como está, incluindo "não menos que" e "em todos os pontos de medição".
+Reescreva isto em linguagem simples para novos operadores. Mantenha cada número, unidade e ressalva exatamente como está, incluindo "not less than" e "at every measurement point".
 ```
 
 <!-- unknown since=2026-12 -->
