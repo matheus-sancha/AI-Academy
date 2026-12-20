@@ -15,7 +15,7 @@ to provision.
 
 ## Get the course
 
-### ▸ **[AI-Academy-course-v1.0.1.zip](https://github.com/matheus-sancha/AI-Academy/releases/download/v1.0.1/AI-Academy-course-v1.0.1.zip)**, 5 MB, all three levels complete
+### ▸ **[AI-Academy-course-v1.1.zip](https://github.com/matheus-sancha/AI-Academy/releases/download/v1.1/AI-Academy-course-v1.1.zip)**, 6 MB, all three levels complete, Basic also in pt-BR
 
 1. Download the zip and unzip it anywhere.
 2. Open **`AI-Academy-course/index.html`** in Microsoft Edge or Google Chrome.
@@ -50,7 +50,8 @@ The course also ships a **How to use Copilot** slide deck with speaker notes, in
 the zip, linked from the home page): a 20–30 minute introduction before people start Basic. Every claim on it
 comes from a Basic lesson.
 
-**Next:** a pt-BR translation of Basic.
+Basic is also in **pt-BR**: every lesson and overview has a translation, with an EN / pt-BR switch on
+the page.
 
 ## How the course works
 
@@ -59,9 +60,9 @@ comes from a Basic lesson.
 - **The levels stack.** Each level opens with an *assumed knowledge* module. It lists what the level takes
   for granted and links to where that was taught, so nothing is taught twice.
 - **Every product claim is sourced.** Each claim is cited to Microsoft documentation, verified in a live
-  tenant, or visibly marked **"Not yet verified"** (190 are today), never asserted bare. Anything volatile,
-  like UI click-paths, preview features or pricing, carries the date it was last checked. The build warns
-  when that date goes stale.
+  tenant, or visibly marked **"Not yet verified"** (194 in English and 130 in the pt-BR pages today),
+  never asserted bare. Anything volatile, like UI click-paths, preview features or pricing, carries the
+  date it was last checked. The build warns when that date goes stale.
 - **Curated links everywhere.** Each topic carries hand-picked Microsoft docs, training modules and videos.
 - **Progress and search are local.** Ticks are stored per browser, and search runs from a prebuilt index
   in the zip. Nothing phones home. Diagrams are the one exception: they load a drawing script from a CDN.
