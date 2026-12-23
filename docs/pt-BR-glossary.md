@@ -11,7 +11,9 @@ isn't here is added in the same PR, so the next translation finds it. How transl
   Until a label has been checked against the pt-BR UI in the tenant, the sentence that carries it sits in
   an `<!-- unknown since=YYYY-MM -->` block. In a block the English lesson marks `verified`, the
   `unknown` block goes inside the `verified` one and ends with *O caminho foi conferido na interface em
-  inglês; os nomes em português, ainda não.* Labels already inside an English `unknown` block need no
+  inglês; os nomes em português, ainda não.* The block itself is hidden from the reader
+  ([`course-design.md`](course-design.md), *Sourcing*), so that sentence is the page's only sign that the
+  pt-BR names are unchecked. Labels already inside an English `unknown` block need no
   second block, since those blocks can't nest. Once a label is checked, it moves to the table below and
   its `unknown` block is removed.
 - **A term's first use** in a lesson may add the English in parentheses and italics, as in

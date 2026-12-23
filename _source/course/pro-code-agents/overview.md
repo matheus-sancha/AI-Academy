@@ -20,7 +20,7 @@ model of your own.
 
 Expect the documentation to be uneven. One page still calls Agent Framework "formerly Semantic
 Kernel". Two of the workflow pages are indexes, with one line per capability. Where a lesson could
-not source a claim, it says so in a *Not yet verified* block and does not guess.
+not source a claim, it says so and does not guess.
 
 ## Before you start
 

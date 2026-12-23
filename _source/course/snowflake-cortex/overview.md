@@ -14,8 +14,7 @@ reaches all of it, and what it costs.
 
 The capstone is the running example only where it can be. Its views, role and warehouse are real, and its three tools
 are keyed lookups, so it calls no AI function and has no Cortex service. The capstone's code was tested offline only
-({{module:capstone-build}}), and nothing in this module was run. Each lesson says so in a visible *Not yet verified*
-block where it matters.
+({{module:capstone-build}}), and nothing in this module was run. Each lesson says so where it matters.
 
 ## Before you start
 

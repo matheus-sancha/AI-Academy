@@ -170,7 +170,7 @@ A claim checked in a live tenant. Learners see it as normal text; the date ages 
 <!-- /verified -->
 
 <!-- unknown since=2026-09 -->
-A claim nobody has checked. Learners SEE this, as a "Not yet verified" callout.
+A claim nobody has checked. Learners see it as normal text, with no callout.
 The build lists every open one, and warns once it's older than 6 months.
 <!-- /unknown -->
 ````

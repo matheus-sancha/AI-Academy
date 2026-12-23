@@ -11,8 +11,8 @@ production prompt must choose, what a document pipeline's limits are, how a fail
 outlives a run.
 
 In Company's supplier material certificate is the running example. Nothing in this module was run. Its sources are two curated
-pages per lesson, several of them short overviews or community articles, so every lesson marks what the pages do not say in
-a visible *Not yet verified* block.
+pages per lesson, several of them short overviews or community articles, so every lesson says plainly what the pages do
+not say.
 
 ## Before you start
 

@@ -275,12 +275,15 @@ claim is sourced one of three ways (a slide deck traces its claims to lessons in
 |---|---|---|
 | **Doc** | The default — most claims. | Cited to Microsoft documentation. |
 | **Tenant** | Claims a reader **acts on**, where being wrong makes them do the wrong thing. | `<!-- verified tenant=YYYY-MM -->`, hidden from the reader, aged by the build. |
-| **Unknown** | Nobody has checked. | `<!-- unknown since=YYYY-MM -->`, **visible** to the reader as *Not yet verified*, counted and aged by the build. |
+| **Unknown** | Nobody has checked. | `<!-- unknown since=YYYY-MM -->`, hidden from the reader, counted and aged by the build. |
 
-An open unknown is legitimate content; only a stale one fails `--strict`. **Silence is not an option**
-— a reader told that skills don't reach a running conversation, and told nothing about tools, will
-assume tools behave the same way, so the marker goes next to the fact the wrong generalisation would
-hang off.
+An open unknown is legitimate content; only a stale one fails `--strict`. **Readers don't see the
+marker.** Matheus decided on 2026-12-23 to hide the *Not yet verified* box on every page
+([#153](https://github.com/matheus-sancha/AI-Academy/issues/153)): the block's text renders as ordinary
+prose, so it must read as prose, and the marker stays in the source so the build still lists, counts and
+ages every open one. **Silence in the source is not an option** — a reader told that skills don't reach a
+running conversation, and told nothing about tools, will assume tools behave the same way, so the marker
+goes next to the fact the wrong generalisation would hang off, and its text says what the pages don't.
 
 **A slide deck sources through its lessons.** A slide has no room for a citation and no marker syntax, so
 each slide of a deck in `_source/slides/` names the topics or modules it draws on (`<!-- from: … -->`), and

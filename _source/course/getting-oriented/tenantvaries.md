@@ -89,10 +89,10 @@ that a greyed-out option is a *normal* symptom of governance is half the diagnos
 ### How this course handles not knowing
 
 Because this applies to the course as much as to you, every product claim here is sourced one of three
-ways: cited to Microsoft documentation, verified in a live tenant, or **marked as unverified**. When
-you see a *Not yet verified* note on a page, that is deliberate — it means nobody has checked that
-particular claim yet, and you should confirm it in your own tenant before acting on it. Silence would
-be worse: a reader told nothing assumes the claim was checked.
+ways: cited to Microsoft documentation, verified in a live tenant, or **recorded as not yet checked**,
+so the course's maintainers come back to it. That last kind is not flagged on the page, so confirm a
+claim in your own tenant before acting on it. Where a lesson's sources are silent, the lesson says so
+rather than guess.
 
 ## In practice at In Company
 

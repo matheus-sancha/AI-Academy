@@ -13,8 +13,7 @@ choose between retrieval kinds, check an answer against what came back, and meas
 The capstone is not the running example, because it has no search index and no Cortex service. Its three tools are
 lookups by key. So the examples come from the engineering agent that {{module:advanced-tools-and-multi-agent}} considers splitting
 out, answering from the scenario's controlled documents. The capstone's code was tested offline only
-({{module:capstone-build}}), and nothing in this module was run at all. Each lesson says so in a visible *Not yet
-verified* block where it matters.
+({{module:capstone-build}}), and nothing in this module was run at all. Each lesson says so where it matters.
 
 ## Before you start
 
