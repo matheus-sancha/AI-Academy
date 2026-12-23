@@ -18,7 +18,7 @@ sit between the questions.
 Expect gaps in the documentation, and expect them to point the same way. The pages describe what
 each feature does and are quiet about how two of them combine: how two data policies combine, whether
 Purview reaches a warehouse row, what a default guardrail blocks, whether a toolbox version can be
-pinned. The lessons mark each of those as *Not yet verified* rather than guessing, and the capstone,
+pinned. The lessons say so of each of those rather than guessing, and the capstone,
 which has never run live, cannot settle them.
 
 ## Before you start

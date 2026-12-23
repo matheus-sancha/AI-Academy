@@ -32,8 +32,7 @@ Selecione o ícone do **Copilot** no canto inferior direito do Excel. O painel a
 - **Planejar** (*Plan*) propõe as etapas primeiro, para você revisá-las antes que qualquer coisa mude.
 - **Somente chat** (*Chat only*) analisa os dados e responde no painel, sem alterar a pasta de trabalho.
 
-No celular, o Copilot no Excel pode oferecer só o modo **Chat**. O caminho foi conferido na interface em
-inglês; os nomes em português, ainda não.
+No celular, o Copilot no Excel pode oferecer só o modo **Chat**.
 <!-- /unknown -->
 <!-- /verified -->
 

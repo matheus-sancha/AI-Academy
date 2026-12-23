@@ -72,8 +72,7 @@ lado dele. Em alguns dispositivos, você precisa passar o mouse sobre o prompt p
 guardados aparecem em **Seus prompts** (*Your prompts*), e o ícone **Compartilhar prompt** (*Share
 prompt*) compartilha um prompt com uma equipe, onde ele aparece em **Prompts da equipe** (*Team prompts*).
 Um prompt guardado não pode ser editado no próprio lugar. Para mudar um, rode-o, edite-o na caixa do chat,
-guarde-o como novo e exclua o antigo. O caminho foi conferido na interface em inglês; os nomes em
-português, ainda não.
+guarde-o como novo e exclua o antigo.
 <!-- /unknown -->
 <!-- /verified -->
 

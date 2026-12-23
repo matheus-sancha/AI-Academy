@@ -43,8 +43,7 @@ sobre uma apresentação.
 <!-- unknown since=2026-12 -->
 Selecione uma caixa de texto e o Copilot oferece **Reescrita automática** (*Auto-rewrite*), **Condensar**
 (*Condense*) e **Tornar profissional** (*Make professional*). Elas trabalham **só em caixas de texto, não em
-formas**, e na **caixa inteira**: você não consegue reescrever um tópico dentro dela. O caminho foi conferido
-na interface em inglês; os nomes em português, ainda não.
+formas**, e na **caixa inteira**: você não consegue reescrever um tópico dentro dela.
 <!-- /unknown -->
 <!-- /verified -->
 

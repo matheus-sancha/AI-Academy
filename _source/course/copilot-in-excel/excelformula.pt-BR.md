@@ -32,8 +32,7 @@ tração no lugar da coluna do limite de escoamento, um limite digitado na fórm
 <!-- unknown since=2026-12 -->
 Os dois recursos de sugestão podem ser desligados: no Excel para Windows, em **Arquivo** (*File*) >
 **Opções** (*Options*) > **Copilot**; na web, em **Arquivo** (*File*) > **Opções** (*Options*) >
-**Configurações do Copilot** (*Copilot Settings*). O caminho foi conferido na interface em inglês; os nomes
-em português, ainda não.
+**Configurações do Copilot** (*Copilot Settings*).
 <!-- /unknown -->
 <!-- /verified -->
 

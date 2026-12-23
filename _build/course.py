@@ -25,8 +25,8 @@ Markdown extras:
 Maintenance markers. Dated YYYY-MM; each warns once it is older than STALE_MONTHS:
     <!-- volatile verified=YYYY-MM --> ... <!-- /volatile -->   hidden: click-paths and UI that move
     <!-- verified tenant=YYYY-MM --> ... <!-- /verified -->     hidden: a claim checked in a live tenant
-    <!-- unknown since=YYYY-MM --> ... <!-- /unknown -->        SHOWN as a "Not yet verified" callout and listed in the
-                                                                build report. Each tag on a line of its own; no nesting.
+    <!-- unknown since=YYYY-MM --> ... <!-- /unknown -->        hidden: a claim nobody has checked, listed in the build
+                                                                report. Each tag on a line of its own; no nesting.
 """
 import datetime, hashlib, html, json, re, shutil, subprocess
 from pathlib import Path
@@ -129,8 +129,7 @@ UI = {
                   "footer": "AI Engineering on Microsoft · links verificados em {verified} · sem afiliação com "
                             "roadmap.sh ou Microsoft"}},
 }
-CALLOUT = {"NOTE": "Note", "TIP": "Tip", "IMPORTANT": "Important", "WARNING": "Warning", "CAUTION": "Caution",
-           "UNKNOWN": "Not yet verified"}
+CALLOUT = {"NOTE": "Note", "TIP": "Tip", "IMPORTANT": "Important", "WARNING": "Warning", "CAUTION": "Caution"}
 MARKER = re.compile(r"<!--\s*(/?)(volatile|verified|unknown)(?:\s+(\w+)=(\S+))?\s*-->")
 MARKER_DATE = {"volatile": "verified", "verified": "tenant", "unknown": "since"}  # the date attribute each one needs
 MERMAID_TAG = ('<script src="https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js"></script>'
@@ -224,7 +223,7 @@ MD = markdown()
 
 
 def markers(text, where, report):
-    """Check the maintenance markers, strip the hidden ones and turn each unknown block into a callout."""
+    """Check the maintenance markers, record each unknown block and strip every marker from the text."""
     today, stack, out = datetime.date.today(), [], []
     for n, line in enumerate(text.splitlines(), 1):
         found = list(MARKER.finditer(line))
@@ -248,14 +247,7 @@ def markers(text, where, report):
             if kind == "unknown": report.unknowns.append((value, f"{where}:{n}"))
             if (today.year - y) * 12 + today.month - mo > STALE_MONTHS:
                 report.warn(f"{where}:{n}: {kind} block {want} {value} is older than {STALE_MONTHS} months")
-        if any(m[2] == "unknown" and not m[1] for m in found):
-            out.append("> [!UNKNOWN]")
-        elif any(m[2] == "unknown" and m[1] for m in found):
-            out.append("")  # ends the callout's blockquote
-        elif "unknown" in stack:
-            out.append("> " + MARKER.sub("", line))
-        else:
-            out.append(MARKER.sub("", line))
+        out.append(MARKER.sub("", line))
     for kind in stack:
         report.error(f"{where}: unclosed <!-- {kind} --> block")
     return "\n".join(out)

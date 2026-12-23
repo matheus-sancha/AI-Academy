@@ -15,7 +15,7 @@ and to read the result case by case.
 Expect the documentation to be uneven. Foundry's pages describe the pre-release half of evaluation in
 detail and the production half in a line. Most of Foundry's system evaluators, its rubric evaluator and its custom evaluators are preview. Both
 Copilot Studio pages describe the standard harness, not the one the Production Assistant is on. Where a
-lesson could not source a claim, it says so in a *Not yet verified* block and does not guess.
+lesson could not source a claim, it says so and does not guess.
 
 ## Before you start
 

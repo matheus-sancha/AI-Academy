@@ -29,7 +29,7 @@ sugerido (**Mostrar mais**, *Show more*, lista outros) ou digite o seu, depois s
 (*Send*). Num canal, abra primeiro as respostas da publicação. Nessa visualização, selecione **Abrir o
 Copilot**. Para uma única conversa longa, também existe **Mais ações** (*More actions*) > **Resumir
 conversa** (*Summarize thread*). A opção aparece quando a conversa tem pelo menos 1.000 caracteres de
-texto. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+texto.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -54,8 +54,7 @@ o período no prompt e abra você mesmo os arquivos compartilhados ({{topic:word
 
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
-As respostas do Copilot listam **Fontes** (*Sources*), que levam às mensagens de onde veio um ponto. O
-caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+As respostas do Copilot listam **Fontes** (*Sources*), que levam às mensagens de onde veio um ponto.
 <!-- /unknown -->
 <!-- /verified -->
 

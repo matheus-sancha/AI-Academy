@@ -170,13 +170,13 @@ A claim checked in a live tenant. Learners see it as normal text; the date ages 
 <!-- /verified -->
 
 <!-- unknown since=2026-09 -->
-A claim nobody has checked. Learners SEE this, as a "Not yet verified" callout.
+A claim nobody has checked. Learners see it as normal text, with no callout.
 The build lists every open one, and warns once it's older than 6 months.
 <!-- /unknown -->
 ````
 
-Every product claim is cited to Microsoft documentation, verified in a tenant, or marked unknown — never asserted
-bare. Link macros are not expanded inside code, so the syntax can be shown; the pin macros are, so a command can use
+Every product claim is cited to Microsoft documentation, verified in a tenant, or marked unknown — never left
+unmarked in the source. Link macros are not expanded inside code, so the syntax can be shown; the pin macros are, so a command can use
 the pinned version. The three markers each go on a line of their own, and `unknown` blocks do not nest. A
 translation may put an `unknown` block inside a `verified` one: see [`docs/pt-BR-glossary.md`](../docs/pt-BR-glossary.md),
 *Conventions*, the one place that rule lives.

@@ -36,8 +36,7 @@ A Microsoft documenta estes caminhos para os agentes criados no Copilot Studio:
 - **Por um link de instalação** que um colega manda para você. Esses links não funcionam no aplicativo
   móvel do Teams.
 
-Um administrador também pode fixar um agente na barra de aplicativos do Teams para você. O caminho foi
-conferido na interface em inglês; os nomes em português, ainda não.
+Um administrador também pode fixar um agente na barra de aplicativos do Teams para você.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -106,7 +105,7 @@ agentes no Microsoft Copilot não aceitam reações, então um polegar para baix
 ninguém: avise quem o publicou diretamente. Nos canais e nos chats em grupo do Teams, um agente não
 consegue usar conhecimento que exige a sua entrada, como o SharePoint, então pergunte num chat individual.
 E uma atualização de quem publicou não chega a uma conversa já em andamento. Digite **Recomeçar** (*Start
-over*) para recebê-la. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+over*) para recebê-la.
 <!-- /unknown -->
 <!-- /verified -->
 

@@ -27,7 +27,7 @@ organização; veja {{topic:pptbrand}}) e selecione o ícone do **Copilot**. Esc
 (*Add content*), depois **Modo Agente** (*Agent Mode*), e descreva a apresentação que você quer, ou
 referencie o arquivo a partir do qual montá-la. O Copilot pode fazer perguntas antes, como quem é o público e
 que estilo você quer. Depois ele mostra um **roteiro**, que você pode refinar no chat. Só quando você o
-aprova ele gera os slides. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+aprova ele gera os slides.
 <!-- /unknown -->
 <!-- /verified -->
 

@@ -19,8 +19,8 @@ mode that looks like one.
 
 Expect the pages to describe features and be quiet about agents. The pipelines and Git pages never mention
 one, the managed-environment overview names 21 features and describes none, and the Copilot Agent Kit's pages
-do not say whether it can test an agent on the GitHub Copilot harness. The lessons mark each gap as
-*Not yet verified* rather than guess, and the capstone, which has never run live, cannot settle them.
+do not say whether it can test an agent on the GitHub Copilot harness. The lessons name each gap
+rather than guess, and the capstone, which has never run live, cannot settle them.
 
 ## Before you start
 

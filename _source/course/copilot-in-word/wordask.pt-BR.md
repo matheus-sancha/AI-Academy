@@ -27,7 +27,7 @@ documento, num modo que pode editá-lo; selecione **Somente chat** (*Chat only*)
 alterações. Alguns documentos também abrem com um resumo no topo: dependendo das configurações da sua
 organização, o Word gera um automaticamente para arquivos de pelo menos 200 palavras salvos no OneDrive ou no
 SharePoint. Selecione **Ver mais** (*View more*) para lê-lo inteiro, ou **Resumo** (*Summary*) para gerar um
-você mesmo. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+você mesmo.
 <!-- /unknown -->
 <!-- /verified -->
 

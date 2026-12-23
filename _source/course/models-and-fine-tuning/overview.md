@@ -32,7 +32,7 @@ From the question to the date it expires.
 
 Two ideas run through all eight. The first is that **the signal decides everything else**: what you must collect, what you must trust, and what you evaluate. SFT trusts your examples, DPO your preference labels, RFT your grader, and a distilled model trusts its teacher. The second is that **a model you depend on is not yours to keep**. A fine-tune is a new artifact with its own retirement date, a serving choice is a quota shared with others, and an upgrade can change an answer with no release behind it. Both ideas end in the same habit: keep a test set that nothing has been tuned against, and run it whenever the model changes.
 
-Four dated facts will have moved by the time you read this, so check them first. The support table in the current fine-tuning overview, which was updated on 29 October 2026. The retirement dates for the model versions you use. Whether Copilot Tuning has left early access. And which AI gateway capabilities are still preview. Most lessons also carry a visible *Not yet verified* block, because the pages are silent on a good many claims the roadmap once made.
+Four dated facts will have moved by the time you read this, so check them first. The support table in the current fine-tuning overview, which was updated on 29 October 2026. The retirement dates for the model versions you use. Whether Copilot Tuning has left early access. And which AI gateway capabilities are still preview. Most lessons also say where the pages are silent, because they are silent on a good many claims the roadmap once made.
 
 ## Self-check
 
