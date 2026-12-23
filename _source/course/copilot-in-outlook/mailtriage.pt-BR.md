@@ -42,8 +42,7 @@ A explicação permite que você discorde de uma marcação em segundos, em vez 
 <!-- unknown since=2026-12 -->
 Vá em **Configurações** (*Settings*) > **Copilot** > **Priorizar** (*Prioritize*) e descreva o que
 importa para você. Os exemplos da Microsoft incluem *"É do meu gerente"* e *"É sobre uma reclamação de
-cliente"*. Ligado num lugar, o recurso funciona em todos os Outlook que você usa. O caminho foi conferido
-na interface em inglês; os nomes em português, ainda não.
+cliente"*. Ligado num lugar, o recurso funciona em todos os Outlook que você usa.
 <!-- /unknown -->
 <!-- /verified -->
 

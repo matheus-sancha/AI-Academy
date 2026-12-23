@@ -1,6 +1,6 @@
 ## TL;DR
 
-{{topic:cloudflows}} gave a flow one catch scope that tells its owner. This lesson is the rest of the discipline: **scopes** for Try, Catch and Finally, **run-after** for which outcome each handler answers to, **Terminate** to end a handled failure as Failed, **retry policies**, and a record of every failure somewhere the process can see. The spine is a distinction the pages never state. Error handling catches what **throws**, while an AI step often **returns**, successfully, an answer that is empty, malformed or wrong, and that needs a check after the step. Neither page covers AI steps, idempotency or timeouts, so those parts are marked.
+{{topic:cloudflows}} gave a flow one catch scope that tells its owner. This lesson is the rest of the discipline: **scopes** for Try, Catch and Finally, **run-after** for which outcome each handler answers to, **Terminate** to end a handled failure as Failed, **retry policies**, and a record of every failure somewhere the process can see. The spine is a distinction the pages never state. Error handling catches what **throws**, while an AI step often **returns**, successfully, an answer that is empty, malformed or wrong, and that needs a check after the step. Neither page covers AI steps, idempotency or timeouts, so the lesson says where those parts go beyond them.
 
 ## Why it matters
 

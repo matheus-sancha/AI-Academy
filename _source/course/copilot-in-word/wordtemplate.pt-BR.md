@@ -31,16 +31,14 @@ capacidades do Copilot no Word: começar por um modelo ou por um documento exist
 **Pelo aplicativo Microsoft Copilot:** selecione **Aplicativos e mais** (*Apps and more*) e depois **Criar**
 (*Create*). Em *O que você quer criar?* (*What do you want to create?*), escolha **Procurar todos os modelos**
 (*Browse all templates*), ou **Procurar modelos da marca** (*Browse brand templates*) para os modelos da sua
-própria organização, que só aparecem se ela os tiver configurado. O caminho foi conferido na interface em
-inglês; os nomes em português, ainda não.
+própria organização, que só aparecem se ela os tiver configurado.
 <!-- /unknown -->
 <!-- /verified -->
 
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
 Se o `GWI70000027` não estiver em **Procurar modelos da marca** (*Browse brand templates*), abra-o de onde a
-sua equipe costuma pegar os modelos controlados. O caminho foi conferido na interface em inglês; os nomes em
-português, ainda não.
+sua equipe costuma pegar os modelos controlados.
 <!-- /unknown -->
 <!-- /verified -->
 

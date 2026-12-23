@@ -25,8 +25,7 @@ encher uma nota de números que parecem certos e não são os da In Company, por
 Coloque o cursor onde o texto novo deve entrar, ou abra um documento em branco, depois abra o Copilot e
 descreva o que você quer: assunto, público, tom, formato e tamanho. Selecione **Gerar** (*Generate*). Você
 pode manter o resultado, descartá-lo, gerá-lo de novo ou refiná-lo com um prompt de continuação. Para redigir
-a partir de um arquivo específico, digite **/** e escolha-o, se ele estiver disponível. O caminho foi
-conferido na interface em inglês; os nomes em português, ainda não.
+a partir de um arquivo específico, digite **/** e escolha-o, se ele estiver disponível.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -38,7 +37,7 @@ Selecione o texto e abra o Copilot pela pequena barra de ferramentas que aparece
 documento. Use **Reescrita automática** (*Auto Rewrite*), ou peça o que você quer: *"mais curto"*, *"mais
 simples, para novos operadores"*, *"transforme isto numa tabela com as colunas etapa, verificação e
 limite"*. Depois escolha **Substituir** (*Replace*), **Inserir abaixo** (*Insert below*) ou **Gerar
-novamente** (*Regenerate*). O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+novamente** (*Regenerate*).
 <!-- /unknown -->
 <!-- /verified -->
 

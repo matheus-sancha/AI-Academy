@@ -15,9 +15,9 @@ window. A tool definition is tokens, and so is every tool result, resent on ever
 tokens, time, money, quota and context stop being four problems.
 
 The second thread is a habit. The documentation for these mechanisms is thinner than the roadmap assumed. Where a
-curated page is silent, the lesson says so in a visible *Not yet verified* block, such as the claim that evidence in
-the middle of a prompt is used less, what `seed` guarantees, or how requests count against quota. Each block tells
-you what to test on your own deployment. Treat those as open questions with a test attached, not as facts.
+curated page is silent, the lesson says so: on the claim that evidence in the middle of a prompt is used less, on
+what `seed` guarantees, and on how requests count against quota. Each time it tells you what to test on your own
+deployment. Treat those as open questions with a test attached, not as facts.
 
 ## Before you start
 

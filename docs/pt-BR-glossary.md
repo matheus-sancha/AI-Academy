@@ -10,10 +10,11 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 - **UI labels.** The pt-BR label first, the English one in parentheses: `Selecione **Anexar** (*Attach*)`.
   Until a label has been checked against the pt-BR UI in the tenant, the sentence that carries it sits in
   an `<!-- unknown since=YYYY-MM -->` block. In a block the English lesson marks `verified`, the
-  `unknown` block goes inside the `verified` one and ends with *O caminho foi conferido na interface em
-  inglês; os nomes em português, ainda não.* Labels already inside an English `unknown` block need no
-  second block, since those blocks can't nest. Once a label is checked, it moves to the table below and
-  its `unknown` block is removed.
+  `unknown` block goes inside the `verified` one. The block is hidden from the reader, and no sentence on
+  the page says the pt-BR names are unchecked ([#153](https://github.com/matheus-sancha/AI-Academy/issues/153)):
+  the build's list of open unknowns is the record. Labels already inside an English `unknown` block need no
+  second block, since those blocks can't nest. Once a label is checked, it moves to the table below and its
+  `unknown` block is removed.
 - **A term's first use** in a lesson may add the English in parentheses and italics, as in
   *fundamentação* (*grounding*), when the reader will meet the English term in the product or in
   Microsoft's documentation. Key terms do this every time.

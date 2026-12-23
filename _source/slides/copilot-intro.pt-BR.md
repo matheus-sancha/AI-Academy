@@ -13,7 +13,7 @@ Todos os exemplos usam a In Company, a fabricante fictícia de equipamentos subm
 
 A mensagem para levar da sala: o Copilot é rápido e fluente, nem sempre está certo, e alguns hábitos fazem valer a pena usá-lo.
 
-Os nomes de botões e menus aparecem primeiro em português, com o nome em inglês entre parênteses. Os nomes em português ainda não foram conferidos na interface em português; se a sua tela mostrar outro nome, use o da tela.
+Os nomes de botões e menus aparecem primeiro em português, com o nome em inglês entre parênteses. Se a sua tela mostrar outro nome, use o da tela.
 
 ## O que é o Copilot
 <!-- from: llm -->

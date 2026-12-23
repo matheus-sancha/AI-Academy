@@ -5,7 +5,8 @@ every token's vector be shaped by the tokens around it. The model then predicts 
 and runs again. Two consequences are documented. Every generated token is computed with the whole sequence in
 view, and longer prompts cost more. Two consequences the roadmap used to promise are in neither curated source:
 that cost grows faster than length, and that evidence in the middle of a long prompt is used less. This lesson
-teaches the mechanism, marks those two as unknown, and tells you to test position instead of assuming it.
+teaches the mechanism, says plainly that those two are undocumented, and tells you to test position instead of
+assuming it.
 
 ## Why it matters
 

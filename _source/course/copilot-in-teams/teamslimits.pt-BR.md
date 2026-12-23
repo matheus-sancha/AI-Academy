@@ -29,8 +29,6 @@ escolhas:
 | **Durante e após a reunião** (*During and after the meeting*) | O Copilot começa quando a transcrição começa | Pergunte sobre ela e veja a recapitulação |
 | **Somente durante a reunião** (*Only during the meeting*) | O Copilot funciona sem transcrição | *"Os dados de fala convertidos em texto que não foram transcritos e as interações com o Copilot deixarão de estar disponíveis"* |
 | **Desativado** (*Off*) | Nada de Copilot. A gravação e a transcrição também ficam desligadas | Nada |
-
-O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -46,8 +44,7 @@ transcrita.
 Na reunião, **Mais ações** (*More actions*) > **Gravar e transcrever** (*Record and transcribe*) >
 **Iniciar transcrição** (*Start transcription*), depois confirme o idioma falado. Iniciar a gravação inicia
 a transcrição automaticamente. Quem pode fazer isso é uma opção da reunião que o organizador define:
-organizadores e coorganizadores, também os apresentadores, ou ninguém. O caminho foi conferido na interface
-em inglês; os nomes em português, ainda não.
+organizadores e coorganizadores, também os apresentadores, ou ninguém.
 <!-- /unknown -->
 <!-- /verified -->
 

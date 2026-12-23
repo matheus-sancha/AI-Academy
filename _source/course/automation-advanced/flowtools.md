@@ -1,6 +1,6 @@
 ## TL;DR
 
-A flow that an agent calls is an API with a model on the other side. {{topic:agentflows}} taught what makes a flow callable: the **When an agent calls the flow** trigger, a **Respond to the agent** action, asynchronous response off, published, and an answer inside **100 seconds**. This lesson is about what makes it **usable**: typed inputs that reject a bad value in words, a short output the agent can act on, a description that says what the tool is for and not for, and a failure that comes back as an answer. Microsoft's two pages document the requirements and the 100-second limit. They say nothing about types, error responses or identity, so most of the contract below is design, marked as such.
+A flow that an agent calls is an API with a model on the other side. {{topic:agentflows}} taught what makes a flow callable: the **When an agent calls the flow** trigger, a **Respond to the agent** action, asynchronous response off, published, and an answer inside **100 seconds**. This lesson is about what makes it **usable**: typed inputs that reject a bad value in words, a short output the agent can act on, a description that says what the tool is for and not for, and a failure that comes back as an answer. Microsoft's two pages document the requirements and the 100-second limit. They say nothing about types, error responses or identity, so most of the contract below is design, and the lesson says which parts.
 
 ## Why it matters
 

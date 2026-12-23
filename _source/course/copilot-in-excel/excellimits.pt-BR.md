@@ -31,8 +31,7 @@ quem está editando junto com você. Você pode desfazer, ou restaurar uma vers�
 O Copilot no Excel funciona com o Salvamento Automático ligado ou desligado. Para experimentar algo sem
 salvá-lo na pasta de trabalho, desligue antes o **Salvamento Automático** (*AutoSave*). Use o modo
 **Planejar** (*Plan*) para ver as etapas antes que qualquer coisa mude, e **Somente chat** (*Chat only*)
-quando não quiser nenhuma alteração. O caminho foi conferido na interface em inglês; os nomes em português,
-ainda não.
+quando não quiser nenhuma alteração.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -54,8 +53,6 @@ Aceitar material entra nessa lista. O Copilot consegue ordenar, contar e marcar;
   para edição, o Copilot no Excel para desktop não trabalha nos arquivos dele.
 - **Um formato sem suporte**, como o Strict Open XML. Salve como uma **Pasta de Trabalho do Excel** (*Excel
   Workbook*) comum (`.xlsx`).
-
-O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
 <!-- /unknown -->
 <!-- /verified -->
 

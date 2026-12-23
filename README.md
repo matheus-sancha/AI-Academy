@@ -60,9 +60,10 @@ the page.
 - **The levels stack.** Each level opens with an *assumed knowledge* module. It lists what the level takes
   for granted and links to where that was taught, so nothing is taught twice.
 - **Every product claim is sourced.** Each claim is cited to Microsoft documentation, verified in a live
-  tenant, or visibly marked **"Not yet verified"** (194 in English and 130 in the pt-BR pages today),
-  never asserted bare. Anything volatile, like UI click-paths, preview features or pricing, carries the
-  date it was last checked. The build warns when that date goes stale.
+  tenant, or marked *unknown* in the source, where the build counts and ages it (194 in English and 130
+  in the pt-BR pages today). No claim is left unrecorded in the source, but readers see an unknown claim as
+  ordinary text. Anything volatile, like UI click-paths, preview features or pricing, carries the date it was
+  last checked. The build warns when that date goes stale.
 - **Curated links everywhere.** Each topic carries hand-picked Microsoft docs, training modules and videos.
 - **Progress and search are local.** Ticks are stored per browser, and search runs from a prebuilt index
   in the zip. Nothing phones home. Diagrams are the one exception: they load a drawing script from a CDN.

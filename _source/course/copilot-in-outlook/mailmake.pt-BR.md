@@ -27,7 +27,7 @@ e selecione **Gerar** (*Generate*). Você pode mudar o tamanho ou o tom, tentar 
 prompt. Quando estiver satisfeito, selecione **Manter** (*Keep it*), depois edite e envie. Responder
 funciona do mesmo jeito, a partir de **Ajude-me a escrever** (*Help me write*) ou **Ajude-me a
 responder** (*Help me reply*). A redação não funciona em mensagens escritas em texto sem formatação, só em
-HTML. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+HTML.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -41,8 +41,7 @@ subir se o conteúdo gerado tiver um rótulo mais alto. Confira o rótulo antes 
 Escreva a mensagem você mesmo, selecione o ícone do **Copilot** e depois **Orientação do Copilot**
 (*Coaching by Copilot*). O Copilot comenta o **tom** (*tone*), a **clareza** (*clarity*) e o
 **sentimento do leitor** (*reader sentiment*). Você pode incorporar as sugestões à mão ou selecionar
-**Aplicar todas as sugestões** (*Apply all suggestions*). O caminho foi conferido na interface em
-inglês; os nomes em português, ainda não.
+**Aplicar todas as sugestões** (*Apply all suggestions*).
 <!-- /unknown -->
 <!-- /verified -->
 

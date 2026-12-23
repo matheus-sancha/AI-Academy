@@ -56,7 +56,7 @@ named function to force that call, or to `none` to force a message to the user. 
 function description to 1,024 characters and says it will update the article if that changes.
 <!-- /volatile -->
 
-{{topic:params}} marked `tool_choice` unknown, because neither of its pages describes it. This page does, for Chat
+{{topic:params}} left `tool_choice` open, because neither of its pages describes it. This page does, for Chat
 Completions. It does not say what a description over the limit does: whether it is rejected or cut.
 
 ### A definition is prompt text

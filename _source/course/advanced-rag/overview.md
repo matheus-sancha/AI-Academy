@@ -13,8 +13,7 @@ choose between retrieval kinds, check an answer against what came back, and meas
 The capstone is not the running example, because it has no search index and no Cortex service. Its three tools are
 lookups by key. So the examples come from the engineering agent that {{module:advanced-tools-and-multi-agent}} considers splitting
 out, answering from the scenario's controlled documents. The capstone's code was tested offline only
-({{module:capstone-build}}), and nothing in this module was run at all. Each lesson says so in a visible *Not yet
-verified* block where it matters.
+({{module:capstone-build}}), and nothing in this module was run at all. Each lesson says so where it matters.
 
 ## Before you start
 
@@ -61,7 +60,7 @@ the rule from a request the model may ignore to a condition the data enforces.
 
 The second is a habit, **measure before you tune**. The pages are thin where a designer most wants a number: no chunk
 size, nothing on how well a planner routes, nothing on whether every source kind enforces permissions alike. Where that
-happens the lesson says so in an `unknown` block, and {{topic:rageval}} gives the method that replaces the missing
+happens the lesson says so, and {{topic:rageval}} gives the method that replaces the missing
 figure: a labelled set, the split between retrieval and answer, and the metrics read as pairs.
 
 Three dated facts will have moved by the time you read this, so check them first. LLM query planning in agentic

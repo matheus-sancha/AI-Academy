@@ -14,8 +14,7 @@ reaches all of it, and what it costs.
 
 The capstone is the running example only where it can be. Its views, role and warehouse are real, and its three tools
 are keyed lookups, so it calls no AI function and has no Cortex service. The capstone's code was tested offline only
-({{module:capstone-build}}), and nothing in this module was run. Each lesson says so in a visible *Not yet verified*
-block where it matters.
+({{module:capstone-build}}), and nothing in this module was run. Each lesson says so where it matters.
 
 ## Before you start
 
@@ -62,7 +61,7 @@ It is also why one service identity cannot be told apart from another by any pol
 The second is a habit, **count before you scale**. The pages give no numbers where you most want one: nothing on how a
 classifier behaves on text that states nothing, nothing on how the cost of a similarity join grows, and nothing on what a
 Microsoft client shows of a warning. So the lessons use the seed's twelve notifications as an answer key, count the `NULL`
-rows, put a figure on the instructions an `AI_CLASSIFY` call repeats, and mark the rest in an `unknown` block.
+rows, put a figure on the instructions an `AI_CLASSIFY` call repeats, and say plainly what the rest leaves open.
 
 Four dated facts will have moved by the time you read this, so check them first. Snowflake as a Copilot Studio knowledge source
 is preview. Analytical search in Cortex Agents is public preview. The page for AI functions labels no function generally

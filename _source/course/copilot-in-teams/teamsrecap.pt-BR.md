@@ -30,8 +30,7 @@ Depois da reunião, abra o chat da reunião e selecione a guia **Recapitulação
 recapitulação** (*View recap*) na miniatura da reunião. A recapitulação tem guias que incluem **Gravação**
 (*Recording*), **Transcrição** (*Transcript*), **Anotações de IA** (*AI notes*: anotações e tarefas de
 acompanhamento), **Menções** (*Mentions*: onde o seu nome foi falado), **Locutores** (*Speakers*: quem
-falou quando) e **Capítulos** (*Chapters*). O caminho foi conferido na interface em inglês; os nomes em
-português, ainda não.
+falou quando) e **Capítulos** (*Chapters*).
 <!-- /unknown -->
 <!-- /verified -->
 
