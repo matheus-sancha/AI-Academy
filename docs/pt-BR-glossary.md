@@ -1,10 +1,10 @@
 # pt-BR glossary
 
 The terms every pt-BR translation uses: the Basic lessons and overviews, the Basic roadmap, the In Company
-scenario, the home page and the course's own page labels (the `UI` table in `_build/course.py`), and the
-Basic slide deck, which PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A term it needs that
-isn't here is added in the same PR, so the next translation finds it. How translation works overall is in
-[`course-design.md`](course-design.md), *Translation*.
+scenario, the home page and the course's own page labels (the `UI` table in `_build/course.py`), and the Basic
+slide deck, which PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A
+term it needs that isn't here is added in the same PR, so the next translation finds it. How translation works
+overall is in [`course-design.md`](course-design.md), *Translation*.
 
 ## Conventions
 
@@ -316,6 +316,9 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | PPE | EPI | |
 | industry standards | normas técnicas do setor | |
 | names of the scenario's agents, environments, records and statuses | kept in English | *In Company Production Assistant*, *FAT checklist helper*, *In Company Agents Test*, *Certificate register*, **Needs review**, *Fictional — for training only*, like the document titles |
+| SWI / LWI (work instructions) | SWI / LWI | feminine: *a SWI*, *a LWI* |
+| GWI (Global Work Instruction) | GWI | masculine: *o GWI*, since `GWI70000027` is the template, *o modelo* |
+| SOP / ECN / DGL (gender) | SOP / ECN / DGL | *o SOP*, *a ECN*, *o DGL* |
 
 ## Agent and data terms
 
@@ -339,6 +342,27 @@ Used by the scenario, which describes what Intermediate and Advanced build.
 | capstone / pro-code | capstone / pro-code | *o capstone* |
 | abstain case | caso de abstenção | |
 | checkpoint | ponto de verificação | |
-| SWI / LWI (work instructions) | SWI / LWI | feminine: *a SWI*, *a LWI* |
-| GWI (Global Work Instruction) | GWI | masculine: *o GWI*, since `GWI70000027` is the template, *o modelo* |
-| SOP / ECN / DGL (gender) | SOP / ECN / DGL | *o SOP*, *a ECN*, *o DGL* |
+| AI stack | pilha de IA | *a pilha de IA da Microsoft* |
+| activity trace / trace | rastreamento de atividade / rastreamento | |
+| connector tool | ferramenta de conector | |
+| evaluation / evaluation set (eval set) | avaliação / conjunto de avaliação | *eval set* is the short form of *evaluation set*: the same words |
+| evals (eval cases run as code) | evals | kept in English, feminine plural: *as evals*; not *avaliações*, which is *evaluation* |
+| grading / graded | atribuição de notas / com notas atribuídas | *graded against six attack classes*: *com notas atribuídas contra seis classes de ataque*; not *avaliação* |
+| attack class | classe de ataque | |
+| scaffold / ship (capstone stages) | estrutura inicial / entrega | the stages *Seed*, *estrutura inicial*, ..., *evals*, *entrega* |
+| refusal guard | proteção de recusa | |
+| granted (a permission) | concedida; com permissão concedida | *never granted*: *nunca concedida* |
+| chunked (by section) | dividida em blocos | a *chunk* is a *bloco* |
+| hybrid query / similarity search | consulta híbrida / busca por similaridade | |
+| declarative agent / hosted agent | agente declarativo / agente hospedado | |
+| custom engine (agent) | custom engine | kept in English, masculine: *um custom engine* |
+| threat modelling | modelagem de ameaças | |
+| CI/CD gates | gates de CI/CD | masculine, *os gates*; not *portões* |
+| environment variables / managed environments | variáveis de ambiente / ambientes gerenciados | *managed* (a server) is *gerenciado* |
+| regression baseline | linha de base de regressão | |
+| model retirement (date) | (data de) desativação do modelo | |
+| distillation | destilação | |
+| rulebook (Copilot Tuning) | livro de regras | |
+| resource monitors (Snowflake) | monitores de recursos | |
+| hand-over (to another tool) | passagem | *a Copilot Studio hand-over*: *uma passagem para o Copilot Studio* |
+| callers (of a function) | chamadores | |

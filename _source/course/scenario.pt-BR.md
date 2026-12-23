@@ -39,7 +39,7 @@ A In Company faz a engenharia no Teamcenter e a fabricação no SAP. Os dois sã
 | Sistema | É dono de | Tabelas no Snowflake |
 |---|---|---|
 | **Teamcenter** (TcE) | Peças e revisões, desenhos, documentos controlados, programas CNC, notificações de alteração de engenharia (ECNs) | `TC_*` |
-| **SAP** (ERP) | Projetos, unidades com número de série, listas de materiais (BOMs), ordens de serviço e operações (roteiro e horas reais), notificações de qualidade (QNs) | `SAP_*` |
+| **SAP** (ERP) | Projetos, unidades com número de série, listas de materiais (BOMs), ordens de serviço e operações (horas de roteiro e horas reais), notificações de qualidade (QNs) | `SAP_*` |
 | **SharePoint** | Normas e documentos de apoio que os engenheiros consultam junto com os documentos do Teamcenter, e cópias em PDF dos documentos liberados do Teamcenter | Fonte de conhecimento (fora do Snowflake) |
 
 ## Identificadores
@@ -141,6 +141,7 @@ ainda não foram escritos. As linhas do nível Basic descrevem o que foi escrito
 
 ### Basic — só documentos
 
+<!-- unknown since=2026-12 -->
 | Módulo | Exemplos práticos |
 |---|---|
 | `how-copilot-works` | Um resumo de uma QN que nunca foi anexada; um chat longo sobre a `SWI70000318` que perde uma mensagem anterior; a auditoria, afirmação por afirmação, de uma resposta sobre a seção 5.2 (um limite lido errado, um apêndice inventado, uma "revisão vigente" sem sustentação) |
@@ -148,12 +149,13 @@ ainda não foram escritos. As linhas do nível Basic descrevem o que foi escrito
 | `how-copilot-sees-your-work` | A revisão C da `SWI70000318`, em um site que a produção não consegue abrir; a `SWI70000402` não encontrada; a especificação do cliente *Confidential* do `PRJ-2031`; um resumo de chat que ranqueia pessoas |
 | `copilot-chat` | Descobrir qual documento cobre a inspeção da preparação de solda, e conferir a citação; o que aconteceu no `PRJ-2031` esta semana; prompts para a regra da célula de revestimento na página de segurança da planta, a seção 5.2 da `SWI70000318` ao lado da página do site Standards, e os limites em uma `SWI70000318` carregada no chat |
 | `copilot-in-word` | Pedir à `SWI70000318` uma citação literal em vez de um resumo; redigir uma nota a partir do arquivo; preencher o `GWI70000027` para uma nova LWI; revisar a revisão C com controle de alterações; prompts para os dois limites da seção 5.2, o apêndice B que não existe, uma nota de passagem de turno a partir da QN `300001234`, uma nota a partir da seção 3 do `DGL70000009`, as seções *Scope* e *Records* da LWI, a *Disposition* do `SOP70000101` e uma pergunta em português sobre a seção 5 |
-| `copilot-in-excel` | Uma tabela dos dez certificados de material de fornecedores: perguntar, preencher, uma fórmula contra o mínimo de 485 MPa e uma planilha bagunçada de um fornecedor; prompts para encontrar um certificado, uma coluna de margem contra os 485 MPa em uma célula, um plano antes de arrumar a planilha do fornecedor e o preenchimento da tabela algumas linhas de cada vez |
+| `copilot-in-excel` | Uma tabela dos dez certificados de material de fornecedores: perguntar, preencher, uma fórmula contra o mínimo de 485 MPa e uma planilha bagunçada de um fornecedor; prompts para encontrar um certificado, uma coluna de margem contra os 485 MPa em uma célula, o modo **Planejar** (*Plan*) antes de arrumar a planilha do fornecedor e o preenchimento da tabela algumas linhas de cada vez |
 | `copilot-in-powerpoint` | Uma apresentação antiga de treinamento sobre QNs que diverge do `SOP70000101` sobre quem decide a disposição e sobre o número de níveis de prioridade (quatro, contra os três do SOP); um briefing de seis slides para supervisores montado a partir do SOP, colocado no modelo corporativo e enxugado; uma conversa de início de turno para novos operadores de revestimento montada a partir da `SWI70000318` |
 | `copilot-in-outlook` | A conversa do controlador de documentos sobre os três documentos com a data de revisão vencida: resumo, lembretes redigidos, a priorização, e o que o resumo deixou passar; prompts para o que foi decidido e o que ainda está em aberto, um lembrete e uma resposta, frases para a priorização, a resposta sobre a retirada e uma conversa de caixa de correio compartilhada |
 | `copilot-in-teams` | A conversa de canal sobre a `ECN70000042` e a revisão C; uma publicação de status reescrita; a recapitulação de uma revisão de projeto com um número de documento ouvido errado; prompts para as perguntas em aberto e os arquivos compartilhados da conversa, o tom de uma publicação de status e uma tradução para o português do Brasil, uma decisão e quem é dono dela, e uma lista de todos os números ditos, para pegar uma `SWI70000381` ouvida errado |
 | `using-agents-others-built` | Perguntar ao Production Assistant sobre a ordem de serviço `100004521` e auditar a metade citada e a metade consultada; perguntar a ele algo fora da tarefa dele |
 | `finishing-basic` | Uma semana dos hábitos: o prompt da QN, a pergunta no Chat sobre a inspeção da preparação de solda, a tabela de certificados, o lembrete dos documentos vencidos, um agente respondendo fora da tarefa dele |
+<!-- /unknown -->
 
 ### Intermediate — construído no Copilot Studio
 
@@ -181,18 +183,18 @@ ainda não foram escritos. As linhas do nível Basic descrevem o que foi escrito
 
 | Módulo | Exemplos práticos |
 |---|---|
-| `what-you-can-already-do` | Oito perguntas da In Company sobre autonomia, triagem, critérios de sucesso, descrições de ferramentas, identidade da conexão, a sandbox, avaliação e views, cada uma indicando o tópico do nível Intermediate a reler |
+| `what-you-can-already-do` | Oito perguntas da In Company sobre autonomia, triagem, critérios de sucesso, descrições de ferramentas, identidade da conexão, a sandbox, atribuição de notas e views, cada uma indicando o tópico do nível Intermediate a reler |
 | `developer-tooling` | O repositório do capstone como um workspace do VS Code: um Python fixado, dois projetos de dependências, um `.env` no gitignore, um servidor MCP em `.vscode/mcp.json` e as aprovações de que a primeira sessão no modo agente precisa |
 | `agent-harness` | O loop do agente do capstone em *qual desenho a ordem de serviço `100004510` usa, e essa revisão ainda está liberada?*, as permissões e os erros de ferramenta dele, e o Production Assistant construído duas vezes |
 | `context-engineering` | O contexto do capstone a cada mensagem: um arquivo de instruções em seis camadas, três definições de ferramenta, nenhum histórico, e a instrução injetada da QN `300001267` encontrada em três lugares |
 | `authoring-skills` | Um pacote de skill `document-revision` que redige a revisão C da `SWI70000318` a partir da `ECN70000042`: modelo, script de resumo da alteração, conferência cruzada com a ECN e a tabela de gatilhos dela |
-| `building-mcp-servers` | O servidor do Teamcenter do capstone, três ferramentas via stdio e HTTP, avaliado contra seis classes de ataque; ao lado do `PRODUCTION_MCP` gerenciado do Snowflake e de uma passagem para o Copilot Studio |
+| `building-mcp-servers` | O servidor do Teamcenter do capstone, três ferramentas via stdio e HTTP, com notas atribuídas contra seis classes de ataque; ao lado do `PRODUCTION_MCP` gerenciado do Snowflake e de uma passagem para o Copilot Studio |
 | `advanced-tools-and-multi-agent` | Uma divisão produção/SAP e engenharia/Teamcenter que se mostra o primeiro passo errado, porque a `100004510` em um desenho substituído precisa das duas em uma única junção; uma ferramenta REST, A2A e um Entra Agent ID |
 | `pro-code-agents` | Os ativos da In Company distribuídos em rotas (um agente declarativo de normas, o capstone como agente hospedado, um custom engine para o Teams); um `build_agent` com três chamadores; uma varredura de ECNs como o único fluxo de trabalho |
 | `evaluation-and-observability` | O conjunto de oito casos do capstone, o `rev-03` falhando de propósito, uma linha de base de regressão, o caso de abstenção da `SWI70000381` e o rastreamento de uma pergunta sobre a `100004510` |
 | `security-advanced` | A modelagem de ameaças do capstone, que lê três views e uma tabela e não grava nada; as QNs injetadas `300001267` e `300001270`; um servidor atrás de duas portas; Purview |
-| `alm-and-governance` | Um pipeline de *In Company Pipelines Host* passando por *In Company Agents Test* até *In Company Agents*, dois repositórios, variáveis de ambiente, ambientes gerenciados e portões de CI/CD |
-| `capstone-build` | Seed, estrutura inicial, servidor MCP sobre os dados do Teamcenter, agente com uma proteção de recusa, avaliações, entrega: seis páginas de etapa na tag `v1.0.0` |
+| `alm-and-governance` | Um pipeline de *In Company Pipelines Host* passando por *In Company Agents Test* até *In Company Agents*, dois repositórios, variáveis de ambiente, ambientes gerenciados e gates de CI/CD |
+| `capstone-build` | Seed, estrutura inicial, servidor MCP sobre os dados do Teamcenter, agente com uma proteção de recusa, evals, entrega: seis páginas de etapa na tag `v1.0.0` |
 | `llm-internals` *(referência)* | A implantação `gpt-4.1-mini` do capstone, até seis chamadas ao modelo por pergunta, `get_revision_status` como definição de função, e o certificado do fornecedor como o único lugar em que um esquema é necessário |
 | `advanced-rag` *(referência)* | A `SWI70000318` dividida em blocos por seção; a `ECN70000042` como consulta híbrida; Cortex Search sobre as QNs; Cortex Analyst sobre a eficiência de soldagem; o roteamento para a `100004521` travada; um conjunto de avaliação |
 | `snowflake-cortex` *(referência)* | A auditoria com `QUALIFY` das confirmações duplas; os dados de bancada do FAT como `VARIANT`; `AI_CLASSIFY` e `AI_SIMILARITY` sobre as 12 QNs; uma view segura com escopo de planta (não a do capstone); monitores de recursos |
