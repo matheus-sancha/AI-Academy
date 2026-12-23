@@ -4,7 +4,7 @@
     python -m unittest          # from _build/
 """
 import unittest
-from test_translation import Course, LESSON
+from fixture_course import Course, LESSON
 
 
 def unknown_block(since):
