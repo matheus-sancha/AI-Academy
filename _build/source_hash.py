@@ -2,7 +2,7 @@
 
     python source_hash.py FILE...
 
-A translation (`<topic>.pt-BR.md`, `overview.pt-BR.md`): writes the current hash of its English file into its
+A translation (`<topic>.pt-BR.md`, `overview.pt-BR.md`, `<level>.pt-BR.md`, `scenario.pt-BR.md`): writes the current hash of its English file into its
 front matter as `source: <hash>`, adding the front matter if there is none. Run it after updating the
 translation, so `build.py --strict` accepts it again.
 An English file: prints its hash and changes nothing.

@@ -24,7 +24,10 @@ whether upstream `copilot-studio-skills` has released past `skills_pin` — live
 | Source | Built page |
 |---|---|
 | `_source/<level>.md`: one roadmap per level; these own module and topic ids, titles, flags and links (format at the top of `build.py`) | `<level>.html` |
+| `_source/<level>.pt-BR.md`: optional translation of the roadmap | `<level>.pt-BR.html` |
 | `_source/course/scenario.md`: the In Company reference scenario, shared by every level | `course/scenario/index.html` |
+| `_source/course/scenario.pt-BR.md`: optional translation of the scenario | `course/scenario/index.pt-BR.html` |
+| the `index` entry of a language in `UI` (`course.py`): the home page's words; English's is always there | `index.html`, `index.pt-BR.html` |
 | `_source/course/<module>/overview.md`: module overview (optional) | `course/<module>/index.html` |
 | `_source/course/<module>/overview.pt-BR.md`: optional translation of the overview | `course/<module>/index.pt-BR.html` |
 | `_source/course/<module>/<topic-id>.md`: lesson body only; the title and "Go deeper" links come from the roadmap | `course/<module>/<topic-id>.html` |
@@ -47,8 +50,9 @@ The course is documentation only: there are no labs, exercises or environments t
 
 ## Translations
 
-Only Basic is translated, into pt-BR (`docs/course-design.md`, *Translation*). A translation sits next to the
-English file it translates, with `.pt-BR` before `.md`, and starts with front matter:
+Only Basic is translated, into pt-BR (`docs/course-design.md`, *Translation*). A translation (a lesson, an
+overview, a roadmap or the scenario) sits next to the English file it translates, with `.pt-BR` before `.md`, and
+starts with front matter:
 
 ```
 ---
@@ -58,8 +62,14 @@ source: 3f9a1c07
 ```
 
 - `source` (required): the first 8 hex digits of the SHA-256 of the English file, newlines normalised to LF.
-- `title` (optional): replaces the roadmap's title, a lesson's topic title or an overview's module title.
+- `title` (optional): replaces the roadmap's title, a lesson's topic title or an overview's module title. With
+  no `title`, a lesson or overview takes its title from the translated roadmap, if there is one.
 - `intro` (optional, overviews only): replaces the roadmap's one-line module intro.
+- A roadmap's translation may also set `subtitle`, `tagline`, `next_label`, `audience` and `card`; its other front
+  matter comes from the English roadmap. Its body translates module titles and intros, topic titles and
+  descriptions, and link labels, and keeps every module and topic id, flag and link target in the English order,
+  or the build fails naming the first difference.
+- The scenario's translation starts its body with its own `# ` title, like `scenario.md`.
 
 A translation without its English file is a build error. One with no `source`, or whose `source` no longer
 matches the English file, is a warning that names both files, so `--strict` fails until the translation
@@ -74,9 +84,15 @@ python source_hash.py ../_source/course/prompting/anatomy.pt-BR.md
                        takes several files, and given an English file prints its hash and changes nothing
 ```
 
-A page with a translation shows an EN / pt-BR switch, overview and lesson alike. The pt-BR page uses pt-BR
-labels; its sidebar, lesson list and Prev/Next still link to the English pages. Roadmap pages and the scenario
-stay English.
+Every page the build writes shows the EN / pt-BR switch at the right of its header: the home page, the
+roadmaps, the scenario, every overview and lesson. A page with a translation links the two versions both ways;
+a page without one shows pt-BR unlinked, with the note *Disponível só em inglês*. A pt-BR page uses pt-BR labels
+(the `UI` table in `course.py`), and every link on it (header, crumbs, sidebar, lesson list, Prev/Next,
+`{{topic:}}` and `{{module:}}` links, a roadmap's lesson links) goes to the pt-BR version of its target where
+there is one, and to English otherwise. A translated roadmap or scenario needs no build change: the file's
+presence is enough. The home page is built in pt-BR once `UI["pt-BR"]` has an `index` entry with the same keys
+as English's. The search index stays English, with each pt-BR lesson, overview and scenario page badged
+`· pt-BR`.
 
 ## Slide decks
 

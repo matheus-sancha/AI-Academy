@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{LANG}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,6 +24,10 @@ code{font-family:Consolas,"Cascadia Mono",Menlo,monospace;font-size:.9em;backgro
   padding:10px 20px;border-bottom:1px solid var(--border);font-size:14px;position:sticky;top:0;background:#fff;z-index:20}
 .top nav{display:flex;gap:16px;flex-wrap:wrap}
 .top a{text-decoration:none;color:var(--muted)} .top a:hover{color:#000}
+.lang{display:flex;align-items:center;gap:8px;font-size:12px}
+.lang .opts{display:flex;border:1.5px solid #000;border-radius:6px;overflow:hidden;font-weight:700}
+.lang .opts a,.lang .opts span{padding:3px 9px;text-decoration:none;color:#000} .lang a[aria-current]{background:#000;color:#fff}
+.lang .off{color:#999!important;cursor:default} .lang small{color:var(--muted);font-size:12px}
 .search{position:relative;width:min(300px,100%)}
 .search input{width:100%;font:inherit;font-size:13px;padding:5px 10px;border:1.5px solid #cfcfcf;border-radius:6px}
 .search input:focus{outline:none;border-color:#000}
@@ -157,9 +161,10 @@ html.print .node:hover{transform:none;box-shadow:none}
 <body>
 <script>document.documentElement.classList.add("js");if(location.search.indexOf("print")>-1)document.documentElement.classList.add("print");</script>
 <header class="top">
-  <a class="brand" href="index.html">AI Engineering on Microsoft</a>
-  <nav><a href="index.html">Home</a>{{LEVEL_NAV}}<a href="pdf/ai-engineering-on-microsoft-{{LEVEL}}.pdf">PDF</a></nav>
-  <div class="search" data-root=""><input type="search" placeholder="Search the academy…" aria-label="Search" autocomplete="off"><ol hidden></ol></div>
+  <a class="brand" href="{{HOME_HREF}}">AI Engineering on Microsoft</a>
+  <nav><a href="{{HOME_HREF}}">{{HOME}}</a>{{LEVEL_NAV}}<a href="{{PDF_HREF}}">PDF</a></nav>
+  <div class="search" data-root=""><input type="search" placeholder="{{SEARCH_PLACEHOLDER}}" aria-label="Search" autocomplete="off"><ol hidden></ol></div>
+  {{SWITCH}}
 </header>
 
 <div class="poster">
@@ -170,14 +175,14 @@ html.print .node:hover{transform:none;box-shadow:none}
 </section>
 
 <div class="toolbar">
-  <div class="progress" aria-live="polite"><span><b id="done-count">0</b> of {{N_TOPICS}} done</span><span class="bar"><i id="bar"></i></span></div>
+  <div class="progress" aria-live="polite"><span>{{PROGRESS}}</span><span class="bar"><i id="bar"></i></span></div>
   <div class="legend">
-    <span><i class="sw" style="background:var(--topic)"></i>Section</span>
-    <span><i class="sw" style="background:var(--sub)"></i>Topic</span>
-    <span><i class="sw" style="background:#fff;border-style:dashed"></i>Optional</span>
-    <span><i class="badge">Preview</i>Preview feature</span>
+    <span><i class="sw" style="background:var(--topic)"></i>{{L_SECTION}}</span>
+    <span><i class="sw" style="background:var(--sub)"></i>{{L_TOPIC}}</span>
+    <span><i class="sw" style="background:#fff;border-style:dashed"></i>{{L_OPT}}</span>
+    <span><i class="badge">Preview</i>{{L_PREV_FEAT}}</span>
   </div>
-  <button class="btn" id="reset" type="button">Reset progress</button>
+  <button class="btn" id="reset" type="button">{{L_RESET}}</button>
 </div>
 
 <main class="roadmap" aria-label="Roadmap">
@@ -188,34 +193,32 @@ html.print .node:hover{transform:none;box-shadow:none}
 </div>
 
 <section class="handbook" aria-label="Topic handbook">
-  <h1>{{TITLE}} — {{SUBTITLE}}: Topic Handbook</h1>
-  <p>{{N_SECTIONS}} sections · {{N_TOPICS}} topics · links verified {{VERIFIED}}</p>
+  <h1>{{TITLE}} — {{SUBTITLE}}: {{L_HANDBOOK}}</h1>
+  <p>{{HANDBOOK_STATS}}</p>
 {{HANDBOOK}}
 </section>
 
 <footer>
-  Links verified {{VERIFIED}}. Microsoft products change often — check the linked documentation for the latest details.
-  <span class="noprint">Progress is saved in this browser only.</span>
-  Not affiliated with roadmap.sh or Microsoft.
+  {{FOOTER}}
 </footer>
 
 <div class="scrim" hidden></div>
 <aside class="drawer" hidden role="dialog" aria-modal="true" aria-labelledby="dr-title">
   <div class="dr-head">
-    <select id="dr-status" aria-label="Topic status">
-      <option value="">Pending</option><option value="progress">In progress</option><option value="done">Done</option><option value="skip">Skip</option>
-    </select>
-    <button class="btn" id="dr-close" type="button" aria-label="Close">Close ✕</button>
+    <select id="dr-status" aria-label="Topic status">{{STATUS_OPTIONS}}</select>
+    <button class="btn" id="dr-close" type="button" aria-label="Close">{{L_CLOSE}}</button>
   </div>
   <div class="dr-body" id="dr-body"></div>
-  <div class="dr-nav"><button class="btn" id="dr-prev" type="button">← Previous</button><button class="btn" id="dr-next" type="button">Next →</button></div>
+  <div class="dr-nav"><button class="btn" id="dr-prev" type="button">← {{L_PREV}}</button><button class="btn" id="dr-next" type="button">{{L_NEXT}} →</button></div>
 </aside>
 
 <script id="data" type="application/json">{{DATA}}</script>
+<script id="ui" type="application/json">{{UI}}</script>
 <script src="assets/progress.js"></script>
 <script>
 (function(){
   var DATA = JSON.parse(document.getElementById("data").textContent);
+  var S = JSON.parse(document.getElementById("ui").textContent), LANG = document.documentElement.lang;
   var KEY = "aiem:";
   var mem = {};
   function get(id){ try { return localStorage.getItem(KEY+id) || ""; } catch(e){ return mem[id] || ""; } }
@@ -228,7 +231,7 @@ html.print .node:hover{transform:none;box-shadow:none}
   });
   var topics = order.filter(function(x){return x.kind==="topic" && !x.assumed;});
 
-  var TYPE = {doc:"Docs",video:"Video",article:"Article",course:"Course"};
+  var TYPE = S.types;
   var drawer=document.querySelector(".drawer"), scrim=document.querySelector(".scrim"),
       body=document.getElementById("dr-body"), status=document.getElementById("dr-status");
   var current=null, lastFocus=null;
@@ -250,18 +253,20 @@ html.print .node:hover{transform:none;box-shadow:none}
     if(item.kind==="topic"){
       h+='<div class="dr-kicker">'+esc(item.section.id+" · "+item.section.title)+'</div>';
       h+='<h2 id="dr-title">'+esc(item.title)+'</h2>';
-      if(item.opt||item.prev) h+='<p>'+(item.opt?'<span class="pill opt">Optional</span> ':'')+(item.prev?'<span class="pill prev">Preview feature</span>':'')+'</p>';
+      if(item.opt||item.prev) h+='<p>'+(item.opt?'<span class="pill opt">'+esc(S.opt)+'</span> ':'')+(item.prev?'<span class="pill prev">'+esc(S.prev_feat)+'</span>':'')+'</p>';
       h+=item.html;
-      if(item.links.length) h+='<div class="dr-res"><h3>Free resources</h3><ul>'+item.links.map(function(l){
+      if(item.links.length) h+='<div class="dr-res"><h3>'+esc(S.resources)+'</h3><ul>'+item.links.map(function(l){
         return '<li><a href="'+esc(l.url)+'" target="_blank" rel="noopener"><span class="pill '+l.type+'">'+TYPE[l.type]+'</span><span>'+esc(l.label)+'</span></a></li>';
       }).join("")+'</ul></div>';
-      var langs=Object.keys(item.lessons||{});
-      h+=item.assumed ? (item.target ? '<div class="dr-module ready">↩ Taught in '+esc(item.taught)+': <a href="'+item.target+'">'+esc(item.title)+' →</a></div>' : '')
-       : langs.length ? '<div class="dr-module ready">🎓 <a href="'+item.lessons.en+'">Read the full lesson →</a>'+(item.lessons["pt-BR"]?' <a href="'+item.lessons["pt-BR"]+'">Ler em português →</a>':'')+'</div>'
-                      : '<div class="dr-module">🎓 Full lesson — coming soon.</div>';
+      // the lesson in this page's language, else in English with a note; then the lesson's other languages
+      var lessons=item.lessons||{}, langs=Object.keys(lessons), here=lessons[LANG]?LANG:"en";
+      h+=item.assumed ? (item.target ? '<div class="dr-module ready">↩ '+esc(S.taught_in.replace("{level}",item.taught))+': <a href="'+item.target+'">'+esc(item.title)+' →</a></div>' : '')
+       : langs.length ? '<div class="dr-module ready">🎓 <a href="'+lessons[here]+'">'+esc(S.read)+'</a>'+(here!==LANG?' <small>('+esc(S.only_en)+')</small>':'')
+                        +langs.filter(function(l){return l!==here;}).map(function(l){return ' <a href="'+lessons[l]+'" hreflang="'+l+'">'+esc(S.read_in[l])+'</a>';}).join("")+'</div>'
+                      : '<div class="dr-module">🎓 '+esc(S.soon_lesson)+'</div>';
       status.disabled=false; status.value=get(item.id);
     } else {
-      h+='<div class="dr-kicker">Section '+esc(item.id)+'</div><h2 id="dr-title">'+esc(item.title)+'</h2><p>'+esc(item.intro)+'</p>';
+      h+='<div class="dr-kicker">'+esc(S.section)+' '+esc(item.id)+'</div><h2 id="dr-title">'+esc(item.title)+'</h2><p>'+esc(item.intro)+'</p>';
       h+='<ul class="dr-list">'+item.topics.map(function(t){
         return '<li><button type="button" data-open="'+t.id+'" class="'+(t.opt?"opt":"")+'" data-status="'+get(t.id)+'">'+esc(t.title)+(t.prev?' <span class="badge">Preview</span>':'')+'</button></li>';
       }).join("")+'</ul>';
@@ -294,7 +299,7 @@ html.print .node:hover{transform:none;box-shadow:none}
   document.getElementById("dr-prev").onclick=function(){step(-1);};
   document.getElementById("dr-next").onclick=function(){step(1);};
   document.getElementById("reset").onclick=function(){
-    if(confirm("Reset all progress for this roadmap?")){ topics.forEach(function(t){set(t.id,"");}); paint(); }
+    if(confirm(S.reset_confirm)){ topics.forEach(function(t){set(t.id,"");}); paint(); }
   };
   document.addEventListener("keydown",function(e){
     if(drawer.hidden) return;
