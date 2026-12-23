@@ -305,7 +305,7 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | part / drawing / CNC program | peça / desenho / programa CNC | *número de peça*, *número do desenho* |
 | bill of materials (BOM) | lista de materiais (BOM) | |
 | operation names (*Machining*, *Cladding*, *Welding*, *Bending*, *Coating*, *Assembly & Testing*) | kept in English | names in the data: *em Machining*, *a operação `0020` Cladding*; in prose, *cladding* is *revestimento* |
-| routing hours / actual hours | horas de roteiro / horas reais | the two sides of *Eficiência %* |
+| routing hours / actual hours | horas de roteiro / horas reais | the two sides of *Eficiência %*; the SAP *routing* is the *roteiro*, not *roteamento*, which is a query's routing |
 | lead time / technical completion | lead time / encerramento técnico | |
 | posting / confirmation / reversed (SAP) | lançamento / confirmação / estornado | |
 | blocked (work order) | travada | *a `100004521` está travada* |
@@ -329,6 +329,8 @@ Used by the scenario, which describes what Intermediate and Advanced build.
 | guided build | construção guiada | |
 | capability (area) | (área de) capacidade | |
 | tool / topic / skill / harness (Copilot Studio) | ferramenta / tópico / skill / harness | *a skill*; *GitHub Copilot harness* is a name |
+| flow / approval flow / flow tool | fluxo / fluxo de aprovação / ferramenta de fluxo | *flow* is the umbrella word: *conhecimento, ferramentas, tópicos e fluxos*; the flow of a well is plain *fluxo* too |
+| agent flow / workflow / agent node (Copilot Studio) | fluxo de agente / fluxo de trabalho / nó de agente | two kinds of flow, kept apart: an *agent flow* is the standard harness's, a *workflow* the GitHub Copilot harness's; *um fluxo de trabalho com nós de agente* |
 | knowledge source | fonte de conhecimento | |
 | security group | grupo de segurança | |
 | developer environment / sandbox / production | ambiente de desenvolvedor / sandbox / produção | *a sandbox* |
@@ -366,3 +368,9 @@ Used by the scenario, which describes what Intermediate and Advanced build.
 | resource monitors (Snowflake) | monitores de recursos | |
 | hand-over (to another tool) | passagem | *a Copilot Studio hand-over*: *uma passagem para o Copilot Studio* |
 | callers (of a function) | chamadores | |
+| routing (of a query or request) | roteamento | *o roteamento para a `100004521` travada*; not *roteiro*, which is the SAP routing (*horas de roteiro*) |
+| route (a way to build an agent) / sorted onto routes | rota / distribuídos em rotas | `pro-code-agents`; not *roteamento* |
+| success criteria / connection identity | critérios de sucesso / identidade da conexão | `what-you-can-already-do` |
+| ECN sweep | varredura de ECNs | `pro-code-agents` |
+| bench data (FAT) | dados de bancada | *bench readings*: *leituras da bancada* |
+| SFT job | job de SFT | masculine, *um job*; *SFT* stays in English |
