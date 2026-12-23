@@ -121,7 +121,9 @@ class Translation(unittest.TestCase):
 
     def test_every_page_shows_the_switch_with_pt_br_unlinked_where_there_is_no_translation(self):
         self.c.write_source("course/scenario.md", SCENARIO)
-        self.assertEqual(self.strict_failures(), [])  # so no page links a pt-BR file that doesn't exist
+        with mock.patch.dict(course.UI["pt-BR"]):  # restored on exit
+            del course.UI["pt-BR"]["index"]  # the home page too, as for a language with no home page words
+            self.assertEqual(self.strict_failures(), [])  # so no page links a pt-BR file that doesn't exist
         for rel, own in [("index.html", "index.html"), ("basic.html", "basic.html"),
                          ("course/mod/index.html", "../../course/mod/index.html"),
                          ("course/mod/alpha.html", "../../course/mod/alpha.html"),
@@ -178,6 +180,8 @@ class Translation(unittest.TestCase):
         self.assertIn('<html lang="pt-BR">', pt)
         self.assertIn("Mapa do curso de teste", pt)
         self.assertIn("Tópico Alpha", pt)
+        self.assertIn('<div class="start"><span>Comece aqui</span></div>', pt)
+        self.assertIn('<div class="start"><span>Start</span></div>', en)
         self.assertNotIn("source:", pt)
         self.assertEqual(switch(en), [("basic.html", True), ("basic.pt-BR.html", False)])
         self.assertEqual(switch(pt), [("basic.html", False), ("basic.pt-BR.html", True)])
@@ -217,18 +221,26 @@ class Translation(unittest.TestCase):
                          ("../../course/scenario/index.pt-BR.html", False))
 
     def test_home_page_is_built_in_pt_br_once_the_ui_table_has_its_words(self):
-        words = {**course.UI["en"]["index"], "open": "Abrir o mapa do curso", "level": "Nível {n}"}
         self.translate_roadmap()
-        with mock.patch.dict(course.UI["pt-BR"], {"index": words}):
-            self.assertEqual(self.strict_failures(), [])
+        self.assertEqual(self.strict_failures(), [])
         pt = self.c.page("index.pt-BR.html")
         self.assertIn('<html lang="pt-BR">', pt)
+        self.assertIn('<span class="tag">Nível 1</span>', pt)
         self.assertIn('<a class="btn primary" href="basic.pt-BR.html">Abrir o mapa do curso</a>', pt)
         self.assertIn("Mapa do curso de teste", pt)
         self.assertEqual(switch(pt), [("index.html", False), ("index.pt-BR.html", True)])
         self.assertEqual(switch(self.c.page("index.html")), [("index.html", True), ("index.pt-BR.html", False)])
         self.assertIn('<nav><a href="index.pt-BR.html">Início</a>', self.c.page("basic.pt-BR.html"))
         self.assertIn('<nav><a href="index.html">Home</a>', self.c.page("basic.html"))
+
+    def test_every_pt_br_label_keeps_the_english_keys_and_placeholders(self):
+        def shape(x):  # what a translation must keep: keys, list lengths and {placeholders}, not the words
+            if isinstance(x, dict):
+                return {k: shape(v) for k, v in x.items()}
+            if isinstance(x, list):
+                return [shape(v) for v in x]
+            return sorted(re.findall(r"\{\w+\}", x))
+        self.assertEqual(shape(course.UI["pt-BR"]), shape(course.UI["en"]))
 
     def test_pt_br_overview_builds_with_a_language_switch_both_ways(self):
         self.translate("overview", "## Para que serve este módulo\n\nA visão geral em português.\n")

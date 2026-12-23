@@ -1,7 +1,8 @@
 # pt-BR glossary
 
-The terms every pt-BR translation uses: the Basic lessons and overviews, and the Basic slide deck, which
-PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A term it needs that
+The terms every pt-BR translation uses: the Basic lessons and overviews, the Basic roadmap, the In Company
+scenario, the home page and the course's own page labels (the `UI` table in `_build/course.py`), and the
+Basic slide deck, which PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A term it needs that
 isn't here is added in the same PR, so the next translation finds it. How translation works overall is in
 [`course-design.md`](course-design.md), *Translation*.
 
@@ -71,6 +72,29 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | The thread through this module | O fio condutor deste módulo |
 | Self-check | Autoavaliação |
 | Prompts to try (*Start from:*, *What came back:*, *Improved:*, *Check:*, *Before and after*) | Prompts para experimentar (*Ponto de partida:*, *Resultado:*, *Melhorado:*, *Confira:*, *Antes e depois*) |
+
+## Course page labels
+
+The course's own words, from the `UI` table in `_build/course.py`, not the product's: they need no check in
+the tenant and sit in no `unknown` block. A roadmap's curated links keep the English title of the page they
+open (*Prompt engineering techniques*); only a descriptor in parentheses is translated (*documentação de IA
+do .NET*, *treinamento do Microsoft Learn*).
+
+| English | pt-BR | Note |
+|---|---|---|
+| roadmap | mapa do curso | *Mapa do curso Basic*, *Abrir o mapa do curso* |
+| Section / Topic | Seção / Tópico | the roadmap legend; *{n} seções*, *{n} tópicos* on the home page |
+| Assumed (topic) | Pressuposto | the pill on an `assumed` topic |
+| Topic Handbook | Guia de tópicos | the roadmap's list of every topic, with its links |
+| Start (the roadmap's first node) | Comece aqui | not *Início*, which is *Home* |
+| Home / Scenario | Início / Cenário | crumbs and header |
+| Module overview / Lessons / Go deeper | Visão geral do módulo / Lições / Para se aprofundar | |
+| Pending / In progress / Done / Skip | Pendente / Em andamento / Concluído / Pular | the progress states |
+| Optional / Preview | Opcional / Preview | *Preview feature* is *Recurso em preview* |
+| Level {n} | Nível {n} | the home page cards |
+| Team learning program | Programa de aprendizado para equipes | the home page kicker |
+| Slide decks | Apresentações de slides | the home page box |
+| Available only in English | Disponível só em inglês | the switch's note |
 
 ## AI and prompting terms
 
@@ -274,6 +298,47 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | controlled document / released revision | documento controlado / revisão liberada | |
 | concession (a deviation permit) | concessão | `pptask` |
 | site (a plant location) | unidade | not *site*, which in these lessons is a SharePoint site |
+| reference scenario | cenário de referência | the title of `scenario.pt-BR.md` |
+| engineered-to-order | feito sob encomenda (*engineered-to-order*) | |
+| manifold | manifold | masculine, *o manifold* |
+| Factory Acceptance Testing (FAT) | teste de aceitação em fábrica (FAT) | keep the abbreviation *FAT* |
+| part / drawing / CNC program | peça / desenho / programa CNC | *número de peça*, *número do desenho* |
+| bill of materials (BOM) | lista de materiais (BOM) | |
+| operation names (*Machining*, *Cladding*, *Welding*, *Bending*, *Coating*, *Assembly & Testing*) | kept in English | names in the data: *em Machining*, *a operação `0020` Cladding*; in prose, *cladding* is *revestimento* |
+| routing hours / actual hours | horas de roteiro / horas reais | the two sides of *Eficiência %* |
+| lead time / technical completion | lead time / encerramento técnico | |
+| posting / confirmation / reversed (SAP) | lançamento / confirmação / estornado | |
+| blocked (work order) | travada | *a `100004521` está travada* |
+| superseded revision | revisão substituída | |
+| nonconformance | não conformidade | |
+| test lead | líder de testes | |
+| elongation / dilution / machining | alongamento / diluição / usinagem | |
+| PPE | EPI | |
+| industry standards | normas técnicas do setor | |
+| names of the scenario's agents, environments, records and statuses | kept in English | *In Company Production Assistant*, *FAT checklist helper*, *In Company Agents Test*, *Certificate register*, **Needs review**, *Fictional — for training only*, like the document titles |
+
+## Agent and data terms
+
+Used by the scenario, which describes what Intermediate and Advanced build.
+
+| English | pt-BR | Note |
+|---|---|---|
+| guided build | construção guiada | |
+| capability (area) | (área de) capacidade | |
+| tool / topic / skill / harness (Copilot Studio) | ferramenta / tópico / skill / harness | *a skill*; *GitHub Copilot harness* is a name |
+| knowledge source | fonte de conhecimento | |
+| security group | grupo de segurança | |
+| developer environment / sandbox / production | ambiente de desenvolvedor / sandbox / produção | *a sandbox* |
+| escalates to | escala para | |
+| write-up (a QN's) | relato | |
+| view (Snowflake) | view | feminine, *a view*; *secure view* is *view segura* |
+| role / service user / warehouse (Snowflake) | função / usuário de serviço / warehouse | |
+| service principal | entidade de serviço (*service principal*) | |
+| join | junção | |
+| seed (the capstone's data) | seed; popular | *o seed*; *seeds the tables* is *popula as tabelas* |
+| capstone / pro-code | capstone / pro-code | *o capstone* |
+| abstain case | caso de abstenção | |
+| checkpoint | ponto de verificação | |
 | SWI / LWI (work instructions) | SWI / LWI | feminine: *a SWI*, *a LWI* |
 | GWI (Global Work Instruction) | GWI | masculine: *o GWI*, since `GWI70000027` is the template, *o modelo* |
 | SOP / ECN / DGL (gender) | SOP / ECN / DGL | *o SOP*, *a ECN*, *o DGL* |

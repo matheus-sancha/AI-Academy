@@ -50,8 +50,9 @@ UI = {
                             "Progress is saved in this browser only.",
            "types": {"doc": "Docs", "video": "Video", "article": "Article", "course": "Course"},
            # roadmap pages
-           "progress": "{done} of {total} done", "section": "Section", "topic": "Topic", "assumed": "Assumed",
-           "reset": "Reset progress", "reset_confirm": "Reset all progress for this roadmap?", "close": "Close ✕",
+           "progress": "{done} of {total} done", "start": "Start", "section": "Section", "topic": "Topic",
+           "assumed": "Assumed", "reset": "Reset progress", "reset_confirm": "Reset all progress for this roadmap?",
+           "close": "Close ✕",
            "resources": "Free resources", "read": "Read the full lesson →", "read_in": "Read in English →",
            "soon_lesson": "Full lesson — coming soon.", "taught_in": "Taught in {level}", "handbook": "Topic Handbook",
            "handbook_stats": "{sections} sections · {topics} topics · links verified {date}",
@@ -90,8 +91,8 @@ UI = {
               "course_footer": "Os produtos Microsoft mudam com frequência — confira a documentação indicada para os "
                                "passos atuais. · O progresso fica salvo só neste navegador.",
               "types": {"doc": "Documentação", "video": "Vídeo", "article": "Artigo", "course": "Curso"},
-              "progress": "{done} de {total} concluídos", "section": "Seção", "topic": "Tópico",
-              "assumed": "Pressuposto", "reset": "Redefinir progresso",
+              "progress": "{done} de {total} concluídos", "start": "Comece aqui", "section": "Seção",
+              "topic": "Tópico", "assumed": "Pressuposto", "reset": "Redefinir progresso",
               "reset_confirm": "Redefinir todo o progresso deste mapa do curso?", "close": "Fechar ✕",
               "resources": "Recursos gratuitos", "read": "Ler a lição completa →", "read_in": "Ler em português →",
               "soon_lesson": "Lição completa — em breve.", "taught_in": "Ensinado no nível {level}",
@@ -100,7 +101,33 @@ UI = {
               "roadmap_footer": "Links verificados em {date}. Os produtos Microsoft mudam com frequência — confira a "
                                 "documentação indicada para os detalhes mais recentes. <span class=\"noprint\">O "
                                 "progresso fica salvo só neste navegador.</span> Sem afiliação com roadmap.sh ou "
-                                "Microsoft."},
+                                "Microsoft.",
+              "index": {
+                  "kicker": "Programa de aprendizado para equipes",
+                  "lede": "{count} mapas do curso para construir com LLMs e agentes no Microsoft 365 Copilot, no "
+                          "Copilot Studio, no Power Platform, no GitHub Copilot, no VS Code, no Microsoft Foundry e "
+                          "no Snowflake.",
+                  "count": ["Um", "Dois", "Três", "Quatro", "Cinco"],
+                  "level": "Nível {n}", "sections": "{n} seções", "topics": "{n} tópicos", "done": "{n} concluídos",
+                  "open": "Abrir o mapa do curso",
+                  "how": "<h3>Como usar</h3><ul><li>Clique em qualquer tópico para ver o que ele é e os melhores "
+                         "recursos gratuitos.</li><li>Marque os tópicos como <b>Em andamento</b>, <b>Concluído</b> ou "
+                         "<b>Pular</b>. O progresso fica salvo neste navegador.</li><li>Os tópicos tracejados são "
+                         "opcionais; <b>Preview</b> marca recursos que ainda não estão disponíveis para todos.</li>"
+                         "</ul>",
+                  "sources": "<h3>Fontes</h3><p>A documentação e os treinamentos do Microsoft Learn, os canais do "
+                             "YouTube Microsoft Learn e Matthew Devaney, a documentação do Snowflake e a documentação "
+                             "oficial do GitHub, do VS Code e do MCP. Todos os links foram verificados em {verified}."
+                             "</p>",
+                  "decks": "<h3>Apresentações de slides</h3><p>Apresentações do PowerPoint com anotações do orador, "
+                           "para apresentar um nível a uma equipe antes de as pessoas começarem. Para usar o seu "
+                           "próprio modelo, escolha-o em <i>Design</i> no PowerPoint.</p>",
+                  "before": " (antes do nível {level})",
+                  "opening": "<h3>Abrindo pelo SharePoint / Teams</h3><p>Sincronize a pasta <code>ai-academy</code> "
+                             "com o OneDrive (ou baixe-a) e abra <code>index.html</code> no Edge ou no Chrome. Todas "
+                             "as páginas funcionam offline, exceto os links para recursos externos.</p>",
+                  "footer": "AI Engineering on Microsoft · links verificados em {verified} · sem afiliação com "
+                            "roadmap.sh ou Microsoft"}},
 }
 CALLOUT = {"NOTE": "Note", "TIP": "Tip", "IMPORTANT": "Important", "WARNING": "Warning", "CAUTION": "Caution",
            "UNKNOWN": "Not yet verified"}
