@@ -50,8 +50,8 @@ The course also ships a **How to use Copilot** slide deck with speaker notes, in
 the zip, linked from the home page): a 20–30 minute introduction before people start Basic. Every claim on it
 comes from a Basic lesson.
 
-Basic is also in **pt-BR**: every lesson and overview has a translation, with an EN / pt-BR switch on
-the page.
+Basic is also in **pt-BR**: every lesson and overview, the Basic roadmap, the In Company scenario and the
+home page have a translation, and every page has an EN / pt-BR switch.
 
 ## How the course works
 
@@ -132,6 +132,7 @@ network lives in `check_links.py`.
 | `_source/course/<module>/overview.md` | A module's own page: outcomes, what it assumes, self-check. |
 | `_source/course/<module>/*.pt-BR.md` | A pt-BR translation of the lesson or overview next to it (Basic only), tied to it by a `source:` hash. See [`_build/README.md`](_build/README.md). |
 | `_source/course/scenario.md` | The In Company reference scenario, shared by every level. |
+| `_source/basic.pt-BR.md`, `_source/course/scenario.pt-BR.md` | The pt-BR Basic roadmap and scenario, each tied to its English file by a `source:` hash. The home page's pt-BR words are in `_build/course.py` (`UI`). |
 | `_source/slides/` | The **How to use Copilot** slide deck, in English and pt-BR. The build writes it to `slides/*.pptx`. |
 | `_build/` | Build and link-check scripts, page templates, and the search and progress JS. See [`_build/README.md`](_build/README.md) for the full lesson syntax and every macro. |
 | `docs/` | [`course-design.md`](docs/course-design.md) (the standing design reference: vocabulary, level boundaries, how a claim must be sourced), [`topic-trees.md`](docs/topic-trees.md), [`pt-BR-glossary.md`](docs/pt-BR-glossary.md) (the terms every pt-BR translation uses) and research notes. |

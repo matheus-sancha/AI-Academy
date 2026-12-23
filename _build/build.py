@@ -221,7 +221,7 @@ def build_level(meta, sections, levels, out, site, lang="en"):
         "{{NEXT}}": site.href(meta.get("next") or (f"{above}.html" if above else "index.html"), lang),
         "{{NEXT_LABEL}}": html.escape(meta.get("next_label", "")),
         "{{PROGRESS}}": ui["progress"].format(done='<b id="done-count">0</b>', total=n_topics),
-        "{{L_SECTION}}": ui["section"], "{{L_TOPIC}}": ui["topic"], "{{L_OPT}}": ui["opt"],
+        "{{L_START}}": ui["start"], "{{L_SECTION}}": ui["section"], "{{L_TOPIC}}": ui["topic"], "{{L_OPT}}": ui["opt"],
         "{{L_PREV_FEAT}}": ui["prev_feat"], "{{L_RESET}}": ui["reset"], "{{L_CLOSE}}": ui["close"],
         "{{L_PREV}}": ui["prev"], "{{L_NEXT}}": ui["next"], "{{L_HANDBOOK}}": ui["handbook"],
         "{{STATUS_OPTIONS}}": "".join(f'<option value="{v}">{name}</option>'

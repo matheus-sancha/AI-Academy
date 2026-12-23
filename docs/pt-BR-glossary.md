@@ -1,9 +1,10 @@
 # pt-BR glossary
 
-The terms every pt-BR translation uses: the Basic lessons and overviews, and the Basic slide deck, which
-PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A term it needs that
-isn't here is added in the same PR, so the next translation finds it. How translation works overall is in
-[`course-design.md`](course-design.md), *Translation*.
+The terms every pt-BR translation uses: the Basic lessons and overviews, the Basic roadmap, the In Company
+scenario, the home page and the course's own page labels (the `UI` table in `_build/course.py`), and the Basic
+slide deck, which PR #140 adds (the `deck (...)` rows below are for it). A translation follows this list. A
+term it needs that isn't here is added in the same PR, so the next translation finds it. How translation works
+overall is in [`course-design.md`](course-design.md), *Translation*.
 
 ## Conventions
 
@@ -72,6 +73,29 @@ isn't here is added in the same PR, so the next translation finds it. How transl
 | The thread through this module | O fio condutor deste módulo |
 | Self-check | Autoavaliação |
 | Prompts to try (*Start from:*, *What came back:*, *Improved:*, *Check:*, *Before and after*) | Prompts para experimentar (*Ponto de partida:*, *Resultado:*, *Melhorado:*, *Confira:*, *Antes e depois*) |
+
+## Course page labels
+
+The course's own words, from the `UI` table in `_build/course.py`, not the product's: they need no check in
+the tenant and sit in no `unknown` block. A roadmap's curated links keep the English title of the page they
+open (*Prompt engineering techniques*); only a descriptor in parentheses is translated (*documentação de IA
+do .NET*, *treinamento do Microsoft Learn*).
+
+| English | pt-BR | Note |
+|---|---|---|
+| roadmap | mapa do curso | *Mapa do curso Basic*, *Abrir o mapa do curso* |
+| Section / Topic | Seção / Tópico | the roadmap legend; *{n} seções*, *{n} tópicos* on the home page |
+| Assumed (topic) | Pressuposto | the pill on an `assumed` topic |
+| Topic Handbook | Guia de tópicos | the roadmap's list of every topic, with its links |
+| Start (the roadmap's first node) | Comece aqui | not *Início*, which is *Home* |
+| Home / Scenario | Início / Cenário | crumbs and header |
+| Module overview / Lessons / Go deeper | Visão geral do módulo / Lições / Para se aprofundar | |
+| Pending / In progress / Done / Skip | Pendente / Em andamento / Concluído / Pular | the progress states |
+| Optional / Preview | Opcional / Preview | *Preview feature* is *Recurso em preview* |
+| Level {n} | Nível {n} | the home page cards |
+| Team learning program | Programa de aprendizado para equipes | the home page kicker |
+| Slide decks | Apresentações de slides | the home page box |
+| Available only in English | Disponível só em inglês | the switch's note |
 
 ## AI and prompting terms
 
@@ -275,6 +299,79 @@ All of these await the check in the pt-BR tenant, so each use sits in an `unknow
 | controlled document / released revision | documento controlado / revisão liberada | |
 | concession (a deviation permit) | concessão | `pptask` |
 | site (a plant location) | unidade | not *site*, which in these lessons is a SharePoint site |
+| reference scenario | cenário de referência | the title of `scenario.pt-BR.md` |
+| engineered-to-order | feito sob encomenda (*engineered-to-order*) | |
+| manifold | manifold | masculine, *o manifold* |
+| Factory Acceptance Testing (FAT) | teste de aceitação em fábrica (FAT) | keep the abbreviation *FAT* |
+| part / drawing / CNC program | peça / desenho / programa CNC | *número de peça*, *número do desenho* |
+| bill of materials (BOM) | lista de materiais (BOM) | |
+| operation names (*Machining*, *Cladding*, *Welding*, *Bending*, *Coating*, *Assembly & Testing*) | kept in English | names in the data: *em Machining*, *a operação `0020` Cladding*; in prose, *cladding* is *revestimento* |
+| routing hours / actual hours | horas de roteiro / horas reais | the two sides of *Eficiência %*; the SAP *routing* is the *roteiro*, not *roteamento*, which is a query's routing |
+| lead time / technical completion | lead time / encerramento técnico | |
+| posting / confirmation / reversed (SAP) | lançamento / confirmação / estornado | |
+| blocked (work order) | travada | *a `100004521` está travada* |
+| superseded revision | revisão substituída | |
+| nonconformance | não conformidade | |
+| test lead | líder de testes | |
+| elongation / dilution / machining | alongamento / diluição / usinagem | |
+| PPE | EPI | |
+| industry standards | normas técnicas do setor | |
+| names of the scenario's agents, environments, records and statuses | kept in English | *In Company Production Assistant*, *FAT checklist helper*, *In Company Agents Test*, *Certificate register*, **Needs review**, *Fictional — for training only*, like the document titles |
 | SWI / LWI (work instructions) | SWI / LWI | feminine: *a SWI*, *a LWI* |
 | GWI (Global Work Instruction) | GWI | masculine: *o GWI*, since `GWI70000027` is the template, *o modelo* |
 | SOP / ECN / DGL (gender) | SOP / ECN / DGL | *o SOP*, *a ECN*, *o DGL* |
+
+## Agent and data terms
+
+Used by the scenario, which describes what Intermediate and Advanced build.
+
+| English | pt-BR | Note |
+|---|---|---|
+| guided build | construção guiada | |
+| capability (area) | (área de) capacidade | |
+| tool / topic / skill / harness (Copilot Studio) | ferramenta / tópico / skill / harness | *a skill*; *GitHub Copilot harness* is a name |
+| flow / approval flow / flow tool | fluxo / fluxo de aprovação / ferramenta de fluxo | *flow* is the umbrella word: *conhecimento, ferramentas, tópicos e fluxos*; the flow of a well is plain *fluxo* too |
+| agent flow / workflow / agent node (Copilot Studio) | fluxo de agente / fluxo de trabalho / nó de agente | two kinds of flow, kept apart: an *agent flow* is the standard harness's, a *workflow* the GitHub Copilot harness's; *um fluxo de trabalho com nós de agente* |
+| knowledge source | fonte de conhecimento | |
+| security group | grupo de segurança | |
+| developer environment / sandbox / production | ambiente de desenvolvedor / sandbox / produção | *a sandbox* |
+| escalates to | escala para | |
+| write-up (a QN's) | relato | |
+| view (Snowflake) | view | feminine, *a view*; *secure view* is *view segura* |
+| role / service user / warehouse (Snowflake) | função / usuário de serviço / warehouse | |
+| service principal | entidade de serviço (*service principal*) | |
+| join | junção | |
+| seed (the capstone's data) | seed; popular | *o seed*; *seeds the tables* is *popula as tabelas* |
+| capstone / pro-code | capstone / pro-code | *o capstone* |
+| abstain case | caso de abstenção | |
+| checkpoint | ponto de verificação | |
+| AI stack | pilha de IA | *a pilha de IA da Microsoft* |
+| activity trace / trace | rastreamento de atividade / rastreamento | |
+| connector tool | ferramenta de conector | |
+| evaluation / evaluation set (eval set) | avaliação / conjunto de avaliação | *eval set* is the short form of *evaluation set*: the same words |
+| evals (eval cases run as code) | evals | kept in English, feminine plural: *as evals*; not *avaliações*, which is *evaluation* |
+| grading / graded | atribuição de notas / com notas atribuídas | *graded against six attack classes*: *com notas atribuídas contra seis classes de ataque*; not *avaliação* |
+| attack class | classe de ataque | |
+| scaffold / ship (capstone stages) | estrutura inicial / entrega | the stages *Seed*, *estrutura inicial*, ..., *evals*, *entrega* |
+| refusal guard | proteção de recusa | |
+| granted (a permission) | concedida; com permissão concedida | *never granted*: *nunca concedida* |
+| chunked (by section) | dividida em blocos | a *chunk* is a *bloco* |
+| hybrid query / similarity search | consulta híbrida / busca por similaridade | |
+| declarative agent / hosted agent | agente declarativo / agente hospedado | |
+| custom engine (agent) | custom engine | kept in English, masculine: *um custom engine* |
+| threat modelling | modelagem de ameaças | |
+| CI/CD gates | gates de CI/CD | masculine, *os gates*; not *portões* |
+| environment variables / managed environments | variáveis de ambiente / ambientes gerenciados | *managed* (a server) is *gerenciado* |
+| regression baseline | linha de base de regressão | |
+| model retirement (date) | (data de) desativação do modelo | |
+| distillation | destilação | |
+| rulebook (Copilot Tuning) | livro de regras | |
+| resource monitors (Snowflake) | monitores de recursos | |
+| hand-over (to another tool) | passagem | *a Copilot Studio hand-over*: *uma passagem para o Copilot Studio* |
+| callers (of a function) | chamadores | |
+| routing (of a query or request) | roteamento | *o roteamento para a `100004521` travada*; not *roteiro*, which is the SAP routing (*horas de roteiro*) |
+| route (a way to build an agent) / sorted onto routes | rota / distribuídos em rotas | `pro-code-agents`; not *roteamento* |
+| success criteria / connection identity | critérios de sucesso / identidade da conexão | `what-you-can-already-do` |
+| ECN sweep | varredura de ECNs | `pro-code-agents` |
+| bench data (FAT) | dados de bancada | *bench readings*: *leituras da bancada* |
+| SFT job | job de SFT | masculine, *um job*; *SFT* stays in English |
