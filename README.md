@@ -15,7 +15,7 @@ to provision.
 
 ## Get the course
 
-### ▸ **[AI-Academy-course-v1.1.zip](https://github.com/matheus-sancha/AI-Academy/releases/download/v1.1/AI-Academy-course-v1.1.zip)**, 6 MB, all three levels complete, Basic also in pt-BR
+### ▸ **[AI-Academy-course-v1.2.zip](https://github.com/matheus-sancha/AI-Academy/releases/download/v1.2/AI-Academy-course-v1.2.zip)**, 6 MB, all three levels complete, Basic also in pt-BR
 
 1. Download the zip and unzip it anywhere.
 2. Open **`AI-Academy-course/index.html`** in Microsoft Edge or Google Chrome.
