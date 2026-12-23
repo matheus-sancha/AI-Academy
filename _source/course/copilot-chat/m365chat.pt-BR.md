@@ -59,8 +59,7 @@ forma.)
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
 O Chat oferece três modos: **Automático** (*Auto*), que escolhe por você, **Resposta rápida** (*Quick
-Response*) e **Pensar mais a fundo** (*Think deeper*). O caminho foi conferido na interface em inglês; os
-nomes em português, ainda não.
+Response*) e **Pensar mais a fundo** (*Think deeper*).
 <!-- /unknown -->
 Nada neste curso depende de qual deles respondeu: os hábitos são os mesmos.
 <!-- /verified -->

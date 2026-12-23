@@ -1,6 +1,6 @@
 ## TL;DR
 
-A Power Automate run lasts at most **30 days**, and the limit includes a run that is only waiting for an approval. After 30 days, pending steps time out. {{topic:approvals}} built a sequential approval inside one run and flagged that nobody had documented how long it can wait. This is the answer, and it changes the design: a process that can outlive a run **cannot hold its state in the run**. The community fix splits it in two. A first flow creates the approval, records its id in a list and ends. A second flow starts when the approval completes and finds the record again. Reminders, escalation and safe restarts are in neither source, so they are built here as a marked design.
+A Power Automate run lasts at most **30 days**, and the limit includes a run that is only waiting for an approval. After 30 days, pending steps time out. {{topic:approvals}} built a sequential approval inside one run and flagged that nobody had documented how long it can wait. This is the answer, and it changes the design: a process that can outlive a run **cannot hold its state in the run**. The community fix splits it in two. A first flow creates the approval, records its id in a list and ends. A second flow starts when the approval completes and finds the record again. Reminders, escalation and safe restarts are in neither source, so they are built here as a design of the lesson's own, and it says so.
 
 ## Why it matters
 

@@ -26,8 +26,7 @@ Abra o modelo da In Company antes de pedir qualquer coisa ao Copilot.
 <!-- unknown since=2026-12 -->
 Se a sua organização tiver configurado um **kit de marca** (*brand kit*), você pode escolhê-lo no painel do
 Copilot: selecione **+**, depois **Selecionar marca** (*Select brand*), e escolha o kit. O Copilot então gera
-com os modelos, as cores, as fontes e os recursos desse kit. O caminho foi conferido na interface em inglês;
-os nomes em português, ainda não.
+com os modelos, as cores, as fontes e os recursos desse kit.
 <!-- /unknown -->
 <!-- /verified -->
 

@@ -4,8 +4,8 @@ An inference parameter is not portable. The same intent has a different name on 
 Responses API, and a reasoning model does not support some settings that a chat model accepts. {{topic:temperature}}
 taught the sampling pair. This lesson teaches the rest by intent: limit the output, shape it, spend thinking,
 keep state. For each it gives the name on each surface, and then it does something the roadmap did not: it
-lists what the curated pages never document. `seed`, stop sequences and `tool_choice` are in neither, so they
-are marked unknown. The capstone sets two options on its model calls and leaves the rest to the defaults.
+lists what the curated pages never document. `seed`, stop sequences and `tool_choice` are in neither, so the
+lesson says so. The capstone sets two options on its model calls and leaves the rest to the defaults.
 
 ## Why it matters
 

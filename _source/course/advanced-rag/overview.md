@@ -60,7 +60,7 @@ the rule from a request the model may ignore to a condition the data enforces.
 
 The second is a habit, **measure before you tune**. The pages are thin where a designer most wants a number: no chunk
 size, nothing on how well a planner routes, nothing on whether every source kind enforces permissions alike. Where that
-happens the lesson says so in an `unknown` block, and {{topic:rageval}} gives the method that replaces the missing
+happens the lesson says so, and {{topic:rageval}} gives the method that replaces the missing
 figure: a labelled set, the split between retrieval and answer, and the metrics read as pairs.
 
 Three dated facts will have moved by the time you read this, so check them first. LLM query planning in agentic

@@ -22,8 +22,7 @@ mesmo peso de tudo o que veio antes.
 <!-- unknown since=2026-12 -->
 Abra a conversa e selecione **Resumo do Copilot** (*Summary by Copilot*) ou **Resumir** (*Summarize*) no
 topo da conversa. O Copilot percorre a conversa em busca dos pontos principais e mostra um resumo acima
-das mensagens. No celular, abra a conversa e selecione o ícone do **Copilot** na barra de ferramentas. O
-caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+das mensagens. No celular, abra a conversa e selecione o ícone do **Copilot** na barra de ferramentas.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -35,7 +34,7 @@ e-mail correspondente na conversa"*. Um ponto sem citação é redação do pró
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
 Para um arquivo PDF, PowerPoint ou Word anexado a uma mensagem, selecione **Resumir um arquivo**
-(*Summarize a file*). O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+(*Summarize a file*).
 <!-- /unknown -->
 <!-- /verified -->
 

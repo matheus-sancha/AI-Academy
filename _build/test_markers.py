@@ -27,7 +27,7 @@ class UnknownBlocks(unittest.TestCase):
         self.assertEqual(report.errors + report.warnings, [])
         self.assertEqual(report.unknowns, [("2026-12", "_source/course/mod/alpha.md:5")])
 
-    def test_stale_unknown_block_still_fails_strict(self):
+    def test_stale_unknown_block_still_warns_as_stale(self):
         self.c.write("alpha.md", LESSON + unknown_block("2020-01"))
         report = self.c.build()
         self.assertEqual(report.errors, [])

@@ -39,8 +39,7 @@ prompt.
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
 As instruções personalizadas ficam nas configurações do Copilot Chat, em **Personalização**
-(*Personalization*) → **Instruções personalizadas** (*Custom instructions*). O caminho foi conferido na
-interface em inglês; os nomes em português, ainda não.
+(*Personalization*) → **Instruções personalizadas** (*Custom instructions*).
 <!-- /unknown -->
 O administrador da sua organização decide se a personalização está disponível. Se você não encontrar a
 opção, ela pode estar desativada para você.

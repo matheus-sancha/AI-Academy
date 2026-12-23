@@ -29,7 +29,7 @@ possa ser ordenada e usada em cálculos.
 <!-- unknown since=2026-12 -->
 Selecione os cabeçalhos e as primeiras linhas, depois selecione **Página Inicial** (*Home*) > **Formatar como
 Tabela** (*Format as Table*), escolha um estilo e confirme que **Minha tabela tem cabeçalhos** (*My table has
-headers*) está marcado. O caminho foi conferido na interface em inglês; os nomes em português, ainda não.
+headers*) está marcado.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -47,8 +47,7 @@ e mostra a você onde cada valor fica no documento.
 <!-- unknown since=2026-12 -->
 O Copilot no Excel consegue usar os seus documentos de trabalho. Use **Selecionar fontes** (*Select sources*)
 no campo do chat para ligar **Trabalho** (*Work*). O Copilot então pede que você confirme quais documentos ele
-pode usar na resposta. As suas aprovações valem para o chat atual, e um chat novo pergunta de novo. O caminho
-foi conferido na interface em inglês; os nomes em português, ainda não.
+pode usar na resposta. As suas aprovações valem para o chat atual, e um chat novo pergunta de novo.
 <!-- /unknown -->
 <!-- /verified -->
 

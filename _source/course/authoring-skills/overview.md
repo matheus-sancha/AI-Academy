@@ -15,8 +15,8 @@ The second thing to expect is that the documentation thins out as you go. The fr
 to the character — 64 for `name`, 1,024 for `description`. The craft of writing that description is
 two sentences and one example pair. What executes a bundled script outside Copilot Studio is not
 documented at all, and no page describes a way to test whether a skill triggered. Three of these
-lessons end in an `unknown` block for that reason. Knowing where the map ends is part of working at
-this level.
+lessons end by naming what the pages leave open for that reason. Knowing where the map ends is part of
+working at this level.
 
 ## Before you start
 

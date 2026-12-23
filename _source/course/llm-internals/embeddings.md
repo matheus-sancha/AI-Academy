@@ -4,8 +4,8 @@ An embedding is a vector, a long array of numbers, that captures the meaning of 
 pieces with similar meaning sit near each other. Search then becomes arithmetic: embed the query, find the
 nearest vectors. That is the whole idea, and the curated sources are thin on everything around it. Neither says
 how similarity is measured in the product, that the query and the index must use the same model, or what to do
-when you change it. This lesson teaches the documented parts, shows the limits and costs, and marks the rest
-unknown, with a test for each. The index side belongs to {{topic:vector}}.
+when you change it. This lesson teaches the documented parts, shows the limits and costs, and names the rest as
+undocumented, with a test for each. The index side belongs to {{topic:vector}}.
 
 ## Why it matters
 

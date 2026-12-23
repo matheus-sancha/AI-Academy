@@ -42,8 +42,7 @@ o resultado como se um colega o tivesse escrito.
    selecione **Enviar** (*Send*).
 
 Para reformular uma mensagem que você já enviou, passe o mouse sobre ela, selecione **Editar** (*Edit*) e
-depois **Reescrever com o Copilot**. Selecione **Concluído** (*Done*) para salvá-la. O caminho foi
-conferido na interface em inglês; os nomes em português, ainda não.
+depois **Reescrever com o Copilot**. Selecione **Concluído** (*Done*) para salvá-la.
 <!-- /unknown -->
 <!-- /verified -->
 
@@ -52,8 +51,7 @@ Você também pode selecionar uma única frase desajeitada e reformular só ela.
 <!-- verified tenant=2026-10 -->
 <!-- unknown since=2026-12 -->
 As perguntas frequentes da Microsoft descrevem uma opção **Tom personalizado** (*Custom Tone*) em que você
-pode *"refinar o tom, traduzir a mensagem ou acrescentar contexto adicional"*. O caminho foi conferido na
-interface em inglês; os nomes em português, ainda não.
+pode *"refinar o tom, traduzir a mensagem ou acrescentar contexto adicional"*.
 <!-- /unknown -->
 <!-- /verified -->
 
