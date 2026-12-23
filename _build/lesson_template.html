@@ -62,8 +62,10 @@ h1{font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.02em;margin:
 .meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
 .meta select{font:inherit;font-size:13px;padding:5px 8px;border-radius:6px;border:1.5px solid #cfcfcf;background:#fff}
 .meta select[data-status="done"]{background:var(--done)} .meta select[data-status="progress"]{background:var(--prog)} .meta select[data-status="skip"]{background:var(--skip)}
-.lang{display:flex;border:1.5px solid #000;border-radius:6px;overflow:hidden;font-size:12px;font-weight:700}
-.lang a{padding:3px 9px;text-decoration:none} .lang a[aria-current]{background:#000;color:#fff}
+.lang{display:flex;align-items:center;gap:8px;font-size:12px}
+.lang .opts{display:flex;border:1.5px solid #000;border-radius:6px;overflow:hidden;font-weight:700}
+.lang .opts a,.lang .opts span{padding:3px 9px;text-decoration:none;color:#000} .lang a[aria-current]{background:#000;color:#fff}
+.lang .off{color:#999!important;cursor:default} .lang small{color:var(--muted);font-size:12px}
 .pill{flex:none;font-size:11px;font-weight:700;border-radius:5px;padding:1px 7px;color:#fff;line-height:18px}
 .pill.doc{background:#1f6feb} .pill.video{background:#d93025} .pill.article{background:#6f42c1} .pill.course{background:#1a7f37}
 .pill.opt{background:#777} .pill.prev{background:#000}
@@ -117,12 +119,13 @@ footer{max-width:1280px;margin:0 auto;padding:18px 20px;color:var(--muted);font-
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="../../index.html">AI Engineering on Microsoft</a>
-  <nav><a href="../../index.html">Home</a>{{LEVEL_NAV}}</nav>
+  <a class="brand" href="{{HOME_HREF}}">AI Engineering on Microsoft</a>
+  <nav><a href="{{HOME_HREF}}">{{HOME}}</a>{{LEVEL_NAV}}</nav>
   <div class="search" data-root="../../">
     <input type="search" placeholder="{{SEARCH_PLACEHOLDER}}" aria-label="Search" autocomplete="off">
     <ol hidden></ol>
   </div>
+  {{SWITCH}}
 </header>
 
 <div class="layout">
@@ -131,7 +134,7 @@ footer{max-width:1280px;margin:0 auto;padding:18px 20px;color:var(--muted);font-
   <article>
     <div class="crumbs">{{CRUMBS}}</div>
     <div class="head"><h1>{{TITLE}}</h1></div>
-    <div class="meta">{{PILLS}}{{STATUS}}{{SWITCH}}</div>
+    <div class="meta">{{PILLS}}{{STATUS}}</div>
     <div class="body">
 {{CONTENT}}
 {{DEEPER}}
@@ -142,7 +145,7 @@ footer{max-width:1280px;margin:0 auto;padding:18px 20px;color:var(--muted);font-
   <nav class="toc" aria-label="On this page">{{TOC}}</nav>
 </div>
 
-<footer>{{STAMP}} · Microsoft products change often — check the linked documentation for current steps. · Progress is saved in this browser only.</footer>
+<footer>{{STAMP}} · {{FOOTER}}</footer>
 
 <script src="../../assets/progress.js"></script>
 <script>

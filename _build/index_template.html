@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{LANG}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -33,14 +33,20 @@ section.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr
 section.info h3{margin:0 0 6px;font-size:16px}
 section.info p,section.info ul{margin:0;color:#333;font-size:14px} section.info ul{padding-left:18px}
 footer{border-top:1px solid var(--border);color:var(--muted);font-size:12px;text-align:center;padding:18px}
+.top{display:flex;justify-content:flex-end;padding:10px 20px}
+.lang{display:flex;align-items:center;gap:8px;font-size:12px}
+.lang .opts{display:flex;border:1.5px solid #000;border-radius:6px;overflow:hidden;font-weight:700}
+.lang .opts a,.lang .opts span{padding:3px 9px;text-decoration:none;color:#000} .lang a[aria-current]{background:#000;color:#fff}
+.lang .off{color:#999!important;cursor:default} .lang small{color:var(--muted);font-size:12px}
 </style>
 </head>
 <body>
+<header class="top">{{SWITCH}}</header>
 <div class="wrap">
   <section class="hero">
-    <span class="kicker">Team learning program</span>
+    <span class="kicker">{{KICKER}}</span>
     <h1>AI Engineering on Microsoft</h1>
-    <p>{{N_LEVELS}} roadmaps for building with LLMs and agents on Microsoft 365 Copilot, Copilot Studio, Power Platform, GitHub Copilot, VS Code, Microsoft Foundry and Snowflake.</p>
+    <p>{{LEDE}}</p>
   </section>
 
   <div class="flow" aria-hidden="true">{{LEVEL_FLOW}}</div>
@@ -50,13 +56,13 @@ footer{border-top:1px solid var(--border);color:var(--muted);font-size:12px;text
   </div>
 
   <section class="info">
-    <div><h3>How to use it</h3><ul><li>Click any topic to see what it is and the best free resources.</li><li>Mark topics as <b>In progress</b>, <b>Done</b> or <b>Skip</b>. Progress is saved in this browser.</li><li>Dashed topics are optional; <b>Preview</b> marks features not yet generally available.</li></ul></div>
-    <div><h3>Sources</h3><p>Microsoft Learn documentation and training, the Microsoft Learn and Matthew Devaney YouTube channels, Snowflake documentation, and official GitHub, VS Code and MCP docs. Every link was checked on {{VERIFIED}}.</p></div>
+    <div>{{HOW}}</div>
+    <div>{{SOURCES}}</div>
     {{DECKS}}
-    <div><h3>Opening from SharePoint / Teams</h3><p>Sync the <code>ai-academy</code> folder with OneDrive (or download it), then open <code>index.html</code> in Edge or Chrome. All pages work offline except the external resource links.</p></div>
+    <div>{{OPENING}}</div>
   </section>
 </div>
-<footer>AI Engineering on Microsoft · links verified {{VERIFIED}} · not affiliated with roadmap.sh or Microsoft</footer>
+<footer>{{FOOTER}}</footer>
 <script src="assets/progress.js"></script>
 <script>
 (function(){

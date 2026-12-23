@@ -358,9 +358,14 @@ anyway. How it works ([#85](https://github.com/matheus-sancha/AI-Academy/issues/
 - **Production.** Claude drafts each pt-BR page and the maintainer reviews and approves it before it
   lands. There is no external translator.
 - **Scope.** All 37 lessons **and every module overview** (outcomes and self-checks), so a pt-BR reader
-  can go end to end through a module. The roadmap page, `scenario.md` and the search index stay
-  English. Overviews translate like lessons, as `overview.pt-BR.md`
-  ([#131](https://github.com/matheus-sancha/AI-Academy/issues/131)).
+  can go end to end through a module. Overviews translate like lessons, as `overview.pt-BR.md`
+  ([#131](https://github.com/matheus-sancha/AI-Academy/issues/131)). The home page, the Basic roadmap and
+  `scenario.md` translate too, so a pt-BR reader stays in Portuguese around the lessons
+  ([#151](https://github.com/matheus-sancha/AI-Academy/issues/151)); the search index stays English.
+- **The switch.** Every page shows the EN / pt-BR switch in its header. A page with no pt-BR version shows
+  pt-BR unlinked, with *Disponível só em inglês*, never a dead link. A pt-BR page links to the pt-BR version
+  of each page it points at wherever one exists, and to English otherwise
+  ([#150](https://github.com/matheus-sancha/AI-Academy/issues/150)).
 - **UI labels.** The pt-BR label comes first, with the English in parentheses: `Selecione **Anexar**
   (*Attach*)`. Each label is checked once against the real pt-BR UI in the tenant.
 - **Terms.** Every translation uses the terms and conventions in

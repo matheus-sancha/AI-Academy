@@ -23,6 +23,10 @@ Source format — one file per level, _source/<level>.md (see _source/basic.md):
 Module and topic ids are each unique across every level. An `assumed` topic is a pointer: it reuses the id of a
 topic taught in a lower level and needs no lesson. Course source format: see course.py.
 
+A roadmap's translation, _source/<level>.pt-BR.md, has the same format: front matter with `source:` and any of
+ROADMAP_WORDS, then the same modules and topics, in the same order with the same flags and link targets, in other
+words (see translate_roadmap). It is built as <level>.pt-BR.html.
+
 Module ids are slugs, so what the reader sees in a badge, crumb or search row is a *derived* label: the level id's
 first letter plus the module's 1-based position in the file (`B3`, `I7`, `A11`). Nothing stores it, reordering
 modules renumbers them, and two levels may not start with the same letter. Prose cites `{{module:<id>}}`, never the
@@ -33,12 +37,10 @@ from pathlib import Path
 import course, slides
 
 ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "_source"
 OUT = Path(sys.argv[sys.argv.index("--out") + 1] if "--out" in sys.argv
            else os.environ.get("AI_ACADEMY_OUT") or ROOT / "dist")
 TEMPLATE = Path(__file__).resolve().parent / "template.html"
 VERIFIED = datetime.date.today().isoformat()
-COUNT_WORDS = {1: "One", 2: "Two", 3: "Three", 4: "Four", 5: "Five"}
 
 
 def inline(text):
@@ -67,11 +69,8 @@ def blocks(lines):
 
 
 def parse(path):
-    text = path.read_text(encoding="utf-8")
-    fm_raw, body = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S).groups()
-    meta = dict(l.split(": ", 1) for l in fm_raw.splitlines() if ": " in l)
-    if not meta.get("order", "").isdigit():
-        sys.exit(f"error: {path.name}: front matter needs 'order: <n>', the level's place in the course")
+    """A roadmap file -> (front matter, sections). Also reads a translation, whose front matter holds only words."""
+    meta, body = course.front_matter(path.read_text(encoding="utf-8"))
     sections, sec, topic = [], None, None
     for line in body.splitlines():
         if m := re.match(r"# (\S+) \| (.+)$", line):
@@ -94,9 +93,6 @@ def parse(path):
         for t in s["topics"]:
             t["html"] = blocks(t.pop("lines"))
     return meta, sections
-
-
-TYPE_LABEL = {"doc": "Docs", "video": "Video", "article": "Article", "course": "Course"}
 
 
 def real(topics):
@@ -126,22 +122,23 @@ def roadmap_html(sections):
     return "\n".join(out)
 
 
-def handbook_html(sections):
-    out = []
+def handbook_html(sections, lang, site):
+    ui, out = course.UI[lang], []
     for s in sections:
         out.append(f'<section class="hb-sec" id="{s["id"]}"><h2><span class="sec-num">{s["num"]}</span> {html.escape(s["title"])}</h2>'
                    f'<p class="hb-intro">{inline(s["intro"])}</p>')
         for t in s["topics"]:
             if t["assumed"]:
-                taught = (f'<p>Taught in {course.label(t["taught"])}: <a href="{html.escape(t["target"])}">'
-                          f'{html.escape(t["title"])} →</a></p>' if t.get("target") else "")
+                taught = (f'<p>{ui["taught_in"].format(level=course.label(t["taught"]))}: '
+                          f'<a href="{html.escape(site.href(t["target"], lang))}">{html.escape(t["title"])} →</a></p>'
+                          if t.get("target") else "")
                 out.append(f'<article class="hb-topic assumed" id="{t["id"]}"><h3>{html.escape(t["title"])} '
-                           f'<span class="pill assumed">Assumed</span></h3>{t["html"]}{taught}</article>')
+                           f'<span class="pill assumed">{ui["assumed"]}</span></h3>{t["html"]}{taught}</article>')
                 continue
-            badges = ('<span class="pill opt">Optional</span>' if t["opt"] else "") + \
+            badges = (f'<span class="pill opt">{ui["opt"]}</span>' if t["opt"] else "") + \
                      ('<span class="pill prev">Preview</span>' if t["prev"] else "")
             links = "".join(
-                f'<li><span class="pill {l["type"]}">{TYPE_LABEL[l["type"]]}</span> '
+                f'<li><span class="pill {l["type"]}">{ui["types"][l["type"]]}</span> '
                 f'<a href="{html.escape(l["url"])}" target="_blank" rel="noopener">{html.escape(l["label"])}</a>'
                 f'<span class="url">{html.escape(l["url"])}</span></li>' for l in t["links"])
             out.append(f'<article class="hb-topic" id="{t["id"]}"><h3>{html.escape(t["title"])} {badges}</h3>'
@@ -150,33 +147,97 @@ def handbook_html(sections):
     return "\n".join(out)
 
 
-def build_level(meta, sections, levels):
+def pdf_name(level, lang="en"):
+    return f"ai-engineering-on-microsoft-{level}{course.LANGS[lang]}.pdf"
+
+
+ROADMAP_WORDS = ("title", "subtitle", "tagline", "next_label", "audience", "card")  # what a translation may replace
+
+
+def shape(sections):
+    """What a roadmap translation must keep from its English file: every id, flag and link target, in order."""
+    return [item for s in sections for item in [f"module {s['id']}"] + [
+        x for t in s["topics"] for x in
+        [f"topic {t['id']}" + "".join(f", {f}" for f in ("opt", "prev", "assumed") if t[f])]
+        + [f"{t['id']} link {l['type']} {l['url']}" for l in t["links"]]]]
+
+
+def translate_roadmap(en_path, lang, meta, sections, root, report):
+    """The level's roadmap in `lang` from <level>.<lang>.md beside the English file: (meta, sections), or None.
+
+    A translation replaces words only: the front matter's ROADMAP_WORDS, module titles and intros, topic titles,
+    descriptions and link labels. Its ids, order, flags and link targets must match the English file, or the build
+    fails. Called after course.discover(), so the sections it returns carry the English ones' lessons and targets.
+    A lesson or overview with no `title:` of its own takes the translated roadmap's title."""
+    path = en_path.with_name(en_path.stem + course.LANGS[lang] + ".md")
+    if not path.exists():
+        return None
+    rel = path.relative_to(root).as_posix()
+    tmeta, tsections = parse(path)
+    want, have = shape(sections), shape(tsections)
+    if want != have:
+        n = next((i for i, (a, b) in enumerate(zip(want, have)) if a != b), min(len(want), len(have)))
+        report.error(f"{rel}: must keep {en_path.name}'s ids, flags and link targets in order; first difference: "
+                     f"{en_path.name} has {want[n] if n < len(want) else 'nothing more'}, "
+                     f"the translation has {have[n] if n < len(have) else 'nothing more'}")
+        return None
+    course.check_sources([{"en": en_path, lang: path}], root, report)
+    out = []
+    for s, ts in zip(sections, tsections):
+        s["titles"].setdefault(lang, ts["title"]); s["intros"].setdefault(lang, ts["intro"])
+        topics = []
+        for t, tt in zip(s["topics"], ts["topics"]):
+            t["titles"].setdefault(lang, tt["title"])
+            topics.append({**t, "title": tt["title"], "html": tt["html"], "links": tt["links"]})
+        out.append({**s, "title": ts["title"], "intro": ts["intro"], "topics": topics})
+    return {**meta, **{k: v for k, v in tmeta.items() if k in ROADMAP_WORDS}}, out
+
+
+def build_level(meta, sections, levels, out, site, lang="en"):
+    """One roadmap page, <level>.html or its translation <level>.<lang>.html."""
+    ui, lvl = course.UI[lang], meta["id"]
     order = list(levels)
-    above = order[order.index(meta["id"]) + 1] if order.index(meta["id"]) + 1 < len(order) else None
-    data = {"level": meta["id"], "sections": [
+    above = order[order.index(lvl) + 1] if order.index(lvl) + 1 < len(order) else None
+    data = {"level": lvl, "sections": [
         {"id": s["id"], "title": s["title"], "intro": s["intro"],
          "topics": [{**{k: t[k] for k in ("id", "title", "opt", "prev", "assumed", "html", "links")},
-                     "lessons": {lang: course.lesson_href(t, lang) for lang in t["sources"]},
-                     **({"taught": course.label(t["taught"]), "target": t["target"]} if t.get("target") else {})}
+                     "lessons": {l: course.lesson_href(t, l) for l in t["sources"]},
+                     **({"taught": course.label(t["taught"]), "target": site.href(t["target"], lang)}
+                        if t.get("target") else {})}
                     for t in s["topics"]]}
         for s in sections]}
+    strings = {k: ui[k] for k in ("section", "opt", "prev_feat", "resources", "read", "soon_lesson", "taught_in",
+                                  "reset_confirm", "only_en", "types")}
+    strings["read_in"] = {l: course.UI[l]["read_in"] for l in course.LANGS}
     n_topics = sum(len(real(s["topics"])) for s in sections)
+    href = f"{lvl}.html"
     page = TEMPLATE.read_text(encoding="utf-8")
     repl = {
-        "{{TITLE}}": html.escape(meta["title"]), "{{SUBTITLE}}": html.escape(meta["subtitle"]),
-        "{{TAGLINE}}": html.escape(meta["tagline"]), "{{LEVEL}}": meta["id"], "{{LEVEL_NAV}}": course.level_nav(levels),
-        "{{NEXT}}": meta.get("next") or (f"{above}.html" if above else "index.html"),
+        "{{LANG}}": lang, "{{TITLE}}": html.escape(meta["title"]), "{{SUBTITLE}}": html.escape(meta["subtitle"]),
+        "{{TAGLINE}}": html.escape(meta["tagline"]), "{{LEVEL_NAV}}": course.level_nav(levels, site, lang),
+        "{{HOME_HREF}}": site.href("index.html", lang), "{{HOME}}": ui["home"],
+        "{{PDF_HREF}}": f"pdf/{pdf_name(lvl, lang)}", "{{SEARCH_PLACEHOLDER}}": ui["search"],
+        "{{SWITCH}}": course.lang_switch(site, href, lang),
+        "{{NEXT}}": site.href(meta.get("next") or (f"{above}.html" if above else "index.html"), lang),
         "{{NEXT_LABEL}}": html.escape(meta.get("next_label", "")),
-        "{{N_TOPICS}}": str(n_topics), "{{N_SECTIONS}}": str(len(sections)), "{{VERIFIED}}": VERIFIED,
-        "{{ROADMAP}}": roadmap_html(sections), "{{HANDBOOK}}": handbook_html(sections),
+        "{{PROGRESS}}": ui["progress"].format(done='<b id="done-count">0</b>', total=n_topics),
+        "{{L_SECTION}}": ui["section"], "{{L_TOPIC}}": ui["topic"], "{{L_OPT}}": ui["opt"],
+        "{{L_PREV_FEAT}}": ui["prev_feat"], "{{L_RESET}}": ui["reset"], "{{L_CLOSE}}": ui["close"],
+        "{{L_PREV}}": ui["prev"], "{{L_NEXT}}": ui["next"], "{{L_HANDBOOK}}": ui["handbook"],
+        "{{STATUS_OPTIONS}}": "".join(f'<option value="{v}">{name}</option>'
+                                      for v, name in zip(("", "progress", "done", "skip"), ui["status"])),
+        "{{HANDBOOK_STATS}}": ui["handbook_stats"].format(sections=len(sections), topics=n_topics, date=VERIFIED),
+        "{{FOOTER}}": ui["roadmap_footer"].format(date=VERIFIED),
+        "{{ROADMAP}}": roadmap_html(sections), "{{HANDBOOK}}": handbook_html(sections, lang, site),
+        "{{UI}}": json.dumps(strings, ensure_ascii=False).replace("</", "<\\/"),
         "{{DATA}}": json.dumps(data, ensure_ascii=False).replace("</", "<\\/"),
     }
     for k, v in repl.items():
         page = page.replace(k, v)
-    out = OUT / f"{meta['id']}.html"
-    out.write_text(page, encoding="utf-8")
-    print(f"built {out.name}: {len(sections)} sections, {n_topics} topics")
-    return out
+    target = out / site.href(href, lang)
+    target.write_text(page, encoding="utf-8")
+    print(f"built {target.name}: {len(sections)} sections, {n_topics} topics")
+    return target
 
 
 def find_browser():
@@ -190,11 +251,11 @@ def find_browser():
     return shutil.which("msedge") or shutil.which("chrome")
 
 
-def pdf(page, name):
+def pdf(page, name, out):
     browser = find_browser()
     if not browser: sys.exit("No Edge/Chrome found for PDF export")
-    (OUT / "pdf").mkdir(exist_ok=True)
-    target = OUT / "pdf" / name
+    (out / "pdf").mkdir(exist_ok=True)
+    target = out / "pdf" / name
     profile = Path(tempfile.gettempdir()) / "ai-academy-pdf-profile"  # isolated from any running browser
     flags = [] if "headless-shell" in browser else ["--headless=new", f"--user-data-dir={profile}"]
     subprocess.run([browser, *flags, "--disable-gpu", "--no-pdf-header-footer", "--window-size=1400,2000",
@@ -207,7 +268,7 @@ def pdf(page, name):
 LANG_NAMES = {"en": "English", "pt-BR": "Português (Brasil)"}
 
 
-def decks_html(decks):
+def decks_html(decks, words):
     """The home page's slide-deck box: each deck slides.build wrote, linked in each language it has; none, no box."""
     if not decks:
         return ""
@@ -215,62 +276,101 @@ def decks_html(decks):
     for deck in decks:
         links = " · ".join(f'<a href="slides/{path.name}"' + (f' hreflang="{lang}"' if lang != "en" else "")
                            + f">{LANG_NAMES[lang]}</a>" for lang, path in deck["files"].items())
-        before = f" (before {course.label(deck['level'])})" if deck["level"] else ""
+        before = words["before"].format(level=course.label(deck["level"])) if deck["level"] else ""
         lines.append(f'<li><b>{html.escape(deck["title"])}</b>{before}: {links}</li>')
-    return ('<div><h3>Slide decks</h3><p>PowerPoint decks with speaker notes, to introduce a level to a team before '
-            'people start it. To use your own template, pick it under <i>Design</i> in PowerPoint.</p>'
-            f'<ul>{"".join(lines)}</ul></div>')
+    return f'<div>{words["decks"]}<ul>{"".join(lines)}</ul></div>'
 
 
-def build_index(levels, metas, decks):
-    """The home page: one card per level, in level order, and a link to each slide deck the build wrote."""
-    page = (Path(__file__).resolve().parent / "index_template.html").read_text(encoding="utf-8")
-    cards, ids = [], {}
-    for n, (lvl, sections) in enumerate(levels.items(), 1):
-        meta = metas[lvl]
-        ids[lvl] = [t["id"] for s in sections for t in real(s["topics"])]
-        tag = f"Level {n}" + (f" · {html.escape(meta['audience'])}" if meta.get("audience") else "")
-        cards.append(
-            f'<article class="card"><span class="tag">{tag}</span><h2>{html.escape(meta["subtitle"])}</h2>'
-            f'<p>{html.escape(meta.get("card") or meta["tagline"])}</p>'
-            f'<div class="stats"><span>{len(sections)} sections</span><span>{len(ids[lvl])} topics</span>'
-            f'<span><b id="{lvl}-done">0</b> done</span></div><div class="bar"><i id="{lvl}-bar"></i></div>'
-            f'<div class="actions"><a class="btn primary" href="{lvl}.html">Open roadmap</a>'
-            f'<a class="btn" href="pdf/ai-engineering-on-microsoft-{lvl}.pdf">PDF</a></div></article>')
-    chip = ['<span>{}</span>'] + ['<span style="background:#fff">{}</span>'] * (len(levels) - 1)  # first one filled
-    flow = "<b>→</b>".join(c.format(course.label(lvl)) for c, lvl in zip(chip, levels))
-    repl = {"{{N_LEVELS}}": COUNT_WORDS.get(len(levels), str(len(levels))), "{{LEVEL_FLOW}}": flow,
-            "{{LEVEL_CARDS}}": "\n    ".join(cards), "{{LEVEL_IDS}}": json.dumps(ids), "{{VERIFIED}}": VERIFIED,
-            "{{DECKS}}": decks_html(decks)}
-    for k, v in repl.items():
-        page = page.replace(k, v)
-    (OUT / "index.html").write_text(page, encoding="utf-8")
-    print("built index.html")
+def build_index(levels, decks, out, site):
+    """The home page, index.html, and index.<lang>.html for each language whose UI table has an `index` entry:
+    one card per level, in level order, and a link to each slide deck the build wrote."""
+    template = (Path(__file__).resolve().parent / "index_template.html").read_text(encoding="utf-8")
+    ids = {lvl: [t["id"] for s in sections for t in real(s["topics"])] for lvl, sections in levels.items()}
+    for lang in site.langs("index.html"):
+        words, cards = course.UI[lang]["index"], []
+        for n, (lvl, sections) in enumerate(levels.items(), 1):
+            meta, pdf_lang = site.roadmap(lvl, lang), lang if lang in site.langs(f"{lvl}.html") else "en"
+            done = f'<b id="{lvl}-done">0</b>'
+            tag = words["level"].format(n=n) + (f" · {html.escape(meta['audience'])}" if meta.get("audience") else "")
+            cards.append(
+                f'<article class="card"><span class="tag">{tag}</span><h2>{html.escape(meta["subtitle"])}</h2>'
+                f'<p>{html.escape(meta.get("card") or meta["tagline"])}</p>'
+                f'<div class="stats"><span>{words["sections"].format(n=len(sections))}</span>'
+                f'<span>{words["topics"].format(n=len(ids[lvl]))}</span>'
+                f'<span>{words["done"].format(n=done)}</span></div>'
+                f'<div class="bar"><i id="{lvl}-bar"></i></div>'
+                f'<div class="actions">'
+                f'<a class="btn primary" href="{site.href(f"{lvl}.html", lang)}">{words["open"]}</a>'
+                f'<a class="btn" href="pdf/{pdf_name(lvl, pdf_lang)}">PDF</a></div></article>')
+        chip = ['<span>{}</span>'] + ['<span style="background:#fff">{}</span>'] * (len(levels) - 1)  # first one filled
+        flow = "<b>→</b>".join(c.format(course.label(lvl)) for c, lvl in zip(chip, levels))
+        count = words["count"][len(levels) - 1] if len(levels) <= len(words["count"]) else str(len(levels))
+        repl = {"{{LANG}}": lang, "{{SWITCH}}": course.lang_switch(site, "index.html", lang),
+                "{{KICKER}}": words["kicker"], "{{LEDE}}": words["lede"].format(count=count), "{{LEVEL_FLOW}}": flow,
+                "{{LEVEL_CARDS}}": "\n    ".join(cards), "{{LEVEL_IDS}}": json.dumps(ids),
+                "{{HOW}}": words["how"], "{{SOURCES}}": words["sources"].format(verified=VERIFIED),
+                "{{DECKS}}": decks_html(decks, words), "{{OPENING}}": words["opening"],
+                "{{FOOTER}}": words["footer"].format(verified=VERIFIED)}
+        page = template
+        for k, v in repl.items():
+            page = page.replace(k, v)
+        (out / site.href("index.html", lang)).write_text(page, encoding="utf-8")
+        print(f"built {site.href('index.html', lang)}")
+
+
+def load_roadmaps(src):
+    """The English roadmaps, _source/<level>.md, lowest level first: [(path, meta, sections)]."""
+    parsed = []
+    for path in sorted(src.glob("*.md")):
+        if course.english_of(path) is not None:
+            continue  # a translation, read by translate_roadmap()
+        meta, sections = parse(path)
+        if not meta.get("order", "").isdigit():
+            sys.exit(f"error: {path.name}: front matter needs 'order: <n>', the level's place in the course")
+        parsed.append((path, meta, sections))
+    parsed.sort(key=lambda p: int(p[1]["order"]))
+    if len({int(meta["order"]) for _, meta, _ in parsed}) < len(parsed):
+        sys.exit("error: two roadmaps share the same 'order'")
+    if len({meta["id"][:1].lower() for _, meta, _ in parsed}) < len(parsed):
+        sys.exit("error: two roadmaps start with the same letter, so their module badges (B3, I3) would collide")
+    return parsed
+
+
+def build_site(root, out, report, want_pdf=False):
+    """Everything build.py writes, from root/_source/ into out/. Problems go to report; the caller decides."""
+    out.mkdir(parents=True, exist_ok=True)
+    src = root / "_source"
+    parsed = load_roadmaps(src)
+    levels = {meta["id"]: sections for _, meta, sections in parsed}  # lowest level first
+    metas = {meta["id"]: meta for _, meta, _ in parsed}
+    course.validate(levels, metas, report)
+    course.discover(levels, root, report)
+    for path in sorted(src.glob("*.md")):
+        if (en := course.english_of(path)) is not None and not en.exists():
+            report.error(f"_source/{path.name}: translation without the English roadmap {en.name}")
+    roadmaps = {}
+    for path, meta, sections in parsed:
+        roadmaps[meta["id"]] = {"en": (meta, sections)}
+        for lang in list(course.LANGS)[1:]:
+            if found := translate_roadmap(path, lang, meta, sections, root, report):
+                roadmaps[meta["id"]][lang] = found
+    site = course.Site(levels, root, {lvl: {lang: m for lang, (m, _) in by.items()} for lvl, by in roadmaps.items()})
+    for lvl, by in roadmaps.items():
+        for lang, (meta, sections) in by.items():
+            page = build_level(meta, sections, levels, out, site, lang)
+            if want_pdf:
+                pdf(page, pdf_name(lvl, lang), out)
+    decks = slides.build(levels, metas, root, out, report)
+    for path in (p for deck in decks for p in deck["files"].values()):
+        print(f"built {path.relative_to(out).as_posix()}")
+    build_index(levels, decks, out, site)
+    print(f"built {course.build(levels, metas, root, out, report, site)} course pages + search index")
+    course.check_internal_links(out, report, want_pdf)
 
 
 if __name__ == "__main__":
-    OUT.mkdir(parents=True, exist_ok=True)
-    parsed = sorted((parse(md) for md in SRC.glob("*.md")), key=lambda p: int(p[0]["order"]))
-    if len({int(meta["order"]) for meta, _ in parsed}) < len(parsed):
-        sys.exit("error: two roadmaps share the same 'order'")
-    if len({meta["id"][:1].lower() for meta, _ in parsed}) < len(parsed):
-        sys.exit("error: two roadmaps start with the same letter, so their module badges (B3, I3) would collide")
-    levels = {meta["id"]: sections for meta, sections in parsed}  # lowest level first
-    metas = {meta["id"]: meta for meta, _ in parsed}
     report = course.Report()
-    course.validate(levels, metas, report)
-    course.discover(levels, ROOT, report)
-    for meta, sections in parsed:
-        out = build_level(meta, sections, levels)
-        if "--pdf" in sys.argv:
-            pdf(out, f"ai-engineering-on-microsoft-{meta['id']}.pdf")
-    decks = slides.build(levels, metas, ROOT, OUT, report)
-    for path in (p for deck in decks for p in deck["files"].values()):
-        print(f"built {path.relative_to(OUT).as_posix()}")
-    build_index(levels, metas, decks)
-    print(f"built {course.build(levels, metas, ROOT, OUT, report)} course pages + search index")
-    course.check_internal_links(OUT, report, "--pdf" in sys.argv)
-
+    build_site(ROOT, OUT, report, "--pdf" in sys.argv)
     for w in report.warnings:
         print(f"warning: {w}")
     listing = "--missing" in sys.argv
